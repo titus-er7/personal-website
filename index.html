@@ -15,9 +15,25 @@
           <a class="wordmark" href="#home">te</a>
           <ul class="bio-list" aria-label="About">
             <li>student at uva</li>
-            <li>dev at meteora</li>
-            <li>partner at fig</li>
+            <li>'26 at chantilly hs</li>
           </ul>
+          <nav class="sidebar-tools" aria-label="Floor plan tools">
+            <button type="button" data-sidebar-action="discover" aria-label="Discover rooms">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.5 5.1-5.1 2.5 2.5-5.1z"/></svg><span>discover</span>
+            </button>
+            <button type="button" data-sidebar-action="furnish" aria-label="Toggle furnished view" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12V9a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M4 12h16v6H4zM6 18v2m12-2v2M4 12v-2m16 2v-2"/></svg><span>furnish</span>
+            </button>
+            <button type="button" data-sidebar-action="perspective" aria-label="Toggle perspective view" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span>perspective</span>
+            </button>
+            <button type="button" data-sidebar-action="animate" aria-label="Animate floor plan" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>animate</span>
+            </button>
+            <button type="button" data-sidebar-action="reset" aria-label="Reset floor plan">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V3m0 5h5M4.8 8A8.5 8.5 0 1 1 3.5 14"/></svg><span>reset</span>
+            </button>
+          </nav>
           <div class="room-preview" aria-live="polite">
             <span id="preview-label">Swimming</span>
             <img id="preview-image" src="assets/swimming-team.jpeg" alt="" />

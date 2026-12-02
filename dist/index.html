@@ -3,23 +3,127 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f2ec" />
-    <meta name="description" content="A graphite panorama of places that stay with us." />
-    <title>Titus Er — Graphite Panorama</title>
+    <meta name="theme-color" content="#fffdfb" />
+    <meta name="description" content="Titus Er — a map of the rooms and routines that make a life." />
+    <title>Titus Er — Rooms</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page" id="main">
-      <figure class="panorama" aria-label="A graphite panorama of a swimming pool, the University of Virginia Rotunda, and Marina Bay in Singapore">
-        <div class="panorama-artwork">
-          <img class="panorama-image" src="assets/landmark-panorama.png" alt="A soft pencil panorama: an indoor swimming pool fades into the University of Virginia Rotunda and Marina Bay Sands across the water." fetchpriority="high" />
-          <canvas class="panorama-canvas" aria-hidden="true"></canvas>
+    <main id="main">
+      <section class="home-page" id="home" aria-label="Home">
+        <aside class="home-sidebar">
+          <a class="wordmark" href="#home">te</a>
+          <ul class="bio-list" aria-label="About">
+            <li>student at uva</li>
+            <li>'26 at chantilly hs</li>
+          </ul>
+          <nav class="sidebar-tools" aria-label="Floor plan tools">
+            <button type="button" data-sidebar-action="discover" aria-label="Discover rooms">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.5 5.1-5.1 2.5 2.5-5.1z"/></svg><span>discover</span>
+            </button>
+            <button type="button" data-sidebar-action="furnish" aria-label="Toggle furnished view" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12V9a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M4 12h16v6H4zM6 18v2m12-2v2M4 12v-2m16 2v-2"/></svg><span>furnish</span>
+            </button>
+            <button type="button" data-sidebar-action="perspective" aria-label="Toggle perspective view" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span>perspective</span>
+            </button>
+            <button type="button" data-sidebar-action="animate" aria-label="Animate floor plan" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>animate</span>
+            </button>
+            <button type="button" data-sidebar-action="reset" aria-label="Reset floor plan">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V3m0 5h5M4.8 8A8.5 8.5 0 1 1 3.5 14"/></svg><span>reset</span>
+            </button>
+          </nav>
+          <div class="room-preview" aria-live="polite">
+            <span id="preview-label">Swimming</span>
+            <img id="preview-image" src="assets/swimming-team.jpeg" alt="" />
+          </div>
+          <button class="home-arrow" type="button" aria-label="Open selected room" data-open-room>
+            <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h29M21 2l10 10-10 10" /></svg>
+          </button>
+        </aside>
+        <div class="floorplan-wrap">
+          <img class="floorplan" src="assets/home-floorplan.svg" alt="A hand-drawn floorplan with rooms for prologue, swimming, debate, family, friends, and music." />
+          <svg class="floorplan-highlights" viewBox="0 0 988 520" aria-hidden="true">
+            <rect class="room-highlight" data-room="prologue" x="18" y="17" width="310" height="220" />
+            <rect class="room-highlight" data-room="swimming" x="336" y="17" width="313" height="220" />
+            <rect class="room-highlight" data-room="debate" x="661" y="17" width="305" height="220" />
+            <rect class="room-highlight" data-room="family" x="18" y="306" width="264" height="194" />
+            <rect class="room-highlight" data-room="friends" x="289" y="306" width="293" height="194" />
+            <rect class="room-highlight" data-room="music" x="596" y="306" width="370" height="194" />
+          </svg>
+          <button class="room-link room-prologue" type="button" data-room="prologue" aria-label="Select Prologue room" aria-pressed="false"></button>
+          <button class="room-link room-swimming" type="button" data-room="swimming" aria-label="Select Swimming room and show preview" aria-pressed="false"></button>
+          <button class="room-link room-debate" type="button" data-room="debate" aria-label="Select Debate room" aria-pressed="false"></button>
+          <button class="room-link room-family" type="button" data-room="family" aria-label="Select Family room" aria-pressed="false"></button>
+          <button class="room-link room-friends" type="button" data-room="friends" aria-label="Select Friends room" aria-pressed="false"></button>
+          <button class="room-link room-music" type="button" data-room="music" aria-label="Select Music room" aria-pressed="false"></button>
         </div>
-        <figcaption class="panorama-caption">
-          <span class="signature">Titus</span>
-          <span class="section-labels"><span>about</span><span>thoughts</span></span>
-        </figcaption>
-      </figure>
+      </section>
+
+      <section class="room-page photo-only" id="prologue" aria-label="Prologue" hidden>
+        <h1>Prologue</h1>
+        <figure class="pool-frame">
+          <img src="assets/prologue-photo.jpeg" alt="A black and white, hazy landscape photograph." loading="lazy" decoding="async" />
+        </figure>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
+
+      <section class="room-page" id="swimming" aria-label="Swimming" hidden>
+        <h1>Swimming</h1>
+        <figure class="pool-frame">
+          <img src="assets/swimming-team.jpeg" alt="A black and white photograph of the swim team gathered together in the pool." loading="lazy" decoding="async" />
+        </figure>
+        <div class="story-copy">
+          <p>Swimming has been a constant in my life for as long as I can remember. It has taught me discipline, routine, and how to push through when progress is slow. The pool is a place where effort is simple and measurable, and where small improvements compound over time.</p>
+          <p>More than the sport itself, swimming has given me a community and a sense of structure. Early morning practices, long sets, and shared goals have been a grounding part of my life, and continue to shape how I approach other areas, from academics to work.</p>
+        </div>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
+
+      <section class="room-page photo-only" id="debate" aria-label="Debate" hidden>
+        <h1>Debate</h1>
+        <figure class="pool-frame">
+          <img src="assets/debate-photo.jpeg" alt="Students receiving certificates at a community awards event." loading="lazy" decoding="async" />
+        </figure>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
+
+      <section class="room-page photo-only" id="friends" aria-label="Friends" hidden>
+        <h1>Friends</h1>
+        <figure class="pool-frame">
+          <img src="assets/friends-photo.jpeg" alt="Friends posing together outdoors." loading="lazy" decoding="async" />
+        </figure>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
+
+      <section class="room-page photo-only" id="family" aria-label="Family" hidden>
+        <h1>Family</h1>
+        <figure class="pool-frame">
+          <img src="assets/family-photo.jpeg" alt="A family gathered together on a couch." loading="lazy" decoding="async" />
+        </figure>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
+
+      <section class="room-page photo-only" id="music" aria-label="Music" hidden>
+        <h1>Music</h1>
+        <figure class="pool-frame">
+          <img src="assets/music-photo.jpeg" alt="A black and white photograph of a student music group standing with their teacher and instruments." loading="lazy" decoding="async" />
+        </figure>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
     </main>
     <script src="script.js" defer></script>
   </body>

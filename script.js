@@ -5,6 +5,8 @@ const roomLinks = [...document.querySelectorAll(".room-link")];
 const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
+const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
+const viewModes = ["furnish", "perspective", "animate"];
 const photos = {
   prologue: {
     label: "Prologue",
@@ -69,6 +71,7 @@ function updateRooms() {
     previewButton.dataset.page = nextPreview;
   }
   home.classList.toggle("preview-active", Boolean(photo));
+  home.classList.toggle("room-interacting", Boolean(hoveredRoom || focusedRoom || selectedRoom));
 }
 
 function showPage(page, updateHistory = true) {
@@ -93,6 +96,36 @@ document.querySelectorAll("[data-open-room]").forEach((button) => {
 });
 document.querySelectorAll("[data-open-home]").forEach((button) => {
   button.addEventListener("click", () => showPage("home"));
+});
+
+sidebarTools.forEach((button) => {
+  button.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const action = button.dataset.sidebarAction;
+    if (action === "discover" || action === "reset") {
+      selectedRoom = null;
+      previewPinned = false;
+      previewRoom = null;
+      previewHoverRoom = null;
+      hoveredRoom = null;
+      focusedRoom = null;
+      ignoredHoverRoom = null;
+      ignoredFocusRoom = null;
+      viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
+      sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
+      updateRooms();
+      showPage("home");
+      return;
+    }
+
+    const wasActive = home.classList.contains(`${action}-mode`);
+    viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
+    sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
+    if (!wasActive) {
+      home.classList.add(`${action}-mode`);
+      button.setAttribute("aria-pressed", "true");
+    }
+  });
 });
 
 roomLinks.forEach((button) => {
