@@ -6,10 +6,25 @@ const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
 const photos = {
+  prologue: {
+    label: "Prologue",
+    src: "assets/prologue-photo.jpeg",
+    alt: "A hazy black and white landscape.",
+  },
   swimming: {
     label: "Swimming",
     src: "assets/swimming-team.jpeg",
     alt: "The swim team gathered together in the pool.",
+  },
+  debate: {
+    label: "Debate",
+    src: "assets/debate-photo.jpeg",
+    alt: "Students receiving certificates at a community awards event.",
+  },
+  friends: {
+    label: "Friends",
+    src: "assets/friends-photo.jpeg",
+    alt: "Friends posing together outdoors.",
   },
   family: {
     label: "Family",
@@ -47,6 +62,7 @@ function updateRooms() {
     previewImage.src = photo.src;
     previewImage.alt = photo.alt;
     previewButton.setAttribute("aria-label", `Open ${photo.label} page`);
+    previewButton.dataset.page = nextPreview;
   }
   home.classList.toggle("preview-active", Boolean(photo));
 }
@@ -69,7 +85,7 @@ function showPage(page, updateHistory = true) {
 }
 
 document.querySelectorAll("[data-open-room]").forEach((button) => {
-  button.addEventListener("click", () => showPage(previewRoom || "swimming"));
+  button.addEventListener("click", () => showPage(button.dataset.page || "swimming"));
 });
 document.querySelectorAll("[data-open-home]").forEach((button) => {
   button.addEventListener("click", () => showPage("home"));
