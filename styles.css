@@ -23,7 +23,7 @@ button { font: inherit; }
 .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
 .home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
 .home-arrow:hover, .back-arrow:hover { transform: translateX(50%) translateX(5px); }
-.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(74%, 988px); margin-top: 24.3vh; }
+.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; }
 .floorplan { display: block; width: 100%; height: auto; }
 .room-link { position: absolute; top: 2%; left: 33.1%; width: 32.8%; height: 44%; border: 0; border-radius: 2px; background: transparent; cursor: pointer; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
@@ -48,7 +48,7 @@ button { font: inherit; }
   .home-page.preview-active .home-sidebar { height: auto; padding: 92px 0 5vh; }
   .home-page:not(.preview-active) .swimming-preview { display: none; }
   .home-arrow:hover { transform: translateX(5px); }
-  .floorplan-wrap { width: min(112vw, 650px); margin: 11vh auto 0; }
+  .floorplan-wrap { width: min(104vw, 600px); margin: 8vh auto 0; }
   .swimming-page { min-height: 100svh; padding: 8vh 0 10vh; }
   .swimming-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
   .pool-frame { width: 86vw; padding: 3px; }
