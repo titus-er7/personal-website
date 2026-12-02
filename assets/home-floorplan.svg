@@ -2,48 +2,48 @@
   <title id="title">Rooms of Titus Er</title>
   <desc id="desc">A hand-drawn floor plan with three rooms above a central hallway and three rooms below: prologue, swimming, debate, family, friends, and music.</desc>
   <defs>
-    <g id="window" fill="#fffdfb" stroke="#171717" stroke-width="1.5">
+    <g id="window" fill="#fffdfb" stroke="#171717" stroke-width="1.75">
       <rect width="80" height="10"/><path d="M0 3h80M0 7h80M8 0v10M72 0v10"/>
     </g>
-    <g id="chair" fill="#fffdfb" stroke="#171717" stroke-width="1.5" stroke-linejoin="round">
+    <g id="chair" fill="#fffdfb" stroke="#171717" stroke-width="1.75" stroke-linejoin="round">
       <path d="M-11 0v-13q0-5 5-5h12q5 0 5 5V0zM-13 1h26v5h-26zM-10 6v8m20-8v8"/>
     </g>
-    <g id="small-chair" fill="#fffdfb" stroke="#171717" stroke-width="1.4" stroke-linejoin="round">
+    <g id="small-chair" fill="#fffdfb" stroke="#171717" stroke-width="1.65" stroke-linejoin="round">
       <path d="M-12 0v-12q0-4 4-4h16q4 0 4 4V0zM-14 1h28v5h-28zM-11 6v8m22-8v8"/>
     </g>
-    <g id="plant" fill="none" stroke="#171717" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M0 4V-28m0 20C-4-20-12-27-18-29c1 10 8 16 18 17m0-6c5-10 13-14 20-14-2 10-9 16-20 18m0-8C-2-31-8-39-7-46 2-42 4-34 0-28m0 18c-2-7-1-14 4-21 7 8 6 15-4 21m-12 18h24l-3 14h-18z"/>
+    <g id="plant" fill="none" stroke="#171717" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 4V-32m0 20C-7-24-18-28-22-38c12 1 20 8 22 20m0-7c7-13 17-18 27-16-4 12-13 19-27 20m0-11C-4-42-9-51-5-60 4-53 5-43 0-32m0 14c-2-12 2-22 12-29 4 13 0 23-12 29m0 12C-6-13-16-17-20-27c11 0 18 5 20 13m-14 18h28l-3 16h-22z"/>
     </g>
-    <g id="window-sill" fill="none" stroke="#171717" stroke-width="1.5">
+    <g id="window-sill" fill="none" stroke="#171717" stroke-width="1.75">
       <path d="M0 0h36v7H0zM4 2h28M4 5h28M8 0v7M28 0v7"/>
     </g>
   </defs>
 
   <!-- Exterior frame -->
-  <rect x="8" y="7" width="972" height="506" fill="#fffdfb" stroke="#171717" stroke-width="2"/>
-  <rect x="14" y="13" width="960" height="494" fill="none" stroke="#171717" stroke-width="1.4"/>
+  <rect x="8" y="7" width="972" height="506" fill="#fffdfb" stroke="#171717" stroke-width="2.3"/>
+  <rect x="14" y="13" width="960" height="494" fill="none" stroke="#171717" stroke-width="1.65"/>
 
   <!-- Window runs -->
   <use href="#window" x="112" y="9"/><use href="#window" x="454" y="9"/><use href="#window" x="795" y="9"/>
   <use href="#window" x="112" y="501"/><use href="#window" x="454" y="501"/><use href="#window" x="795" y="501"/>
 
   <!-- Room walls and hallway -->
-  <g fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="square">
+  <g fill="none" stroke="#171717" stroke-width="2" stroke-linecap="square">
     <path d="M324 16V254M624 16V254M18 258H168M210 258H322M342 258H606M648 258H730M770 258H970"/>
     <path d="M18 300H168M210 300H290M328 300H510M550 300H730M770 300H970M290 300V504M620 300V504"/>
   </g>
-  <g fill="none" stroke="#777" stroke-width=".65">
+  <g fill="none" stroke="#777" stroke-width=".8">
     <path d="M326 17V253M626 17V253M19 260H167M211 260H321M343 260H605M649 260H729M771 260H969"/>
     <path d="M19 302H167M211 302H289M329 302H509M551 302H729M771 302H969M292 302V503M622 302V503"/>
   </g>
 
   <!-- Prologue: desk, typewriter, lamp, globe, and plant -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
     <rect x="88" y="69" width="145" height="121"/>
     <path d="M104 101h108v39H104zM111 140v12m94-12v12M120 96h76v5h-76z"/>
     <rect x="137" y="84" width="38" height="21" rx="2"/><path d="M141 89h30m-30 4h30m-27 5h24m-38 7h49m-8 0v6m-34-6v6"/>
     <path d="M198 79l18-15 5 5-18 17m17-22 5-7m-9 31 9-1m-14-1 5 7"/>
-    <path d="M141 155h36v8h-36zM145 163v8m28-8v8"/>
+    <path d="M151 157h39v7h-39zM155 164v10m31-10v10m-27-17v-11q0-4 4-4h17q4 0 4 4v11"/>
     <circle cx="269" cy="50" r="19"/><path d="M250 50h38m-19-19c-8 9-8 29 0 38m0-38c8 9 8 29 0 38m0 0v8m-10 3h20m-15-3h10"/>
     <path d="M255 45c4-4 8-2 10 1l-4 5-7-1m14-10 5 4-4 4m-5 19 7-4 3 5-8 3z"/>
   </g>
@@ -51,20 +51,20 @@
   <text x="171" y="232" text-anchor="middle">prologue</text>
 
   <!-- Swimming: pool lanes, ladder, and towel bench -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <path d="M368 68h232v101H368zM381 85h207M381 112h207M381 139h207M381 166h207"/>
     <path d="M368 68l-16 0m16 27-16 0m16 27-16 0m16 27-16 0m16 20-16 0"/>
     <rect x="349" y="80" width="15" height="16"/><rect x="349" y="107" width="15" height="16"/><rect x="349" y="134" width="15" height="16"/>
     <path d="M414 77c9-4 16 5 25 1s16-4 24 1m-49 22c7-4 14 5 22 1s15-3 22 1m-44 20c9-4 17 5 26 1s16-4 25 1m-51 21c8-4 15 5 23 1s16-3 23 1m53-49c9-4 16 5 25 1s16-3 24 1m-47 22c9-4 16 5 25 1s15-4 23 1" stroke="#aaa" stroke-width=".9"/>
     <path d="M564 44v26m18-26v26m-18-20h18m-18 7h18m-18 7h18"/>
     <path d="M402 190h110v8H402zM408 198v12m98-12v12m-93-19h70"/>
-    <path d="M465 185v-10h21v10m-20 0h19l7 15h-32z"/>
-    <path d="M465 183c0-5 9-9 14-4l5 10h-17z" fill="#fffdfb"/>
+    <path d="M456 190v-14q0-5 5-5h17q5 0 5 5v14m-27 0h31l5 9h-41z" fill="#fffdfb"/>
+    <path d="M458 176h22m-21 3h19"/>
   </g>
   <text x="474" y="232" text-anchor="middle">swimming</text>
 
   <!-- Debate: board, lectern, and audience -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
     <rect x="700" y="40" width="175" height="75"/><rect x="704" y="44" width="167" height="67" stroke="#888" stroke-width=".8"/>
     <path d="M718 56h43m-43 8h36m-36 8h27m77-15h18v18h-18zM820 50l3-4 3 4v22h-6z"/>
     <path d="M781 121v-21m0 21-12 22m12-22 12 22m-27 0h54v6h-54zM773 149h17v27h-17zM766 176h31"/>
@@ -74,19 +74,19 @@
   <text x="786" y="232" text-anchor="middle">debate</text>
 
   <!-- Family: dining table and chairs on a rug -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
     <rect x="72" y="350" width="171" height="94"/>
-    <rect x="111" y="368" width="95" height="54"/>
+    <rect x="111" y="368" width="95" height="54" rx="2"/>
     <path d="M123 359v9m70-9v9M123 422v9m70-9v9M102 379h9m95 0h9m-113 34h9m95 0h9"/>
     <path d="M151 392c5-9 20-10 25-2 6 8-3 16-12 16s-19-6-13-14z"/>
     <circle cx="159" cy="397" r="4"/><circle cx="168" cy="394" r="4"/><circle cx="174" cy="399" r="4"/><circle cx="164" cy="403" r="4"/>
   </g>
   <use href="#chair" x="136" y="358"/><use href="#chair" x="182" y="358"/><use href="#chair" x="136" y="432"/><use href="#chair" x="182" y="432"/>
   <use href="#chair" x="102" y="390" transform="rotate(-90 102 390)"/><use href="#chair" x="216" y="390" transform="rotate(90 216 390)"/>
-  <text x="171" y="481" text-anchor="middle">family</text>
+  <text x="154" y="481" text-anchor="middle">family</text>
 
   <!-- Friends: sectional sofa, basketball hoop, table, and armchair -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
     <path d="M346 353q0-9 10-9h121q9 0 9 9v39h-17v-11H363v11h-17z" fill="#fffdfb"/>
     <path d="M363 347h38v45h-38zM401 347h39v34h-39zM440 347h37v34h-37zM346 365h17v52h-17zM346 417h52v17h-52zM363 392h35v25h-35zM398 392h79v17h-79zM398 409v25m79-25v25"/>
     <path d="M378 357l20-7 11 20-20 9zM492 356v43m-11 0h22m-18-43h14l8 9h-29z"/>
@@ -98,7 +98,7 @@
   <text x="455" y="481" text-anchor="middle">friends</text>
 
   <!-- Music: violin, bow, piano, and bench -->
-  <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
     <path d="M675 380c-7 2-9 9-5 14-4 6-1 12 6 13l3 28c2 11 17 11 19 0l3-28c7-1 10-8 5-14 4-5 1-11-6-13l-4-15h-17z"/>
     <path d="M687 365v79m-10-47h21m-11-12h10m-10 21h10M663 369l46 85"/>
     <path d="M806 377c10-18 30-39 55-54 22-14 41-7 35 13l-19 39c-5 12 1 19 11 27 11 9 14 20 3 31l-30 28c-12 11-30 10-42 1l-34-25 21-60z" fill="#fffdfb"/>
