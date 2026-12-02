@@ -63,18 +63,18 @@ button { font: inherit; }
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
 .room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
 .prologue-page { padding-top: 12vh; }
-.prologue-gallery { display: grid; grid-template-columns: 1.14fr .82fr 1.34fr; grid-template-rows: .92fr 1fr; gap: 10px; width: min(81.8vw, 1146px); height: min(32.8vw, 458px); margin: 0 auto; }
+.prologue-gallery { display: grid; grid-template-columns: 1.14fr .82fr 1.34fr; grid-template-rows: .92fr 1fr; gap: 6px; width: min(42vw, 630px); height: min(16.85vw, 252px); margin: 0 auto; }
 .prologue-photo { display: block; width: 100%; height: 100%; min-width: 0; object-fit: cover; }
 .prologue-photo-primary { grid-column: 1; grid-row: 1 / span 2; object-position: center 58%; }
 .prologue-photo-center-top { grid-column: 2; grid-row: 1; }
 .prologue-photo-center-bottom { grid-column: 2; grid-row: 2; }
 .prologue-photo-secondary { grid-column: 3; grid-row: 1 / span 2; object-position: center 55%; }
-.prologue-copy { width: min(42vw, 630px); margin: 4.5vh auto 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(16px, 1.2vw, 18px); line-height: 1.5; }
+.prologue-copy { width: min(42vw, 630px); margin: 4.5vh auto 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(15px, calc(1.2vw - 1px), 17px); line-height: 1.5; }
 .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-family: inherit; font-size: 1em; font-weight: 700; line-height: 1.3; }
 .prologue-copy p { margin: 0; }
 .prologue-copy p + p { margin-top: 1.45em; }
-.prologue-inline-photo { position: relative; left: 50%; width: min(48vw, 720px); max-width: calc(100vw - 48px); margin: 1.8em 0; transform: translateX(-50%); }
-.prologue-inline-photo img { display: block; width: 100%; height: auto; }
+.prologue-inline-photo { position: relative; left: 50%; width: min(42vw, 630px); max-width: calc(100vw - 48px); margin: 1.8em 0; padding: 12px; transform: translateX(-50%); background: #f1f0ed; border-radius: 14px; }
+.prologue-inline-photo img { display: block; width: 100%; height: auto; border: 1px solid #e6e4e1; border-radius: 9px; }
 .pool-frame { width: min(62.4vw, 1042px); aspect-ratio: var(--portrait-ratio); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
 .pool-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
@@ -100,14 +100,15 @@ button { font: inherit; }
   .room-page { min-height: 100svh; padding: 8vh 0 10vh; }
   .room-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
   .prologue-page { padding-top: 8vh; }
-  .prologue-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(2, 38vw); gap: 6px; width: 86vw; height: auto; }
+  .prologue-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(2, 31.8vw); gap: 5px; width: 72vw; height: auto; }
   .prologue-photo-primary { grid-column: 1; grid-row: 1; }
   .prologue-photo-center-top { grid-column: 2; grid-row: 1; }
   .prologue-photo-center-bottom { grid-column: 1; grid-row: 2; }
   .prologue-photo-secondary { grid-column: 2; grid-row: 2; }
-  .prologue-copy { width: 72vw; margin-top: 4vh; font-size: 16px; line-height: 1.5; }
-  .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-size: 16px; }
-  .prologue-inline-photo { width: 82vw; max-width: calc(100vw - 48px); }
+  .prologue-copy { width: 72vw; margin-top: 4vh; font-size: 15px; line-height: 1.5; }
+  .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-size: 15px; }
+  .prologue-inline-photo { width: 72vw; max-width: calc(100vw - 48px); padding: 8px; border-radius: 12px; }
+  .prologue-inline-photo img { border-radius: 7px; }
   .pool-frame { width: 86vw; padding: 3px; }
   .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
   .story-copy p { margin-bottom: 2.2vh; }
