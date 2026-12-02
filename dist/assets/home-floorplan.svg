@@ -64,6 +64,9 @@
     <path class="water-ripple ripple-one" d="M414 99c9-4 16 5 25 1s16-4 24 1m7-2c9-4 16 5 24 1s16-4 24 1"/>
     <path class="water-ripple ripple-two" d="M420 126c8-4 15 5 23 1s16-3 23 1m16-2c9-4 16 5 25 1s15-4 23 1"/>
     <path class="water-ripple ripple-three" d="M410 153c9-4 17 5 26 1s16-4 25 1m15-2c8-4 15 5 23 1s16-3 23 1"/>
+    <path class="water-ripple ripple-one ripple-set-two" d="M425 105c8-4 15 4 23 1s15-3 23 1m18-2c8-4 15 4 23 1s15-3 23 1"/>
+    <path class="water-ripple ripple-two ripple-set-two" d="M408 132c9-4 16 4 25 1s16-3 24 1m15-2c9-4 16 4 25 1s16-3 24 1"/>
+    <path class="water-ripple ripple-three ripple-set-two" d="M418 159c8-4 15 4 23 1s15-3 23 1m18-2c8-4 15 4 23 1s15-3 23 1"/>
     <path d="M564 44v26m18-26v26m-18-20h18m-18 7h18m-18 7h18"/>
     <path d="M402 190h110v8H402zM408 198v12m98-12v12m-93-19h70"/>
     <path d="M456 190v-14q0-5 5-5h17q5 0 5 5v14m-27 0h31l5 9h-41z" fill="#fffdfb"/>
@@ -76,10 +79,12 @@
     <rect x="700" y="40" width="175" height="75"/><rect x="704" y="44" width="167" height="67" stroke="#888" stroke-width=".8"/>
     <path d="M718 56h43m-43 8h36m-36 8h27m77-15h18v18h-18zM820 50l3-4 3 4v22h-6z"/>
     <path d="M781 121v-21m0 21-12 22m12-22 12 22m-27 0h54v6h-54zM773 149h17v27h-17zM766 176h31"/>
-    <path class="mic-wave mic-wave-left-outer" d="M775 89q-8 6 0 12"/>
-    <path class="mic-wave mic-wave-left-inner" d="M777 91q-5 4 0 8"/>
-    <path class="mic-wave mic-wave-right-inner" d="M785 91q5 4 0 8"/>
-    <path class="mic-wave mic-wave-right-outer" d="M787 89q8 6 0 12"/>
+    <path class="mic-wave mic-wave-left-outermost" d="M762 74q-23 21 0 42"/>
+    <path class="mic-wave mic-wave-left-outer" d="M768 80q-16 15 0 30"/>
+    <path class="mic-wave mic-wave-left-inner" d="M774 86q-10 9 0 18"/>
+    <path class="mic-wave mic-wave-right-inner" d="M788 86q10 9 0 18"/>
+    <path class="mic-wave mic-wave-right-outer" d="M794 80q16 15 0 30"/>
+    <path class="mic-wave mic-wave-right-outermost" d="M800 74q23 21 0 42"/>
     <path d="M781 100v-4m0-1c-4 0-4-6 0-6s4 6 0 6z" fill="#fffdfb"/>
   </g>
   <use href="#small-chair" x="698" y="150"/><use href="#small-chair" x="744" y="150"/><use href="#small-chair" x="834" y="150"/><use href="#small-chair" x="880" y="150"/>
@@ -128,18 +133,23 @@
   <style>
     text { fill: #171717; font: 500 16px Calibri, Arial, sans-serif; letter-spacing: 2px; }
     .lamp-glow { transform-box: fill-box; transform-origin: center; animation: lamp-pulse 4.8s ease-in-out infinite; }
-    .water-ripple { fill: none; stroke: #9a9a9a; stroke-width: 1.15; stroke-linecap: round; opacity: .58; transform-box: fill-box; transform-origin: center; animation: water-drift 5.6s ease-in-out infinite alternate; }
-    .ripple-two { animation-duration: 6.7s; animation-delay: -1.4s; }
-    .ripple-three { animation-duration: 4.9s; animation-delay: -2.1s; animation-direction: alternate-reverse; }
-    .mic-wave { fill: none; stroke: #777; stroke-width: 1.15; opacity: .18; transform-box: fill-box; transform-origin: center; animation: sound-wave 2.7s ease-in-out infinite; }
-    .mic-wave-left-inner, .mic-wave-right-inner { animation-delay: -.8s; }
-    .mic-wave-left-outer, .mic-wave-right-outer { animation-delay: -1.7s; }
+    .water-ripple { fill: none; stroke: #9a9a9a; stroke-width: 1.15; stroke-linecap: round; opacity: .58; transform-box: fill-box; transform-origin: center; animation: water-drift 3.2s ease-in-out infinite alternate; }
+    .ripple-two { animation-duration: 3.8s; animation-delay: -1.4s; }
+    .ripple-three { animation-duration: 2.9s; animation-delay: -2.1s; animation-direction: alternate-reverse; }
+    .ripple-set-two { opacity: .38; animation-direction: alternate-reverse; }
+    .ripple-set-two.ripple-one { animation-duration: 3.5s; animation-delay: -1.2s; }
+    .ripple-set-two.ripple-two { animation-duration: 3.1s; animation-delay: -2.3s; }
+    .ripple-set-two.ripple-three { animation-duration: 4s; animation-delay: -.7s; }
+    .mic-wave { fill: none; stroke: #777; stroke-width: 1.35; opacity: .18; transform-box: fill-box; transform-origin: center; animation: sound-wave 2.5s ease-in-out infinite; }
+    .mic-wave-left-inner, .mic-wave-right-inner { animation-delay: -.45s; }
+    .mic-wave-left-outer, .mic-wave-right-outer { animation-delay: -1.1s; }
+    .mic-wave-left-outermost, .mic-wave-right-outermost { animation-delay: -1.8s; }
     .piano-wave { opacity: .1; transform-box: fill-box; transform-origin: center; animation: piano-sound 3.8s ease-in-out infinite; }
     .piano-wave-two { animation-delay: -1.1s; }
     .piano-wave-three { animation-delay: -2.2s; }
     @keyframes lamp-pulse { 0%, 100% { opacity: .48; transform: scale(.92); } 50% { opacity: .92; transform: scale(1.08); } }
-    @keyframes water-drift { from { transform: translateX(-7px); } to { transform: translateX(7px); } }
-    @keyframes sound-wave { 0%, 100% { opacity: .12; transform: scale(.92); } 50% { opacity: .7; transform: scale(1.08); } }
+    @keyframes water-drift { from { transform: translateX(-10px); } to { transform: translateX(10px); } }
+    @keyframes sound-wave { 0%, 100% { opacity: .12; transform: scale(.9); } 50% { opacity: .78; transform: scale(1.14); } }
     @keyframes piano-sound { 0%, 100% { opacity: .06; transform: scale(.95); } 50% { opacity: .36; transform: scale(1.04); } }
     @media (prefers-reduced-motion: reduce) { .lamp-glow, .water-ripple, .mic-wave, .piano-wave { animation: none; } .lamp-glow { opacity: .7; } .water-ripple { opacity: .42; } .mic-wave, .piano-wave { opacity: .4; } }
   </style>
