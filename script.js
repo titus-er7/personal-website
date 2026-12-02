@@ -44,9 +44,13 @@ let hoveredRoom = null;
 let previewHoverRoom = null;
 let focusedRoom = null;
 let selectedRoom = null;
+let ignoredHoverRoom = null;
+let ignoredFocusRoom = null;
 
 function updateRooms() {
-  const activeRoom = hoveredRoom || focusedRoom || selectedRoom;
+  const activeHover = hoveredRoom === ignoredHoverRoom ? null : hoveredRoom;
+  const activeFocus = focusedRoom === ignoredFocusRoom ? null : focusedRoom;
+  const activeRoom = activeHover || activeFocus || selectedRoom;
   if (activeRoom) floorplan.dataset.active = activeRoom;
   else delete floorplan.dataset.active;
 
@@ -54,7 +58,7 @@ function updateRooms() {
     button.setAttribute("aria-pressed", String(selectedRoom === button.dataset.room));
   });
 
-  const focusedPhoto = photos[focusedRoom] ? focusedRoom : null;
+  const focusedPhoto = photos[activeFocus] ? activeFocus : null;
   const nextPreview = previewPinned ? previewRoom : focusedPhoto || previewHoverRoom;
   const photo = photos[nextPreview];
   if (photo) {
@@ -95,37 +99,63 @@ roomLinks.forEach((button) => {
   const room = button.dataset.room;
   button.addEventListener("pointerenter", () => {
     hoveredRoom = room;
+    if (ignoredHoverRoom !== room) ignoredHoverRoom = null;
     previewHoverRoom = photos[room] ? room : null;
     updateRooms();
   });
   button.addEventListener("pointerleave", () => {
     if (hoveredRoom === room) hoveredRoom = null;
+    if (ignoredHoverRoom === room) ignoredHoverRoom = null;
     updateRooms();
   });
   button.addEventListener("focus", () => {
     focusedRoom = room;
+    ignoredFocusRoom = null;
     updateRooms();
   });
   button.addEventListener("blur", () => {
     if (focusedRoom === room) focusedRoom = null;
+    if (ignoredFocusRoom === room) ignoredFocusRoom = null;
     updateRooms();
   });
   button.addEventListener("click", () => {
-    selectedRoom = selectedRoom === room ? null : room;
+    const isDeselecting = selectedRoom === room;
+    selectedRoom = isDeselecting ? null : room;
+    ignoredHoverRoom = isDeselecting ? room : null;
+    ignoredFocusRoom = isDeselecting && focusedRoom === room ? room : null;
     if (photos[room] && selectedRoom === room) {
       previewPinned = true;
       previewRoom = room;
     } else {
       previewPinned = false;
       previewRoom = null;
+      if (isDeselecting) previewHoverRoom = null;
     }
     updateRooms();
+  });
+});
+
+home.addEventListener("click", (event) => {
+  if (event.target.closest(".room-link, [data-open-room]")) return;
+  selectedRoom = null;
+  previewPinned = false;
+  previewRoom = null;
+  previewHoverRoom = null;
+  ignoredHoverRoom = hoveredRoom;
+  updateRooms();
+});
+
+roomPages.forEach((page) => {
+  page.addEventListener("click", (event) => {
+    if (event.target.closest(".pool-frame, .back-arrow")) return;
+    showPage("home");
   });
 });
 
 home.addEventListener("pointerleave", () => {
   hoveredRoom = null;
   previewHoverRoom = null;
+  ignoredHoverRoom = null;
   updateRooms();
 });
 window.addEventListener("popstate", () => showPage(location.hash.slice(1) || "home", false));
