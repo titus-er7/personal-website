@@ -18,11 +18,16 @@
       <path d="M-23 0l4-32q1-8 10-9 9-1 18 0 9 1 10 9l4 32z"/>
       <path class="detail" d="M-18-33q18-4 36 0"/>
     </g>
+    <g id="dinner-plate">
+      <ellipse rx="12" ry="8" stroke-width="1.8"/>
+      <ellipse rx="8.5" ry="5" stroke="#777" stroke-width="1.1"/>
+    </g>
     <path id="ripple" d="M0 0q5-3 10-1t10 1 10 0 10 0 10 0"/>
     <g id="piano-octave">
       <path d="M4 0v14m4-14v14m4-14v14m4-14v14m4-14v14m4-14v14m4-14v14" fill="none" stroke-width=".9"/>
       <path d="M4 0v8m4-8v8m8-8v8m4-8v8m4-8v8" fill="none" stroke-width="1.9"/>
     </g>
+    <rect id="piano-pressed-key" x=".4" y="8" width="3.2" height="12"/>
     <clipPath id="globe-face">
       <circle cx="440" cy="96" r="27"/>
     </clipPath>
@@ -81,7 +86,7 @@
       </g>
       <circle cx="440" cy="96" r="28"/>
       <path class="paper" d="M442 332q-3-1-9 1l5 26h39l6-26q-8-4-17 0z"/>
-      <path d="M461 331c-11-12-25-22-46-21 10-13 29-13 46 12-8-17-19-28-29-48 19 4 27 17 30 32 1-18 12-30 29-35-8 13-11 31-30 60 12-22 32-40 46-26-17 3-28 14-46 26 12-14 23-14 35-9m-36 9c-9-14-19-9-29 0"/>
+      <path class="plant-leaves" d="M461 331c-11-12-25-22-46-21 10-13 29-13 46 12-8-17-19-28-29-48 19 4 27 17 30 32 1-18 12-30 29-35-8 13-11 31-30 60 12-22 32-40 46-26-17 3-28 14-46 26 12-14 23-14 35-9m-36 9c-9-14-19-9-29 0"/>
     </g>
 
     <!-- Swimming: starting blocks, lanes with independent ripples, ladder, and towel bench. -->
@@ -112,15 +117,20 @@
       </g>
       <path d="M909 132V85m32 47V85m-32 9h32m-32 14h32m-32 14h32"/>
       <path d="m705 322 7-11h171l6 11v9H705zm0 0h184m-177 9v24h6v-24m158 0v24h6v-24m-163 8h156"/>
-      <path class="paper" d="M825 310q5-3 13-1t11 0 9 0 9 2v31q0 4-10 3-1 7-12 5-6 0-7-5h-10v-21q0-10-3-14z"/>
+      <path class="towel-drop" d="M847 344q-5 7 0 8 5-1 0-8z" fill="#777" stroke="none"/>
+      <path class="paper pool-towel" d="M825 310q5-3 13-1t11 0 9 0 9 2v31q0 4-10 3-1 7-12 5-6 0-7-5h-10v-21q0-10-3-14z"/>
     </g>
 
     <!-- Debate: whiteboard with notes, a lectern, microphone, and eight chairs. -->
     <g>
       <path d="M1270 196h-83V74h283v122h-82"/>
       <path class="detail" d="M1282 192h-91V78h275v114h-92m-151-92h65m-65 9h65m-65 9h40"/>
-      <path class="paper" d="M1214 132h18v23h-18zM1424 95h19v24h-19z"/>
-      <circle cx="1223" cy="132" r="2"/><circle cx="1433" cy="94" r="2"/>
+      <path class="paper" d="M1214 132h18v23h-18z"/>
+      <circle cx="1223" cy="132" r="2"/>
+      <g transform="translate(1433 94)">
+        <path class="paper board-note" d="M-9 1h19v24H-9z"/>
+        <circle r="2"/>
+      </g>
       <path d="m1393 107-10 2 4 28 27-4-3-15"/>
       <path d="M1310 206q8-24 27-36"/>
       <circle class="paper" cx="1341" cy="168" r="6"/>
@@ -133,13 +143,28 @@
       <use href="#audience-chair" x="1157" y="304"/><use href="#audience-chair" x="1222" y="304"/><use href="#audience-chair" x="1388" y="304"/><use href="#audience-chair" x="1453" y="304"/>
     </g>
 
-    <!-- Family: the dining set, rug, and bowl of fruit. -->
+    <!-- Family: the dining set, rug, plates, and bowl of fruit. -->
     <g>
       <rect class="detail" x="140" y="582" width="287" height="156"/>
-      <use href="#dining-chair" x="252" y="608"/><use href="#dining-chair" x="319" y="608"/>
+      <use href="#dining-chair" x="252" y="608"/>
+      <g class="dining-chair-pull">
+        <use href="#dining-chair" x="319" y="608"/>
+      </g>
       <use href="#dining-chair" transform="translate(252 686) rotate(180)"/><use href="#dining-chair" transform="translate(319 686) rotate(180)"/>
       <use href="#dining-chair" transform="translate(216 649) rotate(-90) scale(.87 .93)"/><use href="#dining-chair" transform="translate(357 649) rotate(90) scale(.87 .93)"/>
       <rect class="paper" x="208" y="606" width="157" height="86"/>
+      <g transform="translate(252 622)">
+        <use class="dining-plate" href="#dinner-plate"/>
+      </g>
+      <g transform="translate(319 622)">
+        <use class="dining-plate" href="#dinner-plate" style="--plate-delay: -1.2s"/>
+      </g>
+      <g transform="translate(252 676)">
+        <use class="dining-plate" href="#dinner-plate" style="--plate-delay: -2.4s"/>
+      </g>
+      <g transform="translate(319 676)">
+        <use class="dining-plate" href="#dinner-plate" style="--plate-delay: -3.6s"/>
+      </g>
       <path d="M266 648c0 20 46 22 46 0m-46 0c0-8 11-15 23-15s23 7 23 15c0 14-46 14-46 0z"/>
       <g class="paper" stroke-width="1.9">
         <circle cx="277" cy="647" r="6"/><circle cx="288" cy="640" r="7"/><circle cx="302" cy="645" r="6"/>
@@ -151,11 +176,17 @@
     <g>
       <path class="paper" d="M585 584q0-16 16-17c46-5 58-5 62 0 16-6 52-6 70-1 21-5 51-4 73 1q9 3 9 13v38q0 8-8 9h-13v-3c-16 5-45 4-61 0-21 4-47 3-70 1l-1 87q0 18-10 20l-59 1q-8 0-8-8v-15q-4-24 1-49-5-29-1-77z"/>
       <path d="M589 570l16 14m-19 59h18m-3 18h60m-75 52h75m-56-129c20-1 46-1 57-6m0-11v95m1-83c19 5 50 5 70 0m0-13v58m0-45c20 6 42 5 61 4m0 41v-41l15-15m-15 50h20m-208-30c-3 28 0 46-2 55-2 3-3 10-3 18 3 20 1 39-1 52"/>
-      <path class="paper" d="M600 596q20-3 36-15 4 17 15 31-21 4-36 14-5-16-15-30z"/>
+      <path class="paper sofa-pillow" d="M600 596q20-3 36-15 4 17 15 31-21 4-36 14-5-16-15-30z"/>
       <rect class="paper" x="702" y="655" width="102" height="55"/>
-      <path class="detail" d="M703 713h101m-82-24 12-6 6 10-13 6zm16-5 10-5 6 10-10 6zm28-20 16 4-6 15-15-4m19-10 9 3-6 16-10-3"/>
-      <path class="paper" d="M851 716q-12 9-7 15l43 30q8 4 15-6l22-39q4-6-1-10l-39-28q-8-5-12 9z"/>
-      <path d="m853 718 31 21q-3 10 4 21m-14-72 31 22q5 3 19 0m-19 0-21 29m7 18q12-5 20-19l13-22"/>
+      <path class="detail" d="M703 713h101M722 689l12-6 6 10-13 6zM766 664l16 4-6 15-15-4m19-10 9 3-6 16-10-3"/>
+      <g class="coffee-table-card">
+        <path class="detail paper" d="m738 684 10-5 6 10-10 6z"/>
+        <path d="m743 686 2-3 4 2-2 3z" fill="#555" stroke="none"/>
+      </g>
+      <g class="friends-armchair">
+        <path class="paper" d="M851 716q-12 9-7 15l43 30q8 4 15-6l22-39q4-6-1-10l-39-28q-8-5-12 9z"/>
+        <path d="m853 718 31 21q-3 10 4 21m-14-72 31 22q5 3 19 0m-19 0-21 29m7 18q12-5 20-19l13-22"/>
+      </g>
       <rect x="891" y="522" width="70" height="41"/>
       <rect class="detail" x="912" y="539" width="28" height="18"/>
       <path class="paper" d="M908 558q17-4 34 0v5q-17 4-34 0z"/>
@@ -178,6 +209,28 @@
       <path class="detail" d="M1347 628l72-81q8-8 20-11m-94 103 101 75"/>
       <g transform="translate(1340 635) rotate(37)">
         <path class="paper" d="M0 0h132v26H0z"/>
+        <g class="piano-key-presses" fill="#555" stroke="none">
+          <use href="#piano-pressed-key" x="8"/>
+          <use href="#piano-pressed-key" x="16" style="--key-delay: .16s"/>
+          <use href="#piano-pressed-key" x="20" style="--key-delay: .32s"/>
+          <use href="#piano-pressed-key" x="28" style="--key-delay: .48s"/>
+          <use href="#piano-pressed-key" x="36" style="--key-delay: .64s"/>
+          <use href="#piano-pressed-key" x="48" style="--key-delay: .82s"/>
+          <use href="#piano-pressed-key" x="56" style="--key-delay: .99s"/>
+          <use href="#piano-pressed-key" x="64" style="--key-delay: 1.17s"/>
+          <use href="#piano-pressed-key" x="76" style="--key-delay: 1.34s"/>
+          <use href="#piano-pressed-key" x="84" style="--key-delay: 1.51s"/>
+          <use href="#piano-pressed-key" x="100" style="--key-delay: 1.68s"/>
+          <use href="#piano-pressed-key" x="112" style="--key-delay: 1.86s"/>
+          <use href="#piano-pressed-key" x="124" style="--key-delay: 2.04s"/>
+          <use href="#piano-pressed-key" x="116" style="--key-delay: 2.24s"/>
+          <use href="#piano-pressed-key" x="104" style="--key-delay: 2.43s"/>
+          <use href="#piano-pressed-key" x="88" style="--key-delay: 2.62s"/>
+          <use href="#piano-pressed-key" x="72" style="--key-delay: 2.84s"/>
+          <use href="#piano-pressed-key" x="52" style="--key-delay: 3.06s"/>
+          <use href="#piano-pressed-key" x="32" style="--key-delay: 3.28s"/>
+          <use href="#piano-pressed-key" x="12" style="--key-delay: 3.54s"/>
+        </g>
         <rect x="4" y="7" width="124" height="14" stroke-width="1.3"/>
         <use href="#piano-octave" x="4" y="7"/><use href="#piano-octave" x="32" y="7"/><use href="#piano-octave" x="60" y="7"/><use href="#piano-octave" x="88" y="7"/>
         <path d="M120 7v14m4-14v14" stroke-width=".9"/><path d="M120 7v8m4-8v8" stroke-width="1.9"/>
@@ -207,6 +260,22 @@
     .typewriter-sheet { animation: typewriter-feed 2.6s steps(2, end) infinite; }
     .typewriter-ink { animation: typewriter-print 2.6s steps(4, end) infinite; }
     .globe-map { animation: globe-turn 8s linear infinite; }
+    .plant-leaves { transform-box: fill-box; transform-origin: center bottom; animation: plant-sway 5.8s ease-in-out infinite; }
+    .dining-chair-pull { animation: dining-chair-pull 7s ease-in-out -1.2s infinite; }
+    .dining-plate, .friends-armchair { transform-box: fill-box; transform-origin: center; }
+    .dining-plate { --tilt: 9deg; animation: gentle-rotation 4.8s ease-in-out var(--plate-delay, 0s) infinite; }
+    .friends-armchair { --tilt: 18deg; animation: gentle-rotation 6.2s ease-in-out -1s infinite; }
+    .coffee-table-card { transform-box: fill-box; transform-origin: center; animation: card-slide 5.4s ease-in-out -2.1s infinite; }
+    .pool-towel { transform-box: fill-box; transform-origin: center top; animation: towel-sway 4.6s ease-in-out -1.5s infinite; }
+    .towel-drop { opacity: 0; animation: towel-drip 4.6s ease-in -1.5s infinite; }
+    .board-note { transform-origin: 0 0; animation: note-flutter 6.4s ease-in-out -3.4s infinite; }
+    .sofa-pillow { transform-box: fill-box; transform-origin: center; animation: pillow-settle 6.8s ease-in-out -2.2s infinite; }
+    .piano-key-presses use {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center top;
+      animation: piano-keypress 4.6s ease-out var(--key-delay, 0s) infinite;
+    }
     .water-ripple {
       stroke: #93918d;
       stroke-width: 1.8;
@@ -239,6 +308,50 @@
       58%, 90% { stroke-dashoffset: 0; }
     }
     @keyframes globe-turn { to { transform: translateX(-112px); } }
+    @keyframes plant-sway {
+      0%, 100% { transform: rotate(0); }
+      28% { transform: rotate(-8deg); }
+      67% { transform: rotate(7deg); }
+    }
+    @keyframes dining-chair-pull {
+      0%, 18%, 82%, 100% { transform: translateY(0); }
+      37%, 62% { transform: translateY(-24px); }
+    }
+    @keyframes gentle-rotation {
+      0%, 100% { transform: rotate(0); }
+      25% { transform: rotate(var(--tilt)); }
+      75% { transform: rotate(calc(0deg - var(--tilt))); }
+    }
+    @keyframes card-slide {
+      0%, 20%, 82%, 100% { transform: translate(0, 0) rotate(0); }
+      42%, 60% { transform: translate(22px, 7px) rotate(20deg); }
+    }
+    @keyframes towel-sway {
+      0%, 100% { transform: skewX(0); }
+      32% { transform: skewX(-9deg); }
+      67% { transform: skewX(7deg); }
+    }
+    @keyframes towel-drip {
+      0%, 51% { opacity: 0; transform: translateY(0); }
+      55% { opacity: .72; transform: translateY(1px); }
+      68% { opacity: .55; transform: translateY(13px); }
+      74%, 100% { opacity: 0; transform: translateY(17px); }
+    }
+    @keyframes note-flutter {
+      0%, 49%, 89%, 100% { transform: rotate(0); }
+      60% { transform: rotate(-15deg); }
+      70% { transform: rotate(8deg); }
+      80% { transform: rotate(-4deg); }
+    }
+    @keyframes pillow-settle {
+      0%, 19%, 82%, 100% { transform: translate(0, 0) rotate(0); }
+      39% { transform: translate(-4px, -3px) rotate(-10deg); }
+      58%, 68% { transform: translate(3px, 5px) rotate(6deg); }
+    }
+    @keyframes piano-keypress {
+      0%, 8%, 100% { opacity: 0; transform: scaleY(1); }
+      1.5%, 4.5% { opacity: .82; transform: scaleY(.83); }
+    }
     @keyframes water-drift { from { transform: translateX(-8px); } to { transform: translateX(8px); } }
     @keyframes sound-wave { 0%, 100% { opacity: .12; transform: scale(.93); } 50% { opacity: .78; transform: scale(1.07); } }
     @keyframes violin-sound {
@@ -247,7 +360,9 @@
     }
     @media (prefers-reduced-motion: reduce) {
       .lamp-glow, .typewriter-key, .typewriter-sheet, .typewriter-ink, .globe-map,
-      .water-ripple, .mic-wave, .violin-wave { animation: none; }
+      .plant-leaves, .dining-chair-pull, .dining-plate, .friends-armchair, .coffee-table-card, .pool-towel,
+      .towel-drop, .board-note, .sofa-pillow, .piano-key-presses use, .water-ripple,
+      .mic-wave, .violin-wave { animation: none; }
       .typewriter-ink { stroke-dashoffset: 20; }
       .lamp-glow { opacity: .7; }
       .water-ripple, .mic-wave, .violin-wave { opacity: .4; }
