@@ -23,11 +23,8 @@ button { font: inherit; }
 .home-page { position: relative; display: grid; grid-template-columns: 20.1% 1fr; min-height: 100svh; overflow: hidden; }
 .home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
 .wordmark { position: absolute; left: 22.5%; top: 25.3%; color: #171717; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(30px, 2.75vw, 45px); font-weight: 500; letter-spacing: 2px; line-height: 1; text-decoration: none; white-space: nowrap; }
-.bio-list { position: absolute; top: 35%; left: 22.5%; margin: 0; padding: 0; color: #171717; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; list-style: none; transition: opacity .16s ease, visibility .16s; }
-.home-page.room-interacting .bio-list { opacity: 0; visibility: hidden; pointer-events: none; }
-.bio-list li::before { content: "- "; }
-.sidebar-tools { position: absolute; top: 43%; left: 0; right: 8%; display: grid; gap: 13px; margin: 0; padding: 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; transition: opacity .16s ease, visibility .16s; }
-.sidebar-tools button { position: relative; display: block; min-height: 22px; border: 0; padding: 0 0 0 calc(22.5% + .75em); background: transparent; color: inherit; text-align: left; letter-spacing: .04em; cursor: pointer; }
+.sidebar-tools { position: absolute; top: 35%; left: 0; right: 8%; display: grid; gap: 13px; margin: 0; padding: 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; transition: opacity .16s ease, visibility .16s; }
+.sidebar-tools button { position: relative; display: block; min-height: 22px; border: 0; padding: 0 0 0 calc(22.5% + .6em); background: transparent; color: inherit; text-align: left; letter-spacing: .04em; cursor: pointer; }
 .sidebar-tools button svg { position: absolute; top: 50%; left: calc(22.5% - 22px); width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .sidebar-tools button:hover span, .sidebar-tools button[aria-pressed="true"] span { background: #e2e0dd; }
 .sidebar-tools button:focus-visible { outline: 1px solid #171717; outline-offset: 3px; }
@@ -86,11 +83,10 @@ button { font: inherit; }
 
 @media (max-width: 700px) {
   .home-page { display: block; min-height: 100svh; overflow: auto; padding: 0 0 7vh; }
-  .home-sidebar { min-height: 0; height: 340px; border: 0; border-bottom: 1.5px solid #171717; }
+  .home-sidebar { min-height: 0; height: 250px; border: 0; border-bottom: 1.5px solid #171717; }
   .wordmark { top: 18px; left: 7vw; font-size: 34px; }
-  .bio-list { top: 78px; left: 7vw; font-size: 14px; line-height: 1.35; }
-  .sidebar-tools { top: 154px; left: 0; right: auto; width: 100%; gap: 10px; font-size: 14px; }
-  .sidebar-tools button { min-height: 22px; padding-left: calc(7vw + 1.1em); }
+  .sidebar-tools { top: 78px; left: 0; right: auto; width: 100%; gap: 10px; font-size: 14px; }
+  .sidebar-tools button { min-height: 22px; padding-left: calc(7vw + .6em); }
   .sidebar-tools button svg { left: 7vw; }
   .home-arrow { top: 24px; right: 8vw; width: 42px; height: 42px; transform: none; opacity: 0; visibility: hidden; pointer-events: none; }
   .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
