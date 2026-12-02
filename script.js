@@ -105,6 +105,7 @@ roomLinks.forEach((button) => {
   });
   button.addEventListener("pointerleave", () => {
     if (hoveredRoom === room) hoveredRoom = null;
+    if (previewHoverRoom === room) previewHoverRoom = null;
     if (ignoredHoverRoom === room) ignoredHoverRoom = null;
     updateRooms();
   });
