@@ -39,7 +39,7 @@ button { font: inherit; }
 .home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
 .home-arrow svg { width: 27px; height: 20px; }
 .home-arrow:hover { transform: translateX(5px); }
-.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transition: transform .28s ease, filter .28s ease; }
+.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(92%, 1100px); margin-top: 20vh; transition: transform .28s ease, filter .28s ease; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
 .home-page.perspective-mode .floorplan-wrap { transform: perspective(1100px) rotateX(3deg) scale(.985); }
 .floorplan { display: block; width: 100%; height: auto; }
@@ -52,12 +52,12 @@ button { font: inherit; }
 .floorplan-wrap[data-active="friends"] .room-highlight[data-room="friends"],
 .floorplan-wrap[data-active="music"] .room-highlight[data-room="music"] { opacity: .42; }
 .room-link { position: absolute; border: 0; border-radius: 2px; padding: 0; background: transparent; cursor: pointer; z-index: 2; }
-.room-prologue { top: 3.27%; left: 1.82%; width: 31.38%; height: 42.31%; }
-.room-swimming { top: 3.27%; left: 34%; width: 31.68%; height: 42.31%; }
-.room-debate { top: 3.27%; left: 66.9%; width: 30.87%; height: 42.31%; }
-.room-family { top: 58.85%; left: 1.82%; width: 26.72%; height: 37.31%; }
-.room-friends { top: 58.85%; left: 29.35%; width: 29.66%; height: 37.31%; }
-.room-music { top: 58.85%; left: 60.32%; width: 37.45%; height: 37.31%; }
+.room-prologue { top: 3.08%; left: 1.82%; width: 30.97%; height: 46.54%; }
+.room-swimming { top: 3.08%; left: 32.79%; width: 30.36%; height: 46.54%; }
+.room-debate { top: 3.08%; left: 63.16%; width: 35%; height: 46.54%; }
+.room-family { top: 58.08%; left: 1.82%; width: 27.53%; height: 38.85%; }
+.room-friends { top: 58.08%; left: 29.35%; width: 33.4%; height: 38.85%; }
+.room-music { top: 58.08%; left: 62.75%; width: 35.43%; height: 38.85%; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
 
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
