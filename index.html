@@ -3,23 +3,43 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f2ec" />
-    <meta name="description" content="A graphite panorama of places that stay with us." />
-    <title>Titus Er — Graphite Panorama</title>
+    <meta name="theme-color" content="#fffdfb" />
+    <meta name="description" content="Titus Er — a map of the rooms and routines that make a life." />
+    <title>Titus Er — Rooms</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page" id="main">
-      <figure class="panorama" aria-label="A graphite panorama of a swimming pool, the University of Virginia Rotunda, and Marina Bay in Singapore">
-        <div class="panorama-artwork">
-          <img class="panorama-image" src="assets/landmark-panorama.png" alt="A soft pencil panorama: an indoor swimming pool fades into the University of Virginia Rotunda and Marina Bay Sands across the water." fetchpriority="high" />
-          <canvas class="panorama-canvas" aria-hidden="true"></canvas>
+    <main id="main">
+      <section class="home-page" id="home" aria-label="Home">
+        <aside class="home-sidebar">
+          <a class="wordmark" href="#home">Titus Er</a>
+          <div class="swimming-preview" aria-hidden="true">
+            <span>Swimming</span>
+            <img src="assets/swimming-thumbnail.png" alt="" />
+          </div>
+          <button class="home-arrow" type="button" aria-label="Open swimming page" data-open-swimming>
+            <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h29M21 2l10 10-10 10" /></svg>
+          </button>
+        </aside>
+        <div class="floorplan-wrap">
+          <img class="floorplan" src="assets/home-floorplan.png" alt="A hand-drawn floorplan with rooms for prologue, swimming, debate, family, friends, and music." />
+          <button class="room-link" type="button" aria-label="Show swimming preview" aria-pressed="false"></button>
         </div>
-        <figcaption class="panorama-caption">
-          <span class="signature">Titus</span>
-          <span class="section-labels"><span>about</span><span>thoughts</span></span>
-        </figcaption>
-      </figure>
+      </section>
+
+      <section class="swimming-page" id="swimming" aria-label="Swimming" hidden>
+        <h1>Swimming</h1>
+        <figure class="pool-frame">
+          <img src="assets/swimming-pool.png" alt="Black and white view across an indoor swimming pool, lane rope in the foreground." />
+        </figure>
+        <div class="story-copy">
+          <p>Swimming has been a constant in my life for as long as I can remember. It has taught me discipline, routine, and how to push through when progress is slow. The pool is a place where effort is simple and measurable, and where small improvements compound over time.</p>
+          <p>More than the sport itself, swimming has given me a community and a sense of structure. Early morning practices, long sets, and shared goals have been a grounding part of my life, and continue to shape how I approach other areas, from academics to work.</p>
+        </div>
+        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
+          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
+        </button>
+      </section>
     </main>
     <script src="script.js" defer></script>
   </body>

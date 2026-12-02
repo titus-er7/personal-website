@@ -1,33 +1,62 @@
 :root {
   color-scheme: light;
-  --paper: #f6f2ec;
+  --paper: #fffdfb;
+  --ink: #111;
 }
 
 * { box-sizing: border-box; }
 html, body { width: 100%; min-height: 100%; margin: 0; }
-body { min-height: 100svh; overflow: hidden; background: var(--paper); }
-.page { width: 100%; height: 100svh; display: grid; place-items: center; background: var(--paper); }
-.page::before { content: ""; position: fixed; inset: clamp(11px, 1.2vw, 21px); border: 1.5px solid #171717; pointer-events: none; z-index: 10; }
-.panorama { position: relative; width: min(92vw, 1600px); margin: 0; display: grid; grid-template-rows: auto auto; }
-.panorama-artwork { position: relative; justify-self: center; width: min(100%, 168svh, 1680px); aspect-ratio: 3 / 1; }
-.panorama-image, .panorama-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
-.panorama-image { opacity: 1; transition: opacity .45s ease; }
-.panorama-canvas { opacity: 0; }
-.drawing-pending .panorama-image, .drawing-active .panorama-image { opacity: 0; }
-.drawing-active .panorama-image { transition: none; }
-.drawing-active .panorama-canvas { opacity: 1; }
-.drawing-finished .panorama-image { opacity: 1; }
-.drawing-finished .panorama-canvas { opacity: 0; transition: opacity .45s ease; }
-.panorama-caption { display: flex; align-items: center; justify-content: space-between; justify-self: center; width: min(100%, 168svh, 1680px); padding: 11px 0 0; color: #191919; font: 400 16px/1.2 "Times New Roman", Times, serif; }
-.signature { font-style: italic; font-weight: 400; }
-.section-labels { display: flex; gap: clamp(25px, 4vw, 58px); }
+body { min-height: 100svh; background: var(--paper); color: var(--ink); font-family: "Times New Roman", Times, serif; }
+button, a { color: inherit; }
+button { font: inherit; }
+[hidden] { display: none !important; }
 
-@media (max-width: 620px) {
-  .panorama { width: 90vw; }
-  .panorama-artwork, .panorama-caption { width: min(100%, 126svh, 1260px); }
-  .panorama-caption { padding-top: 8px; font-size: 14px; }
+.home-page { position: relative; display: grid; grid-template-columns: 20.1% 1fr; min-height: 100svh; overflow: hidden; }
+.home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
+.wordmark { position: absolute; left: 22.5%; top: 25.3%; text-decoration: none; font-size: clamp(30px, 2.75vw, 45px); line-height: 1; white-space: nowrap; }
+.swimming-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+.swimming-preview span { display: block; margin: 0 0 12px 2px; font-size: clamp(12px, 1.1vw, 17px); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.swimming-preview img { display: block; width: 100%; height: auto; }
+.home-page.preview-active .swimming-preview { opacity: 1; visibility: visible; transform: translateY(0); }
+.home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.home-arrow { top: 47.1%; right: 3px; width: 43px; height: 42px; transform: translateX(50%); z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+.home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
+.home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
+.home-arrow:hover, .back-arrow:hover { transform: translateX(50%) translateX(5px); }
+.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(74%, 988px); margin-top: 24.3vh; }
+.floorplan { display: block; width: 100%; height: auto; }
+.room-link { position: absolute; top: 2%; left: 33.1%; width: 32.8%; height: 44%; border: 0; border-radius: 2px; background: transparent; cursor: pointer; }
+.room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
+
+.swimming-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
+.swimming-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
+.pool-frame { width: min(62.4vw, 1042px); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
+.pool-frame img { display: block; width: 100%; height: auto; }
+.story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
+.story-copy p { margin: 0 0 2.5vh; }
+.back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
+.back-arrow:hover { transform: translateX(-5px); }
+
+@media (max-width: 700px) {
+  .home-page { display: block; min-height: 100svh; overflow: auto; padding: 0 0 7vh; }
+  .home-sidebar { min-height: 0; height: 92px; border: 0; border-bottom: 1.5px solid #171717; }
+  .wordmark { top: 26px; left: 7vw; font-size: 34px; }
+  .home-arrow { top: 24px; right: 8vw; width: 42px; height: 42px; transform: none; opacity: 0; visibility: hidden; pointer-events: none; }
+  .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
+  .home-page.preview-active .home-arrow:hover { transform: translateX(5px); }
+  .swimming-preview { position: relative; top: auto; left: auto; width: 82vw; margin: 7vh auto 0; }
+  .home-page.preview-active .home-sidebar { height: auto; padding: 92px 0 5vh; }
+  .home-page:not(.preview-active) .swimming-preview { display: none; }
+  .home-arrow:hover { transform: translateX(5px); }
+  .floorplan-wrap { width: min(112vw, 650px); margin: 11vh auto 0; }
+  .swimming-page { min-height: 100svh; padding: 8vh 0 10vh; }
+  .swimming-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
+  .pool-frame { width: 86vw; padding: 3px; }
+  .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
+  .story-copy p { margin-bottom: 2.2vh; }
+  .back-arrow { position: absolute; top: 18px; right: 6vw; width: 42px; height: 42px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .panorama-image { transition: none; }
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; }
 }
