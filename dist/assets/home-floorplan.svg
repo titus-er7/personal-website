@@ -108,23 +108,26 @@
 
   <!-- Friends: sectional sofa, basketball hoop, table, and armchair -->
   <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M346 353q0-9 10-9h121q9 0 9 9v39h-17v-11H363v11h-17z" fill="#fffdfb"/>
-    <path d="M363 347h38v45h-38zM401 347h39v34h-39zM440 347h37v34h-37zM346 365h17v52h-17zM346 417h52v17h-52zM363 392h35v25h-35zM398 392h79v17h-79zM398 409v25m79-25v25"/>
-    <path d="M378 357l20-7 11 20-20 9zM492 356v43m-11 0h22m-18-43h14l8 9h-29z"/>
-    <rect x="501" y="328" width="40" height="26"/><path d="M506 333h30m-15 21v12m-9 0h18"/>
-    <rect x="423" y="407" width="63" height="35"/><path d="M429 413h50m-50 7h50m-50 7h38"/>
-    <path d="M508 433l19-21 27 16-18 25zM516 442l20-20m-15 26 21-21"/>
+    <path d="M346 353q0-9 10-9h121q9 0 9 9v39h-17v-11H363v11h-17z" fill="#fffdfb" transform="translate(0 -8)"/>
+    <path d="M363 347h38v45h-38zM401 347h39v34h-39zM440 347h37v34h-37zM346 365h17v52h-17zM346 417h52v17h-52zM363 392h35v25h-35zM398 392h79v17h-79zM398 409v25m79-25v25" transform="translate(0 -8)"/>
+    <path d="M378 357l20-7 11 20-20 9z" transform="translate(0 -8)"/>
+    <path d="M492 356v43m-11 0h22m-18-43h14l8 9h-29z" transform="translate(0 -8)"/>
+    <rect x="501" y="328" width="40" height="26" transform="translate(0 -8)"/><path d="M506 333h30m-15 21v12m-9 0h18" transform="translate(0 -8)"/>
+    <rect x="423" y="407" width="63" height="35" transform="translate(13 -29)"/><path d="M429 413h50m-50 7h50m-50 7h38" transform="translate(13 -29)"/>
+    <path d="M508 433l19-21 27 16-18 25zM516 442l20-20m-15 26 21-21" transform="translate(0 -20)"/>
     <circle cx="559" cy="454" r="9"/><path d="M553 448c5 2 9 6 10 12m-10-13c0 5 4 10 10 13"/>
   </g>
   <text x="455" y="481" text-anchor="middle">friends</text>
 
   <!-- Music: violin, bow, piano, and bench -->
   <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M675 380c-7 2-9 9-5 14-4 6-1 12 6 13l3 28c2 11 17 11 19 0l3-28c7-1 10-8 5-14 4-5 1-11-6-13l-4-15h-17z"/>
-    <path d="M687 365v79m-10-47h21m-11-12h10m-10 21h10M663 369l46 85"/>
-    <path d="M806 377c10-18 30-39 55-54 22-14 41-7 35 13l-19 39c-5 12 1 19 11 27 11 9 14 20 3 31l-30 28c-12 11-30 10-42 1l-34-25 21-60z" fill="#fffdfb"/>
-    <path d="M806 377l63 37m-49-51 52 31m-58-20 52 31m-59-18 52 32m-63-12 47 28m-46-18 39 24m-70-61-17 53m37-65-18 55m38-65-20 59m38-67-19 58"/>
-    <path d="M759 438h51v9h-51zM765 447v10m39-10v10"/>
+    <path d="M675 380c-7 2-9 9-5 14-4 6-1 12 6 13l3 28c2 11 17 11 19 0l3-28c7-1 10-8 5-14 4-5 1-11-6-13l-4-15h-17z" transform="translate(5 -6)"/>
+    <path d="M687 365v79m-10-47h21m-11-12h10m-10 21h10" transform="translate(5 -6)"/>
+    <path d="M681 398c-4 2-4 8 0 10m17-10c4 2 4 8 0 10m-17 1q8 4 17 0m-9 18v8" transform="translate(5 -6)"/>
+    <path d="M716 356l29 78"/>
+    <path d="M806 377c10-18 30-39 55-54 22-14 41-7 35 13l-19 39c-5 12 1 19 11 27 11 9 14 20 3 31l-30 28c-12 11-30 10-42 1l-34-25 21-60z" fill="#fffdfb" transform="translate(0 462) scale(1 1.1) translate(0 -462)"/>
+    <path d="M806 377l63 37m-49-51 52 31m-58-20 52 31m-59-18 52 32m-63-12 47 28m-46-18 39 24m-70-61-17 53m37-65-18 55m38-65-20 59m38-67-19 58" transform="translate(6 -9)"/>
+    <path d="M759 438h51v9h-51zM765 447v10m39-10v10" transform="translate(-10 -7)"/>
   </g>
   <g fill="none" stroke="#777" stroke-width="1.25" stroke-linecap="round">
     <path class="piano-wave piano-wave-one" d="M870 317q8-8 16 0"/>
