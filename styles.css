@@ -16,7 +16,7 @@ button { font: inherit; }
 .home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
 .wordmark { position: absolute; left: 22.5%; top: 25.3%; font-family: Calibri, Arial, sans-serif; text-decoration: none; font-size: clamp(30px, 2.75vw, 45px); line-height: 1; white-space: nowrap; }
 .room-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
-.room-preview span { display: block; margin: 0 0 12px 2px; font-size: clamp(12px, 1.1vw, 17px); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.room-preview span { display: block; margin: 0 0 12px 2px; font-family: Calibri, Arial, sans-serif; font-size: clamp(12px, 1.1vw, 17px); font-weight: 500; letter-spacing: .04em; text-transform: none; }
 .room-preview img { display: block; width: 100%; aspect-ratio: var(--portrait-ratio); object-fit: cover; border: 1px solid #171717; }
 .home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
 .home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }

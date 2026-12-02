@@ -62,7 +62,7 @@ function updateRooms() {
   const nextPreview = previewPinned ? previewRoom : focusedPhoto || previewHoverRoom;
   const photo = photos[nextPreview];
   if (photo) {
-    previewLabel.textContent = photo.label;
+    previewLabel.textContent = photo.label.toLowerCase();
     previewImage.src = photo.src;
     previewImage.alt = photo.alt;
     previewButton.setAttribute("aria-label", `Open ${photo.label} page`);

@@ -70,6 +70,7 @@
   </g>
   <use href="#flower" x="45" y="40"/>
   <use href="#portrait" x="28" y="82"/><use href="#portrait" x="28" y="118"/><use href="#portrait" x="28" y="154"/>
+  <text x="157" y="213" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">prologue</text>
 
   <!-- Swimming room: pool lanes and goggles -->
   <g fill="none" stroke="#171717" stroke-width="1.6">
@@ -85,6 +86,7 @@
     </g>
     <g transform="translate(585 41)" stroke-width="1.6"><ellipse cx="-10" cy="0" rx="10" ry="8"/><ellipse cx="10" cy="0" rx="10" ry="8"/><path d="M0 0h-1M-20-2l-7-4M20-2l7-4"/></g>
   </g>
+  <text x="493" y="213" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">swimming</text>
 
   <!-- Debate room -->
   <g fill="none" stroke="#171717" stroke-width="1.6">
@@ -92,6 +94,7 @@
     <g fill="#fffdfb"><rect x="713" y="101" width="72" height="27"/><rect x="871" y="101" width="72" height="27"/><rect x="713" y="153" width="72" height="27"/><rect x="871" y="153" width="72" height="27"/></g>
     <path d="M720 128v7m12-7v7m12-7v7m12-7v7m12-7v7M878 128v7m12-7v7m12-7v7m12-7v7m12-7v7M720 180v7m12-7v7m12-7v7m12-7v7m12-7v7M878 180v7m12-7v7m12-7v7m12-7v7m12-7v7"/>
   </g>
+  <text x="822" y="213" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">debate</text>
 
   <!-- Family room -->
   <use href="#portrait" x="29" y="348"/><use href="#portrait" x="29" y="384"/><use href="#portrait" x="29" y="420"/><use href="#portrait" x="29" y="456"/>
@@ -101,6 +104,7 @@
     <path d="M140 350v9m42-9v9M140 433v9m42-9v9M119 371h9m65 0h9M119 419h9m65 0h9"/>
     <use href="#flowerpot" x="161" y="393"/>
   </g>
+  <text x="159" y="488" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">family</text>
 
   <!-- Friends room -->
   <g fill="none" stroke="#171717" stroke-width="1.6">
@@ -110,6 +114,7 @@
     <rect x="376" y="381" width="72" height="32"/><path d="M388 413v5m49-5v5"/>
     <path d="M503 412l27-29 30 28-27 29z"/><path d="M519 427l25-25"/><circle cx="567" cy="438" r="8"/>
   </g>
+  <text x="435" y="488" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">friends</text>
 
   <!-- Music room -->
   <g fill="none" stroke="#171717" stroke-width="1.6">
@@ -121,6 +126,7 @@
     <path d="M649 408c0-7 4-12 10-12l5-29c1-6 9-6 10 0l5 29c6 1 10 6 10 13 0 9-7 17-20 17s-20-8-20-18z"/>
     <path d="M669 370v51m-8-24h17m-9-7h8m-8 14h8"/>
   </g>
+  <text x="788" y="488" text-anchor="middle" font-family="Calibri,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="2">music</text>
 
   <!-- Hallway plants -->
   <use href="#flower" x="45" y="274"/><use href="#flower" x="944" y="274"/>
