@@ -2,6 +2,7 @@
   color-scheme: light;
   --paper: #fffdfb;
   --ink: #111;
+  --portrait-ratio: 0.84;
 }
 
 * { box-sizing: border-box; }
@@ -16,7 +17,7 @@ button { font: inherit; }
 .wordmark { position: absolute; left: 22.5%; top: 25.3%; text-decoration: none; font-size: clamp(30px, 2.75vw, 45px); line-height: 1; white-space: nowrap; }
 .room-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
 .room-preview span { display: block; margin: 0 0 12px 2px; font-size: clamp(12px, 1.1vw, 17px); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
-.room-preview img { display: block; width: 100%; height: auto; border: 1px solid #171717; }
+.room-preview img { display: block; width: 100%; aspect-ratio: var(--portrait-ratio); object-fit: cover; border: 1px solid #171717; }
 .home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
 .home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
 .home-arrow { top: 47.1%; right: 3px; width: 43px; height: 42px; transform: translateX(50%); z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s; }
@@ -44,8 +45,8 @@ button { font: inherit; }
 
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
 .room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
-.pool-frame { width: min(62.4vw, 1042px); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
-.pool-frame img { display: block; width: 100%; height: auto; }
+.pool-frame { width: min(62.4vw, 1042px); aspect-ratio: var(--portrait-ratio); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
+.pool-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
 .story-copy p { margin: 0 0 2.5vh; }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
