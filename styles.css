@@ -72,6 +72,9 @@ button { font: inherit; }
 .prologue-copy { width: min(48vw, 720px); margin: 4.5vh auto 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(16px, 1.2vw, 18px); line-height: 1.5; }
 .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-family: inherit; font-size: 1em; font-weight: 700; line-height: 1.3; }
 .prologue-copy p { margin: 0; }
+.prologue-copy p + p { margin-top: 1.45em; }
+.prologue-inline-photo { width: 100%; margin: 1.8em 0; }
+.prologue-inline-photo img { display: block; width: 100%; height: auto; }
 .pool-frame { width: min(62.4vw, 1042px); aspect-ratio: var(--portrait-ratio); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
 .pool-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
