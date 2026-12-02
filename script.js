@@ -6,7 +6,7 @@ const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
 const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
-const viewModes = ["furnish", "perspective", "animate"];
+const viewModes = ["furnish", "perspective"];
 const photos = {
   prologue: {
     label: "Prologue",
