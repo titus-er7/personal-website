@@ -1,10 +1,32 @@
 const home = document.querySelector("#home");
-const swimming = document.querySelector("#swimming");
 const floorplan = document.querySelector(".floorplan-wrap");
+const roomPages = [...document.querySelectorAll(".room-page")];
 const roomLinks = [...document.querySelectorAll(".room-link")];
+const previewLabel = document.querySelector("#preview-label");
+const previewImage = document.querySelector("#preview-image");
+const previewButton = document.querySelector("[data-open-room]");
+const photos = {
+  swimming: {
+    label: "Swimming",
+    src: "assets/swimming-team.jpeg",
+    alt: "The swim team gathered together in the pool.",
+  },
+  family: {
+    label: "Family",
+    src: "assets/family-photo.jpeg",
+    alt: "A family gathered together on a couch.",
+  },
+  music: {
+    label: "Music",
+    src: "assets/music-photo.jpeg",
+    alt: "A student music group standing with their teacher and instruments.",
+  },
+};
+
 let previewPinned = false;
+let previewRoom = null;
 let hoveredRoom = null;
-let previewHover = false;
+let previewHoverRoom = null;
 let focusedRoom = null;
 let selectedRoom = null;
 
@@ -17,33 +39,47 @@ function updateRooms() {
     button.setAttribute("aria-pressed", String(selectedRoom === button.dataset.room));
   });
 
-  const showPreview = previewPinned || previewHover || focusedRoom === "swimming";
-  home.classList.toggle("preview-active", showPreview);
+  const focusedPhoto = photos[focusedRoom] ? focusedRoom : null;
+  const nextPreview = previewPinned ? previewRoom : focusedPhoto || previewHoverRoom;
+  const photo = photos[nextPreview];
+  if (photo) {
+    previewLabel.textContent = photo.label;
+    previewImage.src = photo.src;
+    previewImage.alt = photo.alt;
+    previewButton.setAttribute("aria-label", `Open ${photo.label} page`);
+  }
+  home.classList.toggle("preview-active", Boolean(photo));
 }
 
 function showPage(page, updateHistory = true) {
-  const showSwimming = page === "swimming";
-  home.hidden = showSwimming;
-  swimming.hidden = !showSwimming;
-  document.title = showSwimming ? "Swimming — Titus Er" : "Titus Er — Rooms";
+  const room = roomPages.find((section) => section.id === page);
+  const activePage = room ? page : "home";
+  home.hidden = activePage !== "home";
+  roomPages.forEach((section) => {
+    section.hidden = section.id !== activePage;
+  });
+
+  const title = activePage === "home" ? "Titus Er — Rooms" : `${photos[activePage]?.label || "Room"} — Titus Er`;
+  document.title = title;
   if (updateHistory) {
-    const nextHash = showSwimming ? "#swimming" : "#home";
-    if (location.hash !== nextHash) history.pushState({ page }, "", nextHash);
+    const nextHash = activePage === "home" ? "#home" : `#${activePage}`;
+    if (location.hash !== nextHash) history.pushState({ page: activePage }, "", nextHash);
   }
   window.scrollTo(0, 0);
 }
 
-document.querySelectorAll("[data-open-swimming]").forEach((button) => {
-  button.addEventListener("click", () => showPage("swimming"));
+document.querySelectorAll("[data-open-room]").forEach((button) => {
+  button.addEventListener("click", () => showPage(previewRoom || "swimming"));
 });
 document.querySelectorAll("[data-open-home]").forEach((button) => {
   button.addEventListener("click", () => showPage("home"));
 });
+
 roomLinks.forEach((button) => {
   const room = button.dataset.room;
   button.addEventListener("pointerenter", () => {
     hoveredRoom = room;
-    previewHover = room === "swimming";
+    previewHoverRoom = photos[room] ? room : null;
     updateRooms();
   });
   button.addEventListener("pointerleave", () => {
@@ -60,14 +96,21 @@ roomLinks.forEach((button) => {
   });
   button.addEventListener("click", () => {
     selectedRoom = selectedRoom === room ? null : room;
-    previewPinned = room === "swimming" && selectedRoom === room ? !previewPinned : false;
+    if (photos[room] && selectedRoom === room) {
+      previewPinned = true;
+      previewRoom = room;
+    } else {
+      previewPinned = false;
+      previewRoom = null;
+    }
     updateRooms();
   });
 });
+
 home.addEventListener("pointerleave", () => {
   hoveredRoom = null;
-  previewHover = false;
+  previewHoverRoom = null;
   updateRooms();
 });
-window.addEventListener("popstate", () => showPage(location.hash === "#swimming" ? "swimming" : "home", false));
-showPage(location.hash === "#swimming" ? "swimming" : "home", false);
+window.addEventListener("popstate", () => showPage(location.hash.slice(1) || "home", false));
+showPage(location.hash.slice(1) || "home", false);

@@ -14,10 +14,10 @@ button { font: inherit; }
 .home-page { position: relative; display: grid; grid-template-columns: 20.1% 1fr; min-height: 100svh; overflow: hidden; }
 .home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
 .wordmark { position: absolute; left: 22.5%; top: 25.3%; text-decoration: none; font-size: clamp(30px, 2.75vw, 45px); line-height: 1; white-space: nowrap; }
-.swimming-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
-.swimming-preview span { display: block; margin: 0 0 12px 2px; font-size: clamp(12px, 1.1vw, 17px); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
-.swimming-preview img { display: block; width: 100%; height: auto; }
-.home-page.preview-active .swimming-preview { opacity: 1; visibility: visible; transform: translateY(0); }
+.room-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
+.room-preview span { display: block; margin: 0 0 12px 2px; font-size: clamp(12px, 1.1vw, 17px); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.room-preview img { display: block; width: 100%; height: auto; border: 1px solid #171717; }
+.home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
 .home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
 .home-arrow { top: 47.1%; right: 3px; width: 43px; height: 42px; transform: translateX(50%); z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s; }
 .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
@@ -42,8 +42,8 @@ button { font: inherit; }
 .room-music { top: 58.85%; left: 60.32%; width: 37.45%; height: 37.31%; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
 
-.swimming-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
-.swimming-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
+.room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
+.room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
 .pool-frame { width: min(62.4vw, 1042px); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
 .pool-frame img { display: block; width: 100%; height: auto; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
@@ -58,13 +58,13 @@ button { font: inherit; }
   .home-arrow { top: 24px; right: 8vw; width: 42px; height: 42px; transform: none; opacity: 0; visibility: hidden; pointer-events: none; }
   .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
   .home-page.preview-active .home-arrow:hover { transform: translateX(5px); }
-  .swimming-preview { position: relative; top: auto; left: auto; width: 82vw; margin: 7vh auto 0; }
+  .room-preview { position: relative; top: auto; left: auto; width: 82vw; margin: 7vh auto 0; }
   .home-page.preview-active .home-sidebar { height: auto; padding: 92px 0 5vh; }
-  .home-page:not(.preview-active) .swimming-preview { display: none; }
+  .home-page:not(.preview-active) .room-preview { display: none; }
   .home-arrow:hover { transform: translateX(5px); }
   .floorplan-wrap { width: min(104vw, 600px); margin: 8vh auto 0; }
-  .swimming-page { min-height: 100svh; padding: 8vh 0 10vh; }
-  .swimming-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
+  .room-page { min-height: 100svh; padding: 8vh 0 10vh; }
+  .room-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
   .pool-frame { width: 86vw; padding: 3px; }
   .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
   .story-copy p { margin-bottom: 2.2vh; }
