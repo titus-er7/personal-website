@@ -61,12 +61,15 @@
     <path d="M368 68h232v101H368zM381 85h207M381 112h207M381 139h207M381 166h207"/>
     <path d="M368 68l-16 0m16 27-16 0m16 27-16 0m16 27-16 0m16 20-16 0"/>
     <rect x="349" y="80" width="15" height="16"/><rect x="349" y="107" width="15" height="16"/><rect x="349" y="134" width="15" height="16"/>
-    <path class="water-ripple ripple-one" d="M414 99c9-4 16 5 25 1s16-4 24 1m7-2c9-4 16 5 24 1s16-4 24 1"/>
-    <path class="water-ripple ripple-two" d="M420 126c8-4 15 5 23 1s16-3 23 1m16-2c9-4 16 5 25 1s15-4 23 1"/>
-    <path class="water-ripple ripple-three" d="M410 153c9-4 17 5 26 1s16-4 25 1m15-2c8-4 15 5 23 1s16-3 23 1"/>
-    <path class="water-ripple ripple-one ripple-set-two" d="M425 105c8-4 15 4 23 1s15-3 23 1m18-2c8-4 15 4 23 1s15-3 23 1"/>
-    <path class="water-ripple ripple-two ripple-set-two" d="M408 132c9-4 16 4 25 1s16-3 24 1m15-2c9-4 16 4 25 1s16-3 24 1"/>
-    <path class="water-ripple ripple-three ripple-set-two" d="M418 159c8-4 15 4 23 1s15-3 23 1m18-2c8-4 15 4 23 1s15-3 23 1"/>
+    <path class="water-ripple ripple-left lane-one" d="M389 99c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-center lane-one" d="M462 99c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-right lane-one" d="M535 99c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-left lane-two" d="M389 126c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-center lane-two" d="M462 126c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-right lane-two" d="M535 126c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-left lane-three" d="M389 153c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-center lane-three" d="M462 153c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
+    <path class="water-ripple ripple-right lane-three" d="M535 153c5-4 10 4 15 0s10-4 15 0 10-4 15 0"/>
     <path d="M564 44v26m18-26v26m-18-20h18m-18 7h18m-18 7h18"/>
     <path d="M402 190h110v8H402zM408 198v12m98-12v12m-93-19h70"/>
     <path d="M456 190v-14q0-5 5-5h17q5 0 5 5v14m-27 0h31l5 9h-41z" fill="#fffdfb"/>
@@ -133,13 +136,15 @@
   <style>
     text { fill: #171717; font: 500 16px Calibri, Arial, sans-serif; letter-spacing: 2px; }
     .lamp-glow { transform-box: fill-box; transform-origin: center; animation: lamp-pulse 4.8s ease-in-out infinite; }
-    .water-ripple { fill: none; stroke: #9a9a9a; stroke-width: 1.15; stroke-linecap: round; opacity: .58; transform-box: fill-box; transform-origin: center; animation: water-drift 3.2s ease-in-out infinite alternate; }
-    .ripple-two { animation-duration: 3.8s; animation-delay: -1.4s; }
-    .ripple-three { animation-duration: 2.9s; animation-delay: -2.1s; animation-direction: alternate-reverse; }
-    .ripple-set-two { opacity: .38; animation-direction: alternate-reverse; }
-    .ripple-set-two.ripple-one { animation-duration: 3.5s; animation-delay: -1.2s; }
-    .ripple-set-two.ripple-two { animation-duration: 3.1s; animation-delay: -2.3s; }
-    .ripple-set-two.ripple-three { animation-duration: 4s; animation-delay: -.7s; }
+    .water-ripple { fill: none; stroke: #9a9a9a; stroke-width: 1.25; stroke-linecap: round; opacity: .58; transform-box: fill-box; transform-origin: center; animation: water-drift 3.2s ease-in-out infinite alternate; }
+    .ripple-center { animation-duration: 3.7s; animation-delay: -1.15s; }
+    .ripple-right { animation-duration: 2.9s; animation-delay: -2s; animation-direction: alternate-reverse; }
+    .lane-two { animation-delay: -.75s; }
+    .lane-two.ripple-center { animation-delay: -1.8s; }
+    .lane-two.ripple-right { animation-delay: -2.5s; }
+    .lane-three { animation-duration: 3.8s; animation-delay: -1.5s; animation-direction: alternate-reverse; }
+    .lane-three.ripple-center { animation-delay: -2.2s; }
+    .lane-three.ripple-right { animation-duration: 3.1s; animation-delay: -.9s; animation-direction: alternate; }
     .mic-wave { fill: none; stroke: #777; stroke-width: 1.35; opacity: .18; transform-box: fill-box; transform-origin: center; animation: sound-wave 2.5s ease-in-out infinite; }
     .mic-wave-left-inner, .mic-wave-right-inner { animation-delay: -.45s; }
     .mic-wave-left-outer, .mic-wave-right-outer { animation-delay: -1.1s; }
@@ -148,7 +153,7 @@
     .piano-wave-two { animation-delay: -1.1s; }
     .piano-wave-three { animation-delay: -2.2s; }
     @keyframes lamp-pulse { 0%, 100% { opacity: .48; transform: scale(.92); } 50% { opacity: .92; transform: scale(1.08); } }
-    @keyframes water-drift { from { transform: translateX(-10px); } to { transform: translateX(10px); } }
+    @keyframes water-drift { from { transform: translateX(-5px); } to { transform: translateX(5px); } }
     @keyframes sound-wave { 0%, 100% { opacity: .12; transform: scale(.9); } 50% { opacity: .78; transform: scale(1.14); } }
     @keyframes piano-sound { 0%, 100% { opacity: .06; transform: scale(.95); } 50% { opacity: .36; transform: scale(1.04); } }
     @media (prefers-reduced-motion: reduce) { .lamp-glow, .water-ripple, .mic-wave, .piano-wave { animation: none; } .lamp-glow { opacity: .7; } .water-ripple { opacity: .42; } .mic-wave, .piano-wave { opacity: .4; } }
