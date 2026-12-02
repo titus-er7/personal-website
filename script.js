@@ -1,11 +1,24 @@
 const home = document.querySelector("#home");
 const swimming = document.querySelector("#swimming");
-const roomLink = document.querySelector(".room-link");
+const floorplan = document.querySelector(".floorplan-wrap");
+const roomLinks = [...document.querySelectorAll(".room-link")];
 let previewPinned = false;
+let hoveredRoom = null;
+let previewHover = false;
+let focusedRoom = null;
+let selectedRoom = null;
 
-function setPreview(show) {
-  home.classList.toggle("preview-active", show);
-  roomLink.setAttribute("aria-pressed", String(previewPinned));
+function updateRooms() {
+  const activeRoom = hoveredRoom || focusedRoom || selectedRoom;
+  if (activeRoom) floorplan.dataset.active = activeRoom;
+  else delete floorplan.dataset.active;
+
+  roomLinks.forEach((button) => {
+    button.setAttribute("aria-pressed", String(selectedRoom === button.dataset.room));
+  });
+
+  const showPreview = previewPinned || previewHover || focusedRoom === "swimming";
+  home.classList.toggle("preview-active", showPreview);
 }
 
 function showPage(page, updateHistory = true) {
@@ -26,17 +39,35 @@ document.querySelectorAll("[data-open-swimming]").forEach((button) => {
 document.querySelectorAll("[data-open-home]").forEach((button) => {
   button.addEventListener("click", () => showPage("home"));
 });
-roomLink.addEventListener("pointerenter", () => setPreview(true));
-roomLink.addEventListener("focus", () => setPreview(true));
-roomLink.addEventListener("click", () => {
-  previewPinned = !previewPinned;
-  setPreview(previewPinned || home.matches(":hover"));
+roomLinks.forEach((button) => {
+  const room = button.dataset.room;
+  button.addEventListener("pointerenter", () => {
+    hoveredRoom = room;
+    previewHover = room === "swimming";
+    updateRooms();
+  });
+  button.addEventListener("pointerleave", () => {
+    if (hoveredRoom === room) hoveredRoom = null;
+    updateRooms();
+  });
+  button.addEventListener("focus", () => {
+    focusedRoom = room;
+    updateRooms();
+  });
+  button.addEventListener("blur", () => {
+    if (focusedRoom === room) focusedRoom = null;
+    updateRooms();
+  });
+  button.addEventListener("click", () => {
+    selectedRoom = selectedRoom === room ? null : room;
+    previewPinned = room === "swimming" && selectedRoom === room ? !previewPinned : false;
+    updateRooms();
+  });
 });
 home.addEventListener("pointerleave", () => {
-  if (!previewPinned) setPreview(false);
-});
-roomLink.addEventListener("blur", () => {
-  if (!previewPinned) setPreview(false);
+  hoveredRoom = null;
+  previewHover = false;
+  updateRooms();
 });
 window.addEventListener("popstate", () => showPage(location.hash === "#swimming" ? "swimming" : "home", false));
 showPage(location.hash === "#swimming" ? "swimming" : "home", false);

@@ -26,8 +26,6 @@
   <rect x="1.5" y="1.5" width="985" height="517" fill="#fdfbf8" stroke="#171717" stroke-width="1.6"/>
   <rect x="8" y="9" width="972" height="500" fill="none" stroke="#aaa49d" stroke-width="1.6"/>
   <rect x="8" y="9" width="972" height="500" fill="none" stroke="#171717" stroke-width="1.6"/>
-  <rect x="336" y="15" width="312" height="226" fill="#efedeb"/>
-
   <!-- Interior walls and corridor -->
   <g fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="square">
     <path d="M330 14V239M655 14V239M15 245H977M282 300V503M588 300V503"/>
