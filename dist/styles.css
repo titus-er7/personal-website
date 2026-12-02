@@ -39,7 +39,7 @@ button { font: inherit; }
 .home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
 .home-arrow svg { width: 27px; height: 20px; }
 .home-arrow:hover { transform: translateX(5px); }
-.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(92%, 1100px); margin-top: 20vh; transition: transform .28s ease, filter .28s ease; }
+.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transition: transform .28s ease, filter .28s ease; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
 .home-page.perspective-mode .floorplan-wrap { transform: perspective(1100px) rotateX(3deg) scale(.985); }
 .floorplan { display: block; width: 100%; height: auto; }
