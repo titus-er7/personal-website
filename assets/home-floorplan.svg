@@ -2,6 +2,11 @@
   <title id="title">Rooms of Titus Er</title>
   <desc id="desc">A hand-drawn floor plan with three rooms above a central hallway and three rooms below: prologue, swimming, debate, family, friends, and music.</desc>
   <defs>
+    <radialGradient id="lamp-light">
+      <stop offset="0" stop-color="#d7c28f" stop-opacity=".24"/>
+      <stop offset=".58" stop-color="#d7c28f" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#d7c28f" stop-opacity="0"/>
+    </radialGradient>
     <g id="window" fill="#fffdfb" stroke="#171717" stroke-width="1.75">
       <rect width="80" height="10"/><path d="M0 3h80M0 7h80M8 0v10M72 0v10"/>
     </g>
@@ -39,6 +44,7 @@
 
   <!-- Prologue: desk, typewriter, lamp, globe, and plant -->
   <g fill="none" stroke="#171717" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse class="lamp-glow" cx="190" cy="116" rx="37" ry="22" fill="url(#lamp-light)" stroke="none"/>
     <rect x="88" y="69" width="145" height="121"/>
     <path d="M104 101h108v39H104zM111 140v12m94-12v12M120 96h76v5h-76z"/>
     <rect x="137" y="84" width="38" height="21" rx="2"/><path d="M141 89h30m-30 4h30m-27 5h24m-38 7h49m-8 0v6m-34-6v6"/>
@@ -55,7 +61,9 @@
     <path d="M368 68h232v101H368zM381 85h207M381 112h207M381 139h207M381 166h207"/>
     <path d="M368 68l-16 0m16 27-16 0m16 27-16 0m16 27-16 0m16 20-16 0"/>
     <rect x="349" y="80" width="15" height="16"/><rect x="349" y="107" width="15" height="16"/><rect x="349" y="134" width="15" height="16"/>
-    <path d="M414 77c9-4 16 5 25 1s16-4 24 1m-49 22c7-4 14 5 22 1s15-3 22 1m-44 20c9-4 17 5 26 1s16-4 25 1m-51 21c8-4 15 5 23 1s16-3 23 1m53-49c9-4 16 5 25 1s16-3 24 1m-47 22c9-4 16 5 25 1s15-4 23 1" stroke="#aaa" stroke-width=".9"/>
+    <path class="water-ripple ripple-one" d="M414 99c9-4 16 5 25 1s16-4 24 1m7-2c9-4 16 5 24 1s16-4 24 1"/>
+    <path class="water-ripple ripple-two" d="M420 126c8-4 15 5 23 1s16-3 23 1m16-2c9-4 16 5 25 1s15-4 23 1"/>
+    <path class="water-ripple ripple-three" d="M410 153c9-4 17 5 26 1s16-4 25 1m15-2c8-4 15 5 23 1s16-3 23 1"/>
     <path d="M564 44v26m18-26v26m-18-20h18m-18 7h18m-18 7h18"/>
     <path d="M402 190h110v8H402zM408 198v12m98-12v12m-93-19h70"/>
     <path d="M456 190v-14q0-5 5-5h17q5 0 5 5v14m-27 0h31l5 9h-41z" fill="#fffdfb"/>
@@ -68,6 +76,11 @@
     <rect x="700" y="40" width="175" height="75"/><rect x="704" y="44" width="167" height="67" stroke="#888" stroke-width=".8"/>
     <path d="M718 56h43m-43 8h36m-36 8h27m77-15h18v18h-18zM820 50l3-4 3 4v22h-6z"/>
     <path d="M781 121v-21m0 21-12 22m12-22 12 22m-27 0h54v6h-54zM773 149h17v27h-17zM766 176h31"/>
+    <path class="mic-wave mic-wave-left-outer" d="M775 89q-8 6 0 12"/>
+    <path class="mic-wave mic-wave-left-inner" d="M777 91q-5 4 0 8"/>
+    <path class="mic-wave mic-wave-right-inner" d="M785 91q5 4 0 8"/>
+    <path class="mic-wave mic-wave-right-outer" d="M787 89q8 6 0 12"/>
+    <path d="M781 100v-4m0-1c-4 0-4-6 0-6s4 6 0 6z" fill="#fffdfb"/>
   </g>
   <use href="#small-chair" x="698" y="150"/><use href="#small-chair" x="744" y="150"/><use href="#small-chair" x="834" y="150"/><use href="#small-chair" x="880" y="150"/>
   <use href="#small-chair" x="698" y="186"/><use href="#small-chair" x="744" y="186"/><use href="#small-chair" x="834" y="186"/><use href="#small-chair" x="880" y="186"/>
@@ -105,9 +118,29 @@
     <path d="M806 377l63 37m-49-51 52 31m-58-20 52 31m-59-18 52 32m-63-12 47 28m-46-18 39 24m-70-61-17 53m37-65-18 55m38-65-20 59m38-67-19 58"/>
     <path d="M759 438h51v9h-51zM765 447v10m39-10v10"/>
   </g>
+  <g fill="none" stroke="#777" stroke-width="1.25" stroke-linecap="round">
+    <path class="piano-wave piano-wave-one" d="M870 317q8-8 16 0"/>
+    <path class="piano-wave piano-wave-two" d="M875 310q12-12 24 0"/>
+    <path class="piano-wave piano-wave-three" d="M882 303q16-16 32 0"/>
+  </g>
   <text x="789" y="481" text-anchor="middle">music</text>
 
   <style>
     text { fill: #171717; font: 500 16px Calibri, Arial, sans-serif; letter-spacing: 2px; }
+    .lamp-glow { transform-box: fill-box; transform-origin: center; animation: lamp-pulse 4.8s ease-in-out infinite; }
+    .water-ripple { fill: none; stroke: #9a9a9a; stroke-width: 1.15; stroke-linecap: round; opacity: .58; transform-box: fill-box; transform-origin: center; animation: water-drift 5.6s ease-in-out infinite alternate; }
+    .ripple-two { animation-duration: 6.7s; animation-delay: -1.4s; }
+    .ripple-three { animation-duration: 4.9s; animation-delay: -2.1s; animation-direction: alternate-reverse; }
+    .mic-wave { fill: none; stroke: #777; stroke-width: 1.15; opacity: .18; transform-box: fill-box; transform-origin: center; animation: sound-wave 2.7s ease-in-out infinite; }
+    .mic-wave-left-inner, .mic-wave-right-inner { animation-delay: -.8s; }
+    .mic-wave-left-outer, .mic-wave-right-outer { animation-delay: -1.7s; }
+    .piano-wave { opacity: .1; transform-box: fill-box; transform-origin: center; animation: piano-sound 3.8s ease-in-out infinite; }
+    .piano-wave-two { animation-delay: -1.1s; }
+    .piano-wave-three { animation-delay: -2.2s; }
+    @keyframes lamp-pulse { 0%, 100% { opacity: .48; transform: scale(.92); } 50% { opacity: .92; transform: scale(1.08); } }
+    @keyframes water-drift { from { transform: translateX(-7px); } to { transform: translateX(7px); } }
+    @keyframes sound-wave { 0%, 100% { opacity: .12; transform: scale(.92); } 50% { opacity: .7; transform: scale(1.08); } }
+    @keyframes piano-sound { 0%, 100% { opacity: .06; transform: scale(.95); } 50% { opacity: .36; transform: scale(1.04); } }
+    @media (prefers-reduced-motion: reduce) { .lamp-glow, .water-ripple, .mic-wave, .piano-wave { animation: none; } .lamp-glow { opacity: .7; } .water-ripple { opacity: .42; } .mic-wave, .piano-wave { opacity: .4; } }
   </style>
 </svg>
