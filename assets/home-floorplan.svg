@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 520" role="img" aria-labelledby="title desc">
+  <title id="title">Rooms of Titus Er</title>
+  <desc id="desc">An architectural floorplan with rooms for Prologue, Swimming, Debate, Family, Friends, and Music.</desc>
+  <defs>
+    <g id="flower" fill="none" stroke="#171717" stroke-width="1.8">
+      <ellipse cx="0" cy="-10" rx="4" ry="9"/><ellipse cx="9" cy="-4" rx="4" ry="9" transform="rotate(60 9 -4)"/>
+      <ellipse cx="9" cy="5" rx="4" ry="9" transform="rotate(120 9 5)"/><ellipse cx="0" cy="10" rx="4" ry="9"/>
+      <ellipse cx="-9" cy="5" rx="4" ry="9" transform="rotate(60 -9 5)"/><ellipse cx="-9" cy="-4" rx="4" ry="9" transform="rotate(120 -9 -4)"/>
+      <circle r="3" fill="#fffdfb"/>
+    </g>
+    <g id="portrait" fill="#fffdfb" stroke="#171717" stroke-width="1.4">
+      <rect width="25" height="31"/><path d="M7 24c1-5 10-5 11 0M9 13c0-5 7-5 7 0v3c0 4-7 4-7 0z"/>
+    </g>
+    <g id="chair" fill="#fffdfb" stroke="#171717" stroke-width="1.3">
+      <rect x="-8" y="-6" width="16" height="12" rx="2"/><path d="M-7-6v-6h14v6M-5 6v4m10-4v4"/>
+    </g>
+    <g id="flowerpot" fill="none" stroke="#171717" stroke-width="1.5" stroke-linecap="round">
+      <path d="M0 8V-8M0-1l-7-6M0 2l7-7M0-5l4-7M0 5l-5-3"/><circle cx="-8" cy="-8" r="2"/><circle cx="8" cy="-6" r="2"/><circle cx="4" cy="-13" r="2"/><path d="M-7 9h14l-2 8h-10z"/>
+    </g>
+    <g id="window" fill="#fff" stroke="#161616" stroke-width="1.5">
+      <rect width="70" height="11"/><path d="M0 3.5h70M0 7.5h70M17 0v11M53 0v11" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- Paper and heavy exterior walls -->
+  <rect x="1.5" y="1.5" width="985" height="517" fill="#fdfbf8" stroke="#171717" stroke-width="3"/>
+  <rect x="8" y="9" width="972" height="500" fill="none" stroke="#aaa49d" stroke-width="10"/>
+  <rect x="8" y="9" width="972" height="500" fill="none" stroke="#171717" stroke-width="2"/>
+  <rect x="336" y="15" width="312" height="226" fill="#efedeb"/>
+
+  <!-- Interior walls and corridor -->
+  <g fill="none" stroke="#171717" stroke-width="7" stroke-linecap="square">
+    <path d="M330 14V239M655 14V239M15 245H977M282 300V503M588 300V503"/>
+    <path d="M15 292H162M214 292H312M370 292H518M570 292H729M781 292H977"/>
+  </g>
+  <g fill="none" stroke="#171717" stroke-width="1.5">
+    <path d="M336 17V236M649 17V236M18 250H970M288 304V500M582 304V500"/>
+  </g>
+
+  <!-- Door openings and swing arcs -->
+  <g fill="#fdfbf8" stroke="#fdfbf8" stroke-width="10">
+    <path d="M163 239v13h52v-13M371 239v13h52v-13M729 239v13h53v-13"/>
+    <path d="M162 286v13h52v-13M312 286v13h58v13M518 286v13h52v-13M729 286v13h52v-13"/>
+  </g>
+  <g fill="none" stroke="#171717" stroke-width="1.6">
+    <path d="M163 240v50a50 50 0 0 0 50-50M371 240v50a50 50 0 0 0 50-50M729 240v50a50 50 0 0 0 50-50"/>
+    <path d="M163 293v-48a48 48 0 0 1 48 48M312 293v48a48 48 0 0 0 48-48M518 293v-48a48 48 0 0 1 48 48M729 293v-48a48 48 0 0 1 48 48"/>
+  </g>
+  <g fill="none" stroke="#171717" stroke-width="5">
+    <path d="M164 239h48M372 239h48M730 239h48M164 292h47M313 292h47M519 292h47M730 292h47"/>
+  </g>
+
+  <!-- Window runs -->
+  <g>
+    <use href="#window" x="96" y="4"/><use href="#window" x="421" y="4"/><use href="#window" x="762" y="4"/>
+    <use href="#window" x="96" y="505"/><use href="#window" x="405" y="505"/><use href="#window" x="755" y="505"/>
+    <g fill="#aaa49d" stroke="#171717" stroke-width="1.3">
+      <rect x="12" y="38" width="10" height="66"/><rect x="12" y="356" width="10" height="66"/>
+      <rect x="966" y="38" width="10" height="66"/><rect x="966" y="356" width="10" height="66"/>
+      <rect x="90" y="4" width="26" height="11"/><rect x="159" y="4" width="15" height="11"/><rect x="334" y="4" width="28" height="11"/><rect x="650" y="4" width="24" height="11"/><rect x="908" y="4" width="37" height="11"/>
+      <rect x="89" y="505" width="29" height="11"/><rect x="160" y="505" width="15" height="11"/><rect x="322" y="505" width="42" height="11"/><rect x="653" y="505" width="32" height="11"/><rect x="912" y="505" width="34" height="11"/>
+    </g>
+  </g>
+
+  <!-- Prologue room -->
+  <g fill="none" stroke="#171717" stroke-width="1.6">
+    <rect x="66" y="61" width="180" height="116" stroke="#dedbd7"/>
+    <path d="M89 92l29-31 34 34-30 31z"/><path d="M97 92l26-25 22 23-26 26z"/>
+    <circle cx="184" cy="129" r="29"/><rect x="170" y="124" width="28" height="10" rx="3" transform="rotate(-8 184 129)"/>
+    <rect x="265" y="52" width="29" height="142" fill="#f0efed"/>
+    <path d="M270 59h19M270 65h19M270 71h19M270 77h19M270 83h19M270 89h19M270 95h19M270 101h19M270 107h19M270 113h19M270 119h19M270 125h19M270 131h19M270 137h19M270 143h19M270 149h19M270 155h19M270 161h19M270 167h19M270 173h19M270 179h19M270 185h19"/>
+  </g>
+  <use href="#flower" x="45" y="40"/>
+  <use href="#portrait" x="28" y="82"/><use href="#portrait" x="28" y="118"/><use href="#portrait" x="28" y="154"/>
+  <text x="157" y="213" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">PROLOGUE</text>
+
+  <!-- Swimming room: pool lanes and goggles -->
+  <g fill="none" stroke="#171717" stroke-width="1.7">
+    <rect x="357" y="62" width="286" height="123"/>
+    <path d="M374 84H628M374 119H628M374 154H628" stroke-width="1.2"/>
+    <path d="M386 84H617M386 119H617M386 154H617" stroke-width="3.4"/>
+    <path d="M398 84h207M398 119h207M398 154h207" stroke="#fdfbf8" stroke-width="1.4"/>
+    <g fill="#fdfbf8" stroke-width="1.4">
+      <rect x="367" y="70" width="17" height="20"/><rect x="367" y="105" width="17" height="20"/><rect x="367" y="140" width="17" height="20"/>
+      <rect x="392" y="80" width="7" height="7"/><rect x="435" y="80" width="7" height="7"/><rect x="478" y="80" width="7" height="7"/><rect x="521" y="80" width="7" height="7"/><rect x="564" y="80" width="7" height="7"/><rect x="607" y="80" width="7" height="7"/>
+      <rect x="392" y="115" width="7" height="7"/><rect x="435" y="115" width="7" height="7"/><rect x="478" y="115" width="7" height="7"/><rect x="521" y="115" width="7" height="7"/><rect x="564" y="115" width="7" height="7"/><rect x="607" y="115" width="7" height="7"/>
+      <rect x="392" y="150" width="7" height="7"/><rect x="435" y="150" width="7" height="7"/><rect x="478" y="150" width="7" height="7"/><rect x="521" y="150" width="7" height="7"/><rect x="564" y="150" width="7" height="7"/><rect x="607" y="150" width="7" height="7"/>
+    </g>
+    <g transform="translate(585 41)" stroke-width="2.4"><ellipse cx="-10" cy="0" rx="10" ry="8"/><ellipse cx="10" cy="0" rx="10" ry="8"/><path d="M0 0h-1M-20-2l-7-4M20-2l7-4"/></g>
+  </g>
+  <text x="493" y="213" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">SWIMMING</text>
+
+  <!-- Debate room -->
+  <g fill="none" stroke="#171717" stroke-width="1.7">
+    <path d="M822 51l-13 20h26zM822 51V37M800 72h44v8h-44z"/><rect x="806" y="80" width="32" height="27"/>
+    <g fill="#fffdfb"><rect x="713" y="101" width="72" height="27"/><rect x="871" y="101" width="72" height="27"/><rect x="713" y="153" width="72" height="27"/><rect x="871" y="153" width="72" height="27"/></g>
+    <path d="M720 128v7m12-7v7m12-7v7m12-7v7m12-7v7M878 128v7m12-7v7m12-7v7m12-7v7m12-7v7M720 180v7m12-7v7m12-7v7m12-7v7m12-7v7M878 180v7m12-7v7m12-7v7m12-7v7m12-7v7"/>
+  </g>
+  <text x="822" y="213" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">DEBATE</text>
+
+  <!-- Family room -->
+  <use href="#portrait" x="29" y="348"/><use href="#portrait" x="29" y="384"/><use href="#portrait" x="29" y="420"/><use href="#portrait" x="29" y="456"/>
+  <g fill="none" stroke="#171717" stroke-width="1.6">
+    <rect x="67" y="344" width="159" height="110" stroke="#e5e2df"/>
+    <rect x="128" y="359" width="65" height="74" rx="2"/>
+    <path d="M140 350v9m42-9v9M140 433v9m42-9v9M119 371h9m65 0h9M119 419h9m65 0h9"/>
+    <use href="#flowerpot" x="161" y="393"/>
+  </g>
+  <text x="159" y="488" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">FAMILY</text>
+
+  <!-- Friends room -->
+  <g fill="none" stroke="#171717" stroke-width="1.6">
+    <rect x="320" y="344" width="200" height="107" stroke="#e5e2df"/>
+    <rect x="338" y="356" width="200" height="107" stroke="#e5e2df"/>
+    <rect x="353" y="315" width="117" height="39" rx="7" fill="#fffdfb"/><path d="M360 323h103v21H360zM361 354v7m101-7v7"/>
+    <rect x="376" y="381" width="72" height="32"/><path d="M388 413v5m49-5v5"/>
+    <path d="M503 412l27-29 30 28-27 29z"/><path d="M519 427l25-25"/><circle cx="567" cy="438" r="8"/>
+  </g>
+  <text x="435" y="488" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">FRIENDS</text>
+
+  <!-- Music room -->
+  <g fill="none" stroke="#171717" stroke-width="1.6">
+    <rect x="690" y="344" width="168" height="110" stroke="#e5e2df"/>
+    <rect x="711" y="343" width="134" height="34"/><path d="M716 348h124m-124 5h124m-124 5h124m-124 5h124m-124 5h124"/>
+    <rect x="741" y="393" width="72" height="19"/>
+    <rect x="912" y="378" width="43" height="39"/><circle cx="933" cy="397" r="12"/><circle cx="933" cy="397" r="5"/>
+    <rect x="912" y="423" width="43" height="11"/><path d="M916 427h35m-35 3h35"/>
+    <path d="M649 408c0-7 4-12 10-12l5-29c1-6 9-6 10 0l5 29c6 1 10 6 10 13 0 9-7 17-20 17s-20-8-20-18z"/>
+    <path d="M669 370v51m-8-24h17m-9-7h8m-8 14h8"/>
+  </g>
+  <text x="788" y="488" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" letter-spacing="4">MUSIC</text>
+
+  <!-- Hallway plants -->
+  <use href="#flower" x="45" y="274"/><use href="#flower" x="944" y="274"/>
+</svg>
