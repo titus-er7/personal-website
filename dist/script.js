@@ -80,6 +80,9 @@ function showPage(page, updateHistory = true) {
   home.hidden = activePage !== "home";
   roomPages.forEach((section) => {
     section.hidden = section.id !== activePage;
+    if (section.hidden) {
+      section.querySelectorAll("video").forEach((video) => video.pause());
+    }
   });
 
   const title = activePage === "home" ? "Titus Er — Rooms" : `${photos[activePage]?.label || "Room"} — Titus Er`;
@@ -181,8 +184,25 @@ home.addEventListener("click", (event) => {
 
 roomPages.forEach((page) => {
   page.addEventListener("click", (event) => {
-    if (event.target.closest(".pool-frame, .back-arrow")) return;
+    if (event.target.closest(".pool-frame, .back-arrow, .prologue-video")) return;
     showPage("home");
+  });
+});
+
+document.querySelectorAll(".prologue-video").forEach((player) => {
+  const video = player.querySelector("video");
+  const playButton = player.querySelector(".prologue-play");
+  playButton.addEventListener("click", async () => {
+    try {
+      await video.play();
+    } catch {
+      return;
+    }
+
+    const moveFocus = document.activeElement === playButton;
+    video.controls = true;
+    playButton.hidden = true;
+    if (moveFocus) video.focus({ preventScroll: true });
   });
 });
 

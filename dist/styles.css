@@ -69,13 +69,17 @@ button { font: inherit; }
 .prologue-photo-center-top { grid-column: 2; grid-row: 1; }
 .prologue-photo-center-bottom { grid-column: 2; grid-row: 2; }
 .prologue-photo-secondary { grid-column: 3; grid-row: 1 / span 2; object-position: center 55%; }
-.prologue-copy { width: min(42vw, 630px); margin: 4.5vh auto 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(14px, calc(1.2vw - 2px), 16px); line-height: 1.5; }
+.prologue-copy { width: min(42vw, 630px); margin: 4.5vh auto 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: calc(clamp(14px, 1.2vw - 2px, 16px) - 2pt); line-height: 1.5; }
 .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-family: inherit; font-size: 1em; font-weight: 700; line-height: 1.3; }
 .prologue-copy p { margin: 0; }
 .prologue-copy p + p { margin-top: 1.45em; }
-.prologue-inline-photo { position: relative; left: 50%; width: min(42vw, 630px); max-width: calc(100vw - 48px); margin: 1.8em 0; padding: 12px; transform: translateX(-50%); background: #f1f0ed; border-radius: 14px; }
+.prologue-inline-photo { --frame-padding: 12px; position: relative; left: 50%; width: min(42vw, 630px); max-width: calc(100vw - 48px); margin: 1.8em 0; padding: var(--frame-padding); transform: translateX(-50%); background: #f1f0ed; border-radius: 14px; }
 .prologue-inline-photo img, .prologue-inline-photo video { display: block; width: 100%; height: auto; border: 1px solid #e6e4e1; border-radius: 9px; }
 .prologue-inline-photo video { filter: grayscale(100%); }
+.prologue-play { position: absolute; inset: var(--frame-padding); display: grid; place-items: center; padding: 0; border: 0; border-radius: 9px; background: transparent; color: #fff; cursor: pointer; }
+.prologue-play svg { width: 36px; height: 36px; padding: 6px; border: 1px solid #ffffffb3; border-radius: 50%; background: #151515bb; fill: currentColor; }
+.prologue-play:hover svg, .prologue-play:focus-visible svg { background: #151515; }
+.prologue-play:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 .pool-frame { width: min(62.4vw, 1042px); aspect-ratio: var(--portrait-ratio); margin: 0 auto; padding: 4px; border: 1.5px solid #111; border-radius: 2px; }
 .pool-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
@@ -106,10 +110,9 @@ button { font: inherit; }
   .prologue-photo-center-top { grid-column: 2; grid-row: 1; }
   .prologue-photo-center-bottom { grid-column: 1; grid-row: 2; }
   .prologue-photo-secondary { grid-column: 2; grid-row: 2; }
-  .prologue-copy { width: 72vw; margin-top: 4vh; font-size: 14px; line-height: 1.5; }
-  .prologue-copy h1 { width: auto; margin: 0 0 1.1em; font-size: 14px; }
-  .prologue-inline-photo { width: 72vw; max-width: calc(100vw - 48px); padding: 8px; border-radius: 12px; }
-  .prologue-inline-photo img, .prologue-inline-photo video { border-radius: 7px; }
+  .prologue-copy { width: 72vw; margin-top: 4vh; font-size: calc(14px - 2pt); }
+  .prologue-inline-photo { --frame-padding: 8px; width: 72vw; max-width: calc(100vw - 48px); border-radius: 12px; }
+  .prologue-inline-photo img, .prologue-inline-photo video, .prologue-play { border-radius: 7px; }
   .pool-frame { width: 86vw; padding: 3px; }
   .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
   .story-copy p { margin-bottom: 2.2vh; }
