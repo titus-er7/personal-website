@@ -184,8 +184,37 @@ home.addEventListener("click", (event) => {
 
 roomPages.forEach((page) => {
   page.addEventListener("click", (event) => {
-    if (event.target.closest(".pool-frame, .back-arrow, .prologue-video")) return;
+    if (event.target.closest(".pool-frame, .back-arrow, .prologue-video, .swim-video, .swim-slideshow")) return;
     showPage("home");
+  });
+});
+
+const swimSlideshowPhotos = {
+  action: [
+    { src: "assets/swim-action-1.jpg", alt: "A swimmer in action during a race." },
+    { src: "assets/swim-action-2.jpg", alt: "Swimmers waiting for a race at the pool." },
+    { src: "assets/swim-action-3.jpg", alt: "A swimmer racing butterfly." },
+  ],
+  friends: [
+    { src: "assets/swim-friend-1.jpg", alt: "Friends together after a swim meet." },
+    { src: "assets/swim-friend-2.jpg", alt: "Swim teammates gathered together in the pool." },
+    { src: "assets/swim-friend-3.jpg", alt: "Friends spending time together." },
+    { src: "assets/swim-friend-4.jpg", alt: "Friends posing together after an event." },
+    { src: "assets/swim-friend-5.jpg", alt: "Friends sharing a moment together." },
+  ],
+};
+
+document.querySelectorAll("[data-swim-slideshow]").forEach((slideshow) => {
+  const images = swimSlideshowPhotos[slideshow.dataset.swimSlideshow];
+  const image = slideshow.querySelector("img");
+  const button = slideshow.querySelector(".swim-slide-next");
+  let current = 0;
+
+  button.addEventListener("click", (event) => {
+    event.stopPropagation();
+    current = (current + 1) % images.length;
+    image.src = images[current].src;
+    image.alt = images[current].alt;
   });
 });
 
