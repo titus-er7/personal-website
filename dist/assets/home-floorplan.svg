@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 520" role="img" aria-labelledby="title desc">
   <title id="title">Rooms of Titus Er</title>
-  <desc id="desc">A hand-drawn floor plan with three rooms above a central hallway and three rooms below: prologue, swimming, debate, family, friends, and music.</desc>
+  <desc id="desc">A hand-drawn floor plan with three rooms above a central hallway and three rooms below: start here, swimming, debate, family, friends, and music.</desc>
   <defs>
     <radialGradient id="lamp-light">
       <stop offset="0" stop-color="#d7c28f" stop-opacity=".26"/>
@@ -50,7 +50,7 @@
       <path d="M542 26v390m495-390v390M30 424h252m60 0h266m61 0h507m62 0h377M30 492h252m60 0h184m61 0h293m61 0h253m60 0h361M486 500v329m545-329v329"/>
     </g>
 
-    <!-- Prologue: a desk and typewriter, a swing-arm lamp, a globe, and a spider plant. -->
+    <!-- Start Here: a desk and typewriter, a swing-arm lamp, a globe, and a spider plant. -->
     <g>
       <path class="detail" d="M294 120H150v204h233v-83"/>
       <ellipse class="lamp-glow" cx="326" cy="160" rx="49" ry="33" fill="url(#lamp-light)" stroke="none"/>
@@ -240,7 +240,7 @@
   </g>
 
   <g text-anchor="middle">
-    <text x="169" y="230">prologue</text>
+    <text x="169" y="230" font-weight="700">start here</text>
     <text x="481" y="235">swimming</text>
     <text x="801" y="235">debate</text>
     <text x="164" y="482">family</text>

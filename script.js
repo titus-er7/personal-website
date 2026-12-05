@@ -9,9 +9,9 @@ const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
 const viewModes = ["furnish", "perspective"];
 const photos = {
   prologue: {
-    label: "Prologue",
-    src: "assets/prologue-photo.jpeg",
-    alt: "A hazy black and white landscape.",
+    label: "Start Here",
+    src: "assets/start-here-yorktown-family.jpeg",
+    alt: "A family visiting aircraft aboard the USS Yorktown.",
   },
   swimming: {
     label: "Swimming",
