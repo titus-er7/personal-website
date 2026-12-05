@@ -5,14 +5,6 @@
   --portrait-ratio: 0.84;
 }
 
-@font-face {
-  font-family: "Local Calibri";
-  src: url("assets/fonts/Calibri.ttf") format("truetype");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-
 * { box-sizing: border-box; }
 html, body { width: 100%; min-height: 100%; margin: 0; }
 body { min-height: 100svh; background: var(--paper); color: var(--ink); font-family: "Times New Roman", Times, serif; }
@@ -22,15 +14,15 @@ button { font: inherit; }
 
 .home-page { position: relative; display: grid; grid-template-columns: 20.1% 1fr; min-height: 100svh; overflow: hidden; }
 .home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
-.wordmark { position: absolute; left: 22.5%; top: 25.3%; color: #171717; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(30px, 2.75vw, 45px); font-weight: 500; letter-spacing: 2px; line-height: 1; text-decoration: none; white-space: nowrap; }
-.sidebar-tools { position: absolute; top: 35%; left: 0; right: 8%; display: grid; gap: 13px; margin: 0; padding: 0; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; transition: opacity .16s ease, visibility .16s; }
+.wordmark { position: absolute; left: 22.5%; top: 25.3%; color: #171717; font-family: Calibri, Arial, sans-serif; font-size: clamp(30px, 2.75vw, 45px); font-weight: 500; letter-spacing: 2px; line-height: 1; text-decoration: none; white-space: nowrap; }
+.sidebar-tools { position: absolute; top: 35%; left: 0; right: 8%; display: grid; gap: 13px; margin: 0; padding: 0; font-family: Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; transition: opacity .16s ease, visibility .16s; }
 .sidebar-tools button { position: relative; display: block; min-height: 22px; border: 0; padding: 0 0 0 calc(22.5% + 28px); background: transparent; color: inherit; text-align: left; letter-spacing: .04em; cursor: pointer; }
 .sidebar-tools button svg { position: absolute; top: 50%; left: 22.5%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .sidebar-tools button:hover span, .sidebar-tools button[aria-pressed="true"] span { background: #e2e0dd; }
 .sidebar-tools button:focus-visible { outline: 1px solid #171717; outline-offset: 3px; }
 .home-page.room-interacting .sidebar-tools { opacity: 0; visibility: hidden; pointer-events: none; }
 .room-preview { position: absolute; left: 20%; top: 36.5%; width: 66%; opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .2s ease, transform .2s ease, visibility .2s; }
-.room-preview span { display: block; margin: 0 0 12px 2px; font-family: "Local Calibri", Calibri, Arial, sans-serif; font-size: clamp(12px, 1.1vw, 17px); font-weight: 500; letter-spacing: .04em; text-transform: none; }
+.room-preview span { display: block; margin: 0 0 12px 2px; font-family: Calibri, Arial, sans-serif; font-size: clamp(12px, 1.1vw, 17px); font-weight: 500; letter-spacing: .04em; text-transform: none; }
 .room-preview img { display: block; width: 100%; aspect-ratio: var(--portrait-ratio); object-fit: cover; }
 #preview-image[src*="start-here-"] { filter: grayscale(100%); }
 .home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
@@ -63,7 +55,7 @@ button { font: inherit; }
 
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
 .room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
-.start-here-page { padding-top: 8vh; padding-bottom: 12vh; font-family: "Local Calibri", Calibri, Arial, sans-serif; }
+.start-here-page { padding-top: 8vh; padding-bottom: 12vh; font-family: Calibri, Arial, sans-serif; }
 .start-here-content { width: min(32.625vw, 484px); margin: 0 auto; }
 .start-here-mosaic { position: relative; left: 50%; display: grid; width: min(69.6vw, 1032px); max-width: calc(100vw - 32px); grid-template-columns: .82fr 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; aspect-ratio: 1.98; transform: translateX(-50%); }
 .start-photo { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; border: 0; object-fit: cover; filter: grayscale(100%); }
