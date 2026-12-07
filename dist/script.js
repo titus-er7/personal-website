@@ -182,13 +182,6 @@ home.addEventListener("click", (event) => {
   updateRooms();
 });
 
-roomPages.forEach((page) => {
-  page.addEventListener("click", (event) => {
-    if (event.target.closest(".pool-frame, .back-arrow, .prologue-video, .swim-video, .swim-slideshow")) return;
-    showPage("home");
-  });
-});
-
 const swimSlideshowPhotos = {
   action: [
     { src: "assets/swim-action-1.jpg", alt: "A swimmer in action during a race." },
