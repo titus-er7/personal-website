@@ -1,5 +1,8 @@
 const home = document.querySelector("#home");
 const floorplan = document.querySelector(".floorplan-wrap");
+const floorplanImage = document.querySelector(".floorplan");
+const originalFloorplanSrc = floorplanImage.getAttribute("src");
+const perspectiveFloorplanSrc = floorplanImage.dataset.perspectiveSrc;
 const roomPages = [...document.querySelectorAll(".room-page")];
 const roomLinks = [...document.querySelectorAll(".room-link")];
 const previewLabel = document.querySelector("#preview-label");
@@ -7,6 +10,10 @@ const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
 const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
 const viewModes = ["furnish", "perspective"];
+
+function setFloorplanPerspective(enabled) {
+  floorplanImage.src = enabled ? perspectiveFloorplanSrc : originalFloorplanSrc;
+}
 const photos = {
   prologue: {
     label: "Start Here",
@@ -115,6 +122,7 @@ sidebarTools.forEach((button) => {
       ignoredHoverRoom = null;
       ignoredFocusRoom = null;
       viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
+      setFloorplanPerspective(false);
       sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
       updateRooms();
       showPage("home");
@@ -128,6 +136,7 @@ sidebarTools.forEach((button) => {
       home.classList.add(`${action}-mode`);
       button.setAttribute("aria-pressed", "true");
     }
+    setFloorplanPerspective(home.classList.contains("perspective-mode"));
   });
 });
 
@@ -197,8 +206,31 @@ const swimSlideshowPhotos = {
   ],
 };
 
+const musicSlideshowPhotos = {
+  friends: [
+    { src: "assets/music-orchestra-1.jpeg", alt: "Friends from orchestra gathered together at home." },
+    { src: "assets/music-orchestra-2.jpeg", alt: "Orchestra friends sharing a meal around a table." },
+    { src: "assets/music-orchestra-3.jpeg", alt: "Student musicians standing together backstage with their instruments." },
+    { src: "assets/music-orchestra-4.jpeg", alt: "A group of student musicians celebrating with their teacher after a concert." },
+  ],
+};
+
 document.querySelectorAll("[data-swim-slideshow]").forEach((slideshow) => {
   const images = swimSlideshowPhotos[slideshow.dataset.swimSlideshow];
+  const image = slideshow.querySelector("img");
+  const button = slideshow.querySelector(".swim-slide-next");
+  let current = 0;
+
+  button.addEventListener("click", (event) => {
+    event.stopPropagation();
+    current = (current + 1) % images.length;
+    image.src = images[current].src;
+    image.alt = images[current].alt;
+  });
+});
+
+document.querySelectorAll("[data-music-slideshow]").forEach((slideshow) => {
+  const images = musicSlideshowPhotos[slideshow.dataset.musicSlideshow];
   const image = slideshow.querySelector("img");
   const button = slideshow.querySelector(".swim-slide-next");
   let current = 0;

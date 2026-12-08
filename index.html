@@ -36,7 +36,7 @@
           </button>
         </aside>
         <div class="floorplan-wrap">
-          <img class="floorplan" src="assets/home-floorplan.svg" alt="A hand-drawn floorplan with rooms for start here, swimming, debate, family, friends, and music." />
+          <img class="floorplan" src="assets/home-floorplan.svg?v=original" data-perspective-src="assets/home-floorplan-perspective.svg?v=3d" alt="A hand-drawn floorplan with rooms for start here, swimming, debate, family, friends, and music." />
           <svg class="floorplan-highlights" viewBox="0 0 988 520" aria-hidden="true">
             <rect class="room-highlight" data-room="prologue" x="18" y="16" width="306" height="242" />
             <rect class="room-highlight" data-room="swimming" x="324" y="16" width="300" height="242" />
@@ -192,11 +192,54 @@
         </button>
       </section>
 
-      <section class="room-page photo-only" id="music" aria-label="Music" hidden>
-        <h1>Music</h1>
-        <figure class="pool-frame">
-          <img src="assets/music-photo.jpeg" alt="A black and white photograph of a student music group standing with their teacher and instruments." loading="lazy" decoding="async" />
-        </figure>
+      <section class="room-page start-here-page swimming-page music-page" id="music" aria-label="Music" hidden>
+        <div class="start-here-content">
+          <div class="start-here-mosaic music-gallery" aria-label="Music through the years">
+            <img class="start-photo music-gallery-young" src="assets/music-piano-young.jpeg" alt="A young pianist practicing at home." loading="lazy" decoding="async" />
+            <img class="start-photo music-gallery-lesson" src="assets/music-piano-lesson.jpeg" alt="A piano lesson at home." loading="lazy" decoding="async" />
+            <img class="start-photo music-gallery-ensemble" src="assets/music-ensemble.jpeg" alt="A young pianist playing a grand piano." loading="lazy" decoding="async" />
+            <p class="start-here-caption">Music</p>
+          </div>
+
+          <article class="start-here-copy music-copy">
+            <h1 class="music-heading"><strong><span>Music</span><span>Reflections</span></strong></h1>
+            <ul class="music-reflections">
+              <li>You can’t outwork consistency.</li>
+              <li>Improve at your own pace.</li>
+              <li>Learning to listen is just as important as learning to play.</li>
+              <li>There is value in pursuing something without a competitive objective.</li>
+              <li>When you’re young, the risk of failure is lower. Make the most of that time.</li>
+            </ul>
+
+            <p>I started playing the piano at seven, at my mother’s suggestion. She had always wanted to play herself. At my first lesson, she told my teacher, “Don’t force him to practice; the goal is to be consistent.” That advice shaped the way I think about music.</p>
+            <figure class="start-here-illustration music-illustration"><img class="start-photo" src="assets/music-piano-early.jpeg" alt="A young pianist sitting at the keyboard during a lesson." loading="lazy" decoding="async" /></figure>
+            <p>For much of elementary school, playing was a blur of daily practice. Even thirty minutes could feel like a chore: I worked through Hanon exercises, then played each classical piece five times. I also performed at recitals, competitions, and school events. As I got older, those performances became more stressful. Still, my mother’s advice gave me room to sit out when an event took away from the enjoyment of playing.</p>
+            <figure class="start-here-illustration music-illustration"><img class="start-photo" src="assets/music-recital.jpeg" alt="A young musician at a piano recital." loading="lazy" decoding="async" /></figure>
+            <p>I picked up the violin in elementary school and found a group of friends in orchestra. I stayed with them through elementary, middle, and high school. Over the years, I watched friends leave music when practice or performance began to feel like pressure. Orchestra gave me a place to be with people and make music without everything having to become a competition.</p>
+            <figure class="swim-video music-video" aria-label="Music performance video">
+              <video controls playsinline preload="metadata">
+                <source src="assets/music-performance.mov" type="video/quicktime" />
+                Your browser does not support this video.
+              </video>
+            </figure>
+            <p>The friends I made through music brought another dimension to my life. Music became a way to destress without needing to accomplish anything. It is open to nuance and different interpretations, and those friendships are a lasting part of the experience.</p>
+            <figure class="start-here-illustration music-friends-slideshow" data-music-slideshow="friends" aria-label="Orchestra friends through the years">
+              <img class="start-photo" src="assets/music-orchestra-1.jpeg" alt="Friends from orchestra gathered together at home." loading="lazy" decoding="async" />
+              <button class="swim-slide-next" type="button" aria-label="Show next orchestra friends photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8" /></svg>
+              </button>
+            </figure>
+            <p>It wasn’t until later in high school that I began to truly enjoy playing piano. I could sight-read pieces I wanted to play, and years of showing up consistently gave me the freedom to enjoy music on my own terms.</p>
+            <figure class="start-here-illustration music-illustration"><img class="start-photo" src="assets/music-piano-2016.jpeg" alt="A pianist sharing a lesson at home." loading="lazy" decoding="async" /></figure>
+            <p>Beyond music itself, I built a lasting relationship with my piano teacher, who watched me grow up. There is something beautiful about continuing with an activity simply because you enjoy it.</p>
+            <figure class="start-here-illustration music-illustration">
+              <picture>
+                <source srcset="assets/music-orchestra-5.heic" type="image/heic" />
+                <img class="start-photo" src="assets/music-orchestra-4.jpeg" alt="Orchestra friends gathered together after a performance." loading="lazy" decoding="async" />
+              </picture>
+            </figure>
+          </article>
+        </div>
         <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
           <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
         </button>

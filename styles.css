@@ -32,9 +32,10 @@ button { font: inherit; }
 .home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
 .home-arrow svg { width: 27px; height: 20px; }
 .home-arrow:hover { transform: translateX(5px); }
-.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transition: transform .28s ease, filter .28s ease; }
+.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
-.home-page.perspective-mode .floorplan-wrap { transform: perspective(1100px) rotateX(3deg) scale(.985); }
+.home-page.perspective-mode .floorplan-wrap { isolation: isolate; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.94); }
+.home-page.perspective-mode .floorplan-wrap::before { position: absolute; z-index: -1; inset: 0; border: 1px solid #77756f; background: #d4d2cc; box-shadow: 0 22px 34px #17171730; content: ""; transform: translateY(22px) translateZ(-12px); }
 .floorplan { display: block; width: 100%; height: auto; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
@@ -45,6 +46,10 @@ button { font: inherit; }
 .floorplan-wrap[data-active="friends"] .room-highlight[data-room="friends"],
 .floorplan-wrap[data-active="music"] .room-highlight[data-room="music"] { opacity: .42; }
 .room-link { position: absolute; border: 0; border-radius: 2px; padding: 0; background: transparent; cursor: pointer; z-index: 2; }
+.home-page.perspective-mode .room-link { border: 1px solid #17171742; border-radius: 3px; background: linear-gradient(145deg, #fffdfb33, #8b89831a); box-shadow: 0 5px 0 #77756f80, 0 10px 14px #17171726; transform: translateZ(18px); transition: transform .28s ease, box-shadow .28s ease, background .2s ease; }
+.home-page.perspective-mode .room-link:hover,
+.home-page.perspective-mode .room-link:focus-visible { background: #fffdfb66; box-shadow: 0 8px 0 #77756f99, 0 15px 20px #17171730; transform: translateZ(28px); }
+.home-page.perspective-mode .room-link[aria-pressed="true"] { background: #c8c6c366; box-shadow: 0 3px 0 #77756f99, 0 7px 12px #17171730; transform: translateZ(14px); }
 .room-prologue { top: 3.08%; left: 1.82%; width: 30.97%; height: 46.54%; }
 .room-swimming { top: 3.08%; left: 32.79%; width: 30.36%; height: 46.54%; }
 .room-debate { top: 3.08%; left: 63.16%; width: 35%; height: 46.54%; }
@@ -97,6 +102,18 @@ button { font: inherit; }
 .swim-slide-next svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .swim-slide-next:hover { background: #bcbcbc; }
 .swim-slide-next:focus-visible { outline: 2px solid #171717; outline-offset: 1px; }
+.music-gallery-young { grid-column: 1; grid-row: 1; object-position: center 58%; }
+.music-gallery-lesson { grid-column: 1; grid-row: 2; object-position: center 56%; }
+.music-gallery-ensemble { grid-column: 2; grid-row: 1 / span 2; object-position: center 46%; }
+.music-heading { margin-bottom: .5em !important; }
+.music-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
+.music-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
+.music-reflections li { margin: 0; }
+.music-illustration picture { display: block; width: 100%; }
+.music-illustration .start-photo { border-color: #aaa; }
+.music-video video { filter: grayscale(100%); }
+.music-friends-slideshow { position: relative; overflow: hidden; }
+.music-friends-slideshow .start-photo { aspect-ratio: 1.5; border: 8pt solid #aaa; border-radius: 10px; }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
 .back-arrow:hover { transform: translateX(-5px); }
 
