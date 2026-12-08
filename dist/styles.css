@@ -93,9 +93,9 @@ button { font: inherit; }
 .swim-video video { display: block; width: 100%; height: auto; max-height: 72vh; aspect-ratio: 16 / 9; border: 1px solid #e6e4e1; border-radius: 9px; object-fit: contain; filter: grayscale(100%); }
 .swim-slideshow { position: relative; width: 100%; overflow: hidden; }
 .swim-slideshow .start-photo { aspect-ratio: 1.5; }
-.swim-slide-next { position: absolute; right: 0; bottom: 0; display: grid; width: 24px; height: 24px; place-items: center; border: 0; border-radius: 0 0 8px; padding: 0; background: #dfbd83; color: #171717; cursor: pointer; }
+.swim-slide-next { position: absolute; right: 0; bottom: 0; display: grid; width: 24px; height: 24px; place-items: center; border: 0; border-radius: 0 0 8px; padding: 0; background: #d6d6d6; color: #171717; cursor: pointer; }
 .swim-slide-next svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.swim-slide-next:hover { background: #d4ad6d; }
+.swim-slide-next:hover { background: #bcbcbc; }
 .swim-slide-next:focus-visible { outline: 2px solid #171717; outline-offset: 1px; }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
 .back-arrow:hover { transform: translateX(-5px); }
