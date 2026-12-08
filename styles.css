@@ -82,12 +82,12 @@ button { font: inherit; }
 .story-copy { width: min(54vw, 906px); margin: 4.8vh auto 0; font-size: clamp(18px, 1.45vw, 24px); line-height: 1.36; }
 .story-copy p { margin: 0 0 2.5vh; }
 .swimming-page { padding-top: 8vh; padding-bottom: 12vh; }
-.swimming-heading { margin-bottom: 0 !important; }
+.swimming-heading { margin-bottom: .5em !important; }
 .swimming-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
 .swim-gallery-child { grid-column: 1; grid-row: 1; }
 .swim-gallery-team { grid-column: 1; grid-row: 2; }
 .swim-gallery-race { grid-column: 2; grid-row: 1 / span 2; }
-.swim-reflections { margin: 0 0 2.5em; padding-left: 1.2em; }
+.swim-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
 .swim-reflections li { margin: 0; }
 .swim-video { width: 100%; margin: 1.8em 0; padding: 12px; background: #f1f0ed; border-radius: 14px; }
 .swim-video video { display: block; width: 100%; height: auto; max-height: 72vh; aspect-ratio: 16 / 9; border: 1px solid #e6e4e1; border-radius: 9px; object-fit: contain; filter: grayscale(100%); }
