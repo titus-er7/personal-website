@@ -21,15 +21,15 @@ button { font: inherit; }
 .sidebar-tools button:hover span, .sidebar-tools button[aria-pressed="true"] span { background: #e2e0dd; }
 .sidebar-tools button:focus-visible { outline: 1px solid #171717; outline-offset: 3px; }
 .home-page.room-interacting .sidebar-tools { opacity: 0; visibility: hidden; pointer-events: none; }
-.age-timeline { width: calc(100% - 24.5%); margin: 12px 0 0 24.5%; font-size: clamp(12px, 1vw, 15px); }
+.age-timeline { width: 55%; margin: 12px 0 0 24.5%; font-size: clamp(12px, 1vw, 15px); }
 .age-timeline label { display: flex; justify-content: space-between; margin-bottom: 5px; color: #171717; letter-spacing: .04em; text-transform: lowercase; }
 .age-timeline output { font-variant-numeric: tabular-nums; }
 .age-timeline input { display: block; width: 100%; height: 18px; margin: 0; appearance: none; background: transparent; cursor: grab; touch-action: pan-y; }
 .age-timeline input::-webkit-slider-runnable-track { height: 1px; background: #171717; }
-.age-timeline input::-webkit-slider-thumb { width: 13px; height: 13px; margin-top: -6px; appearance: none; border: 1.5px solid #171717; border-radius: 50%; background: #fffdfb; }
+.age-timeline input::-webkit-slider-thumb { width: 8px; height: 8px; margin-top: -3.5px; appearance: none; border: 1.25px solid #171717; border-radius: 50%; background: #fffdfb; }
 .age-timeline input::-moz-range-track { height: 1px; background: #171717; }
 .age-timeline input::-moz-range-progress { height: 1px; background: #171717; }
-.age-timeline input::-moz-range-thumb { width: 11px; height: 11px; border: 1.5px solid #171717; border-radius: 50%; background: #fffdfb; }
+.age-timeline input::-moz-range-thumb { width: 7px; height: 7px; border: 1.25px solid #171717; border-radius: 50%; background: #fffdfb; }
 .age-timeline input:hover::-webkit-slider-thumb,
 .age-timeline input:hover::-moz-range-thumb { background: #e2e0dd; }
 .age-timeline input:active { cursor: grabbing; }
@@ -141,7 +141,7 @@ button { font: inherit; }
   .sidebar-tools { top: 78px; left: 0; right: auto; width: 100%; gap: 10px; font-size: 14px; }
   .sidebar-tools button { min-height: 22px; padding-left: calc(7vw + 28px); }
   .sidebar-tools button svg { left: 7vw; }
-  .age-timeline { width: 93vw; margin: 12px 0 0 7vw; }
+  .age-timeline { width: 62vw; margin: 12px 0 0 7vw; }
   .home-arrow { top: 24px; right: 8vw; width: 42px; height: 42px; transform: none; opacity: 0; visibility: hidden; pointer-events: none; }
   .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
   .home-page.preview-active .home-arrow:hover { transform: translateX(5px); }
