@@ -10,16 +10,7 @@ const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
 const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
 const ageSlider = document.querySelector("#age-slider");
-const debateAgeReveal = floorplan.querySelector(".debate-age-reveal");
 const viewModes = ["furnish", "perspective"];
-
-home.dataset.age = ageSlider.value;
-function updateAge() {
-  home.dataset.age = ageSlider.value;
-  debateAgeReveal.classList.toggle("is-visible", ageSlider.value === "12");
-}
-ageSlider.addEventListener("input", updateAge);
-ageSlider.addEventListener("change", updateAge);
 
 function setFloorplanPerspective(enabled) {
   floorplanImage.src = enabled ? perspectiveFloorplanSrc : originalFloorplanSrc;
@@ -132,7 +123,6 @@ sidebarTools.forEach((button) => {
       ignoredHoverRoom = null;
       ignoredFocusRoom = null;
       ageSlider.value = "18";
-      updateAge();
       viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
       setFloorplanPerspective(false);
       sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
