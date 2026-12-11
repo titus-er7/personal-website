@@ -26,6 +26,11 @@
             <button type="button" data-sidebar-action="reset" aria-label="Reset floor plan">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V3m0 5h5M4.8 8A8.5 8.5 0 1 1 3.5 14"/></svg><span>reset</span>
             </button>
+            <div class="age-timeline">
+              <label for="age-slider">age <output id="age-value" for="age-slider" aria-live="polite">1</output></label>
+              <input id="age-slider" type="range" min="1" max="18" step="1" value="1" aria-label="Age, 1 to 18" />
+              <div class="age-timeline-ends" aria-hidden="true"><span>1</span><span>18</span></div>
+            </div>
           </nav>
           <div class="room-preview" aria-live="polite">
             <span id="preview-label">Swimming</span>

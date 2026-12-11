@@ -9,7 +9,13 @@ const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
 const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
+const ageSlider = document.querySelector("#age-slider");
+const ageValue = document.querySelector("#age-value");
 const viewModes = ["furnish", "perspective"];
+
+ageSlider.addEventListener("input", () => {
+  ageValue.value = ageSlider.value;
+});
 
 function setFloorplanPerspective(enabled) {
   floorplanImage.src = enabled ? perspectiveFloorplanSrc : originalFloorplanSrc;
