@@ -52,8 +52,10 @@ button { font: inherit; }
 .home-page.perspective-mode .floorplan { filter: none; }
 .home-page.perspective-mode .room-link { display: none; }
 .floorplan { display: block; width: 100%; height: auto; }
-.floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.floorplan-highlights { position: absolute; z-index: 5; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
+.debate-age-reveal { position: absolute; z-index: 3; top: 9.3%; left: 61%; width: 35.2%; height: 40.7%; border: 1.5px solid #171717; background: #c8c6c3; opacity: 0; pointer-events: none; transform-origin: center; }
+.debate-age-reveal.is-visible { animation: debate-room-arrive .9s cubic-bezier(.2,.75,.25,1) both; }
 .room-labels { display: none; fill: #171717; font: 500 19px Calibri, Arial, sans-serif; letter-spacing: 2px; }
 .home-page.perspective-mode .room-labels { display: block; }
 .floorplan-wrap[data-active="prologue"] .room-highlight[data-room="prologue"],
@@ -74,6 +76,14 @@ button { font: inherit; }
 .room-friends { top: 58.08%; left: 29.35%; width: 33.4%; height: 38.85%; }
 .room-music { top: 58.08%; left: 62.75%; width: 35.43%; height: 38.85%; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
+@keyframes debate-room-arrive {
+  0% { opacity: 0; transform: scale(.9); }
+  58% { opacity: .64; transform: scale(1.025); }
+  100% { opacity: .4; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+.debate-age-reveal.is-visible { animation: none; opacity: .4; transform: none; }
+}
 
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
 .room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
