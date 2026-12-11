@@ -36,14 +36,22 @@
           </button>
         </aside>
         <div class="floorplan-wrap">
-          <img class="floorplan" src="assets/home-floorplan.svg?v=original" data-perspective-src="assets/home-floorplan-perspective.png" alt="An unlabeled monochrome perspective floor plan." />
-          <svg class="floorplan-highlights" viewBox="0 0 988 520" aria-hidden="true">
-            <rect class="room-highlight" data-room="prologue" x="18" y="16" width="306" height="242" />
-            <rect class="room-highlight" data-room="swimming" x="324" y="16" width="300" height="242" />
-            <rect class="room-highlight" data-room="debate" x="624" y="16" width="346" height="242" />
-            <rect class="room-highlight" data-room="family" x="18" y="302" width="272" height="202" />
-            <rect class="room-highlight" data-room="friends" x="290" y="302" width="330" height="202" />
-            <rect class="room-highlight" data-room="music" x="620" y="302" width="350" height="202" />
+          <img class="floorplan" src="assets/home-floorplan.svg?v=original" data-perspective-src="assets/home-floorplan-perspective.png" alt="A monochrome perspective floor plan with labels for six rooms." />
+          <svg class="floorplan-highlights" viewBox="0 0 1290 700" aria-hidden="true">
+            <rect class="room-highlight" data-room="prologue" x="55" y="65" width="380" height="285" />
+            <rect class="room-highlight" data-room="swimming" x="435" y="65" width="350" height="285" />
+            <rect class="room-highlight" data-room="debate" x="785" y="65" width="455" height="285" />
+            <rect class="room-highlight" data-room="family" x="35" y="375" width="380" height="240" />
+            <rect class="room-highlight" data-room="friends" x="415" y="375" width="390" height="240" />
+            <rect class="room-highlight" data-room="music" x="805" y="375" width="440" height="240" />
+            <g class="room-labels" text-anchor="middle">
+              <text x="245" y="320">start here</text>
+              <text x="610" y="320">swimming</text>
+              <text x="1015" y="320">debate</text>
+              <text x="225" y="595">family</text>
+              <text x="610" y="595">friends</text>
+              <text x="1025" y="595">music</text>
+            </g>
           </svg>
           <button class="room-link room-prologue" type="button" data-room="prologue" aria-label="Select Start Here room" aria-pressed="false"></button>
           <button class="room-link room-swimming" type="button" data-room="swimming" aria-label="Select Swimming room and show preview" aria-pressed="false"></button>

@@ -36,11 +36,11 @@ button { font: inherit; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
 .home-page.perspective-mode .floorplan-wrap { transform-origin: center center; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.94); }
 .home-page.perspective-mode .floorplan { filter: none; }
-.home-page.perspective-mode .floorplan-highlights,
 .home-page.perspective-mode .room-link { display: none; }
 .floorplan { display: block; width: 100%; height: auto; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
+.room-labels { fill: #171717; font: 500 19px Calibri, Arial, sans-serif; letter-spacing: 2px; }
 .floorplan-wrap[data-active="prologue"] .room-highlight[data-room="prologue"],
 .floorplan-wrap[data-active="swimming"] .room-highlight[data-room="swimming"],
 .floorplan-wrap[data-active="debate"] .room-highlight[data-room="debate"],
