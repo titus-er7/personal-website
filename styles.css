@@ -34,7 +34,7 @@ button { font: inherit; }
 .home-arrow:hover { transform: translateX(5px); }
 .floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
-.home-page.perspective-mode .floorplan-wrap { transform-origin: center center; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.82); }
+.home-page.perspective-mode .floorplan-wrap { transform-origin: center center; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.94); }
 .home-page.perspective-mode .floorplan { filter: grayscale(1); }
 .floorplan { display: block; width: 100%; height: auto; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
