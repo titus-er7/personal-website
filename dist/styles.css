@@ -34,8 +34,8 @@ button { font: inherit; }
 .home-arrow:hover { transform: translateX(5px); }
 .floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
 .home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
-.home-page.perspective-mode .floorplan-wrap { isolation: isolate; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.94); }
-.home-page.perspective-mode .floorplan-wrap::before { position: absolute; z-index: -1; inset: 0; border: 1px solid #77756f; background: #d4d2cc; box-shadow: 0 22px 34px #17171730; content: ""; transform: translateY(22px) translateZ(-12px); }
+.home-page.perspective-mode .floorplan-wrap { transform-origin: center center; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.82); }
+.home-page.perspective-mode .floorplan { filter: grayscale(1); }
 .floorplan { display: block; width: 100%; height: auto; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
