@@ -16,10 +16,6 @@ button { font: inherit; }
 .home-sidebar { position: relative; min-height: 100svh; border-right: 2px solid #171717; }
 .wordmark { position: absolute; left: 22.5%; top: 25.3%; color: #171717; font-family: Calibri, Arial, sans-serif; font-size: clamp(30px, 2.75vw, 45px); font-weight: 500; letter-spacing: 2px; line-height: 1; text-decoration: none; white-space: nowrap; }
 .sidebar-tools { position: absolute; top: 35%; left: 0; right: 8%; display: grid; gap: 13px; margin: 0; padding: 0; font-family: Calibri, Arial, sans-serif; font-size: clamp(14px, 1.05vw, 16px); line-height: 1.35; transition: opacity .16s ease, visibility .16s; }
-.sidebar-tools button { position: relative; display: block; min-height: 22px; border: 0; padding: 0 0 0 calc(22.5% + 28px); background: transparent; color: inherit; text-align: left; letter-spacing: .04em; cursor: pointer; }
-.sidebar-tools button svg { position: absolute; top: 50%; left: 22.5%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.sidebar-tools button:hover span, .sidebar-tools button[aria-pressed="true"] span { background: #e2e0dd; }
-.sidebar-tools button:focus-visible { outline: 1px solid #171717; outline-offset: 3px; }
 .home-page.room-interacting .sidebar-tools { opacity: 0; visibility: hidden; pointer-events: none; }
 .age-timeline { width: 55%; margin: 12px 0 0 24.5%; font-size: clamp(12px, 1vw, 15px); }
 .age-timeline label { display: flex; justify-content: space-between; margin-bottom: 5px; color: #171717; letter-spacing: .04em; text-transform: lowercase; }
@@ -47,15 +43,9 @@ button { font: inherit; }
 .home-arrow svg { width: 27px; height: 20px; }
 .home-arrow:hover { transform: translateX(5px); }
 .floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
-.home-page.furnish-mode .floorplan-wrap { filter: contrast(1.1); }
-.home-page.perspective-mode .floorplan-wrap { transform-origin: center center; transform: perspective(1100px) rotateX(24deg) rotateZ(-1.5deg) scale(.94); }
-.home-page.perspective-mode .floorplan { filter: none; }
-.home-page.perspective-mode .room-link { display: none; }
 .floorplan { display: block; width: 100%; height: auto; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
-.room-labels { display: none; fill: #171717; font: 500 19px Calibri, Arial, sans-serif; letter-spacing: 2px; }
-.home-page.perspective-mode .room-labels { display: block; }
 .floorplan-wrap[data-active="prologue"] .room-highlight[data-room="prologue"],
 .floorplan-wrap[data-active="swimming"] .room-highlight[data-room="swimming"],
 .floorplan-wrap[data-active="debate"] .room-highlight[data-room="debate"],
@@ -63,10 +53,6 @@ button { font: inherit; }
 .floorplan-wrap[data-active="friends"] .room-highlight[data-room="friends"],
 .floorplan-wrap[data-active="music"] .room-highlight[data-room="music"] { opacity: .42; }
 .room-link { position: absolute; border: 0; border-radius: 2px; padding: 0; background: transparent; cursor: pointer; z-index: 2; }
-.home-page.perspective-mode .room-link { border: 1px solid #17171742; border-radius: 3px; background: linear-gradient(145deg, #fffdfb33, #8b89831a); box-shadow: 0 5px 0 #77756f80, 0 10px 14px #17171726; transform: translateZ(18px); transition: transform .28s ease, box-shadow .28s ease, background .2s ease; }
-.home-page.perspective-mode .room-link:hover,
-.home-page.perspective-mode .room-link:focus-visible { background: #fffdfb66; box-shadow: 0 8px 0 #77756f99, 0 15px 20px #17171730; transform: translateZ(28px); }
-.home-page.perspective-mode .room-link[aria-pressed="true"] { background: #c8c6c366; box-shadow: 0 3px 0 #77756f99, 0 7px 12px #17171730; transform: translateZ(14px); }
 .room-prologue { top: 3.08%; left: 1.82%; width: 30.97%; height: 46.54%; }
 .room-swimming { top: 3.08%; left: 32.79%; width: 30.36%; height: 46.54%; }
 .room-debate { top: 3.08%; left: 63.16%; width: 35%; height: 46.54%; }
@@ -138,8 +124,6 @@ button { font: inherit; }
   .home-sidebar { min-height: 0; height: 250px; border: 0; border-bottom: 1.5px solid #171717; }
   .wordmark { top: 18px; left: 7vw; font-size: 34px; }
   .sidebar-tools { top: 78px; left: 0; right: auto; width: 100%; gap: 10px; font-size: 14px; }
-  .sidebar-tools button { min-height: 22px; padding-left: calc(7vw + 28px); }
-  .sidebar-tools button svg { left: 7vw; }
   .age-timeline { width: 62vw; margin: 12px 0 0 7vw; }
   .home-arrow { top: 24px; right: 8vw; width: 42px; height: 42px; transform: none; opacity: 0; visibility: hidden; pointer-events: none; }
   .home-page.preview-active .home-arrow { opacity: 1; visibility: visible; pointer-events: auto; }

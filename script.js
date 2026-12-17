@@ -1,20 +1,10 @@
 const home = document.querySelector("#home");
 const floorplan = document.querySelector(".floorplan-wrap");
-const floorplanImage = document.querySelector(".floorplan");
-const originalFloorplanSrc = floorplanImage.getAttribute("src");
-const perspectiveFloorplanSrc = floorplanImage.dataset.perspectiveSrc;
 const roomPages = [...document.querySelectorAll(".room-page")];
 const roomLinks = [...document.querySelectorAll(".room-link")];
 const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
-const sidebarTools = [...document.querySelectorAll("[data-sidebar-action]")];
-const ageSlider = document.querySelector("#age-slider");
-const viewModes = ["furnish", "perspective"];
-
-function setFloorplanPerspective(enabled) {
-  floorplanImage.src = enabled ? perspectiveFloorplanSrc : originalFloorplanSrc;
-}
 const photos = {
   prologue: {
     label: "Start Here",
@@ -107,39 +97,6 @@ document.querySelectorAll("[data-open-room]").forEach((button) => {
 });
 document.querySelectorAll("[data-open-home]").forEach((button) => {
   button.addEventListener("click", () => showPage("home"));
-});
-
-sidebarTools.forEach((button) => {
-  button.addEventListener("click", (event) => {
-    event.stopPropagation();
-    const action = button.dataset.sidebarAction;
-    if (action === "discover" || action === "reset") {
-      selectedRoom = null;
-      previewPinned = false;
-      previewRoom = null;
-      previewHoverRoom = null;
-      hoveredRoom = null;
-      focusedRoom = null;
-      ignoredHoverRoom = null;
-      ignoredFocusRoom = null;
-      ageSlider.value = "18";
-      viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
-      setFloorplanPerspective(false);
-      sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
-      updateRooms();
-      showPage("home");
-      return;
-    }
-
-    const wasActive = home.classList.contains(`${action}-mode`);
-    viewModes.forEach((mode) => home.classList.remove(`${mode}-mode`));
-    sidebarTools.forEach((tool) => tool.setAttribute("aria-pressed", "false"));
-    if (!wasActive) {
-      home.classList.add(`${action}-mode`);
-      button.setAttribute("aria-pressed", "true");
-    }
-    setFloorplanPerspective(home.classList.contains("perspective-mode"));
-  });
 });
 
 roomLinks.forEach((button) => {
