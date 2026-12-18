@@ -32,8 +32,8 @@ const photos = {
   },
   music: {
     label: "Music",
-    src: "assets/music-piano-resting.png",
-    alt: "A young pianist resting on the piano bench at home.",
+    src: "assets/music-photo.jpeg",
+    alt: "A student music group standing with their teacher and instruments.",
   },
 };
 

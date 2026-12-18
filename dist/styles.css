@@ -117,9 +117,6 @@ button { font: inherit; }
 .swim-slide-next svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .swim-slide-next:hover { background: #bcbcbc; }
 .swim-slide-next:focus-visible { outline: 2px solid #171717; outline-offset: 1px; }
-.music-gallery { grid-template-columns: .9fr 1.1fr; aspect-ratio: 1.98; }
-.music-gallery-violin { grid-column: 1; grid-row: 1 / span 2; object-position: center 49%; }
-.music-gallery-piano { grid-column: 2; grid-row: 1 / span 2; object-position: center 52%; }
 .music-heading { margin-bottom: .5em !important; }
 .music-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
 .debate-heading { margin-bottom: .5em !important; }
@@ -130,7 +127,9 @@ button { font: inherit; }
 .debate-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
 .debate-reflections li { margin: 0; }
 .debate-illustration .start-photo { border-color: #aaa; }
-.music-book-illustration .start-photo { height: auto; aspect-ratio: auto; object-fit: contain; border-color: #aaa; }
+.music-pdf-page { position: relative; left: 50%; width: min(72vw, 1080px); margin: 0; transform: translateX(-50%); }
+.music-pdf-page .music-heading { width: auto; margin: 0 0 1.2em; font-size: clamp(28px, 2.2vw, 38px); }
+.music-pdf-viewer { display: block; width: 100%; height: 78vh; border: 1px solid #aaa; background: #fff; }
 .investing-page { padding-top: 8vh; padding-bottom: 12vh; }
 .investing-gallery { grid-template-columns: .62fr 1.6fr; aspect-ratio: 2.45; }
 .investing-photo-portrait { grid-column: 1; grid-row: 1 / span 2; object-position: center 28%; }
@@ -178,10 +177,8 @@ button { font: inherit; }
   .investing-photo-portrait, .investing-photo-community { grid-column: 1; }
   .investing-photo-portrait { grid-row: 1; aspect-ratio: 1.15; object-position: center 25%; }
   .investing-photo-community { grid-row: 2; aspect-ratio: 1.8; }
-  .music-gallery { width: 93.6vw; grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 5px; aspect-ratio: auto; }
-  .music-gallery img { height: auto; }
-  .music-gallery-violin { grid-column: 1; grid-row: 1; aspect-ratio: .82; object-position: center 49%; }
-  .music-gallery-piano { grid-column: 1; grid-row: 2; aspect-ratio: 1.5; object-position: center 52%; }
+  .music-pdf-page { width: 88vw; }
+  .music-pdf-viewer { height: 76svh; }
   .swim-gallery { width: 93.6vw; max-width: calc(100vw - 24px); aspect-ratio: 1.77; gap: 5px; }
   .swim-video { margin: 1.8em 0; }
   .swim-slide-next { width: 24px; height: 24px; }
