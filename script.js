@@ -90,7 +90,7 @@ function applyAgeLayout() {
   });
 
   const svg = floorplanGraphic.contentDocument;
-  svg?.querySelectorAll(".room-art, .room-art-label").forEach((item) => {
+  svg?.querySelectorAll(".room-shell, .room-art, .room-art-label").forEach((item) => {
     const room = item.dataset.floorplanRoom || item.id.replace("room-art-", "");
     item.classList.toggle("is-hidden", !visibleRooms.has(room));
   });
