@@ -129,6 +129,7 @@ button { font: inherit; }
 .debate-gallery-awards { grid-column: 2; grid-row: 1 / span 2; object-position: center 54%; }
 .debate-illustration .start-photo { border-color: #aaa; }
 .music-illustration .start-photo { border-color: #aaa; }
+.music-violin-lesson .start-photo { object-position: center top; }
 .music-video video { filter: grayscale(100%); }
 .music-friends-slideshow { position: relative; overflow: hidden; }
 .music-friends-slideshow .start-photo { aspect-ratio: 1.5; border: 8pt solid #aaa; border-radius: 10px; }
