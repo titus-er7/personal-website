@@ -111,9 +111,12 @@ function applyAgeLayout() {
     const bottom = Math.max(...roomBounds.map((bounds) => bounds.y + bounds.height)) + padding;
     const width = right - left;
     const height = bottom - top;
+    const availableWidth = window.matchMedia("(max-width: 700px)").matches
+      ? window.innerWidth - 32
+      : window.innerWidth * 0.799 - 32;
     const scale = Math.max(
       0.1,
-      Math.min(0.82, (window.innerWidth - 32) / width, (window.innerHeight - 120) / height),
+      Math.min(0.76, availableWidth / width, (window.innerHeight - 120) / height),
     );
 
     svg.documentElement.setAttribute("viewBox", `${left} ${top} ${width} ${height}`);
