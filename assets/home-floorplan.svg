@@ -142,17 +142,17 @@
 
     <!-- Investing: a wall chart, open notebook, long desk, and plant. -->
     <g id="room-art-investing" class="room-art" transform="matrix(.7 0 0 1 770 0)">
-      <rect class="paper" x="358" y="522" width="500" height="139" rx="2"/>
-      <path class="detail" d="M374 641V539h468v102M392 615h431M392 587h431M392 559h431" stroke-dasharray="3 7"/>
-      <path class="investment-line" d="M394 628c45-28 61 9 101-26s61 28 101-5 54 24 94-14 56 18 87-12 42 14 46-3"/>
-      <circle class="investment-point" cx="823" cy="568" r="5"/>
+      <rect class="paper" x="358" y="522" width="480" height="139" rx="2"/>
+      <path class="detail" d="M374 641V539h460v102M392 615h423M392 587h423M392 559h423" stroke-dasharray="3 7"/>
+      <path class="investment-line" pathLength="1" transform="translate(169.4 0) scale(.57 1)" d="M394 628c45-28 61 9 101-26s61 28 101-5 54 24 94-14 56 18 87-12 42 14 46-3"/>
+      <circle class="investment-point" cx="820" cy="633" r="5"/>
       <path class="paper" d="M180 695h620l-24 33H202zM202 728h574v19H202z"/>
       <path d="M230 747v61m518-61v61m-536 0h36m482 0h36"/>
       <path class="paper" d="M390 663l102-5v47l-102 5zM492 658l100 5v47l-100-5z"/>
       <path class="detail" d="m405 674 70-3m-69 12 67-3m-68 12 51-2m51-19 67 3m-67 8 57 3m-57 7 47 2"/>
       <path class="paper" d="M650 662l8-3 33 49-8 4z"/>
       <path class="paper" d="M110 660q28-6 57 0l-6 83q-22 10-45 0z"/>
-      <path d="M138 662v-64m0 43q-31-24-38-53 29 5 38 39m1-16q17-33 45-40-5 30-45 51m-1 4q-20-8-31-27 21-1 32 15"/>
+      <path class="investment-plant-leaves" d="M138 662v-64m0 43q-31-24-38-53 29 5 38 39m1-16q17-33 45-40-5 30-45 51m-1 4q-20-8-31-27 21-1 32 15"/>
     </g>
 
     <!-- Music: a violin and bow, bench, and grand piano with a diagonal keyboard. -->
@@ -228,7 +228,9 @@
         .pool-towel { transform-box: fill-box; transform-origin: center top; animation: towel-sway 4.6s ease-in-out -1.5s infinite; }
     .towel-drop { opacity: 0; animation: towel-drip 4.6s ease-in -1.5s infinite; }
     .investment-line { fill: none; stroke: #50694f; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-    .investment-point { fill: #50694f; stroke: #fffdfb; stroke-width: 2; }
+    .investment-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: investment-draw 5.4s ease-in-out infinite; }
+    .investment-point { fill: #50694f; stroke: #fffdfb; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: investment-point-pulse 5.4s ease-in-out infinite; }
+    .investment-plant-leaves { transform-box: fill-box; transform-origin: center bottom; animation: plant-sway 5.8s ease-in-out infinite; }
     .board-note { transform-origin: 0 0; animation: note-flutter 6.4s ease-in-out -3.4s infinite; }
     .sofa-pillow { transform-box: fill-box; transform-origin: center; animation: pillow-settle 6.8s ease-in-out -2.2s infinite; }
     .piano-key-presses use {
@@ -269,6 +271,8 @@
       58%, 90% { stroke-dashoffset: 0; }
     }
     @keyframes globe-turn { to { transform: translateX(-112px); } }
+    @keyframes investment-draw { 0%, 10% { stroke-dashoffset: 1; } 78%, 100% { stroke-dashoffset: 0; } }
+    @keyframes investment-point-pulse { 0%, 76%, 100% { opacity: .4; transform: scale(.8); } 88% { opacity: 1; transform: scale(1.25); } }
     @keyframes plant-sway {
       0%, 100% { transform: rotate(0); }
       28% { transform: rotate(-8deg); }
@@ -308,10 +312,11 @@
     }
     @media (prefers-reduced-motion: reduce) {
       .lamp-glow, .typewriter-key, .typewriter-sheet, .typewriter-ink, .globe-map,
-      .plant-leaves, .pool-towel,
+      .plant-leaves, .investment-plant-leaves, .investment-line, .investment-point, .pool-towel,
       .towel-drop, .board-note, .sofa-pillow, .piano-key-presses use, .water-ripple,
       .mic-wave, .violin-wave { animation: none; }
       .typewriter-ink { stroke-dashoffset: 20; }
+      .investment-line { stroke-dashoffset: 0; }
       .lamp-glow { opacity: .7; }
       .water-ripple, .mic-wave, .violin-wave { opacity: .4; }
     }

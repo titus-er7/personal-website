@@ -17,9 +17,9 @@
   <text x="953" y="198" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">ILLUSTRATIVE</text>
   <path d="M256 399H945M256 250V399" fill="none" stroke="#c8c7c0" stroke-width="1.5"/>
   <path d="M256 349H945M256 299H945" fill="none" stroke="#e3e1db" stroke-width="1" stroke-dasharray="4 8"/>
-  <path d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23" fill="none" stroke="#50694f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23V399H256Z" fill="url(#chart)"/>
-  <circle cx="944" cy="267" r="7" fill="#50694f"/>
+  <path class="chart-growth-area" d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23V399H256Z" fill="url(#chart)"/>
+  <path class="chart-growth-line" pathLength="1" d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23" fill="none" stroke="#50694f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="chart-growth-point" cx="944" cy="267" r="7" fill="#50694f"/>
   <text x="256" y="431" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">START</text>
   <text x="945" y="431" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">TIME</text>
   <!-- Broad writing desk -->
@@ -38,9 +38,24 @@
   <path d="M797 565l15-6 48 79-14 8z" fill="#d9c49a" stroke="#292d29" stroke-width="2"/>
   <path d="m797 565-7-15 21 9" fill="#e7e1d3" stroke="#292d29" stroke-width="2"/>
   <!-- Small plant -->
-  <path d="M948 551v-72m0 47q-43-26-52-64 38 5 52 43m0-22q23-44 62-52-8 40-62 65m-1 7q-30-9-48-34 32-1 48 18m1-21q17-31 43-36-5 27-43 49" fill="#bdc6b4" stroke="#50694f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path class="investing-plant-leaves" d="M948 551v-72m0 47q-43-26-52-64 38 5 52 43m0-22q23-44 62-52-8 40-62 65m-1 7q-30-9-48-34 32-1 48 18m1-21q17-31 43-36-5 27-43 49" fill="#bdc6b4" stroke="#50694f" stroke-width="2.5" stroke-linejoin="round"/>
   <path d="M921 552h54l-8 47q-19 12-38 0z" fill="#ede9df" stroke="#292d29" stroke-width="2"/>
   <path d="M913 550h70v9h-70z" fill="#d4cec2" stroke="#292d29" stroke-width="2"/>
   <text x="84" y="785" fill="#575c54" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">NO STRAIGHT LINES. KEEP THE PLAN.</text>
   <text x="1118" y="785" fill="#575c54" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">FIG. 01</text>
+  <style>
+    .chart-growth-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: chart-draw 5.4s ease-in-out infinite; }
+    .chart-growth-area { opacity: 0; animation: chart-area-reveal 5.4s ease-in-out infinite; }
+    .chart-growth-point { opacity: .4; transform-box: fill-box; transform-origin: center; animation: chart-point-pulse 5.4s ease-in-out infinite; }
+    .investing-plant-leaves { transform-box: fill-box; transform-origin: center bottom; animation: investing-plant-sway 5.8s ease-in-out infinite; }
+    @keyframes chart-draw { 0%, 10% { stroke-dashoffset: 1; } 78%, 100% { stroke-dashoffset: 0; } }
+    @keyframes chart-area-reveal { 0%, 18% { opacity: 0; } 48%, 100% { opacity: 1; } }
+    @keyframes chart-point-pulse { 0%, 76%, 100% { opacity: .4; transform: scale(.8); } 88% { opacity: 1; transform: scale(1.25); } }
+    @keyframes investing-plant-sway { 0%, 100% { transform: rotate(0); } 35% { transform: rotate(-3deg); } 70% { transform: rotate(2.5deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .chart-growth-line, .chart-growth-area, .chart-growth-point, .investing-plant-leaves { animation: none; }
+      .chart-growth-line { stroke-dashoffset: 0; }
+      .chart-growth-area, .chart-growth-point { opacity: 1; }
+    }
+  </style>
 </svg>
