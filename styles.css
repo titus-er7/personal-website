@@ -122,8 +122,6 @@ button { font: inherit; }
 .debate-gallery-community { grid-column: 1; grid-row: 1; object-position: center 55%; }
 .debate-gallery-school { grid-column: 1; grid-row: 2; object-position: center 50%; }
 .debate-gallery-awards { grid-column: 2; grid-row: 1 / span 2; object-position: center 54%; }
-.debate-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
-.debate-reflections li { margin: 0; }
 .debate-illustration .start-photo { border-color: #aaa; }
 .music-illustration .start-photo { border-color: #aaa; }
 .music-video video { filter: grayscale(100%); }
