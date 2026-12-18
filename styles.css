@@ -122,7 +122,6 @@ button { font: inherit; }
 .music-gallery-lesson { grid-column: 2; grid-row: 1; }
 .music-gallery-orchestra { grid-column: 2; grid-row: 2; }
 .music-gallery-piano-2016 { grid-column: 3; grid-row: 1 / span 2; }
-.music-gallery .start-photo, .music-illustration .start-photo { filter: none; }
 .debate-heading { margin-bottom: .5em !important; }
 .debate-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
 .debate-gallery-community { grid-column: 1; grid-row: 1; object-position: center 55%; }
