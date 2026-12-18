@@ -18,8 +18,8 @@ const photos = {
   },
   debate: {
     label: "Debate",
-    src: "assets/debate-photo.jpeg",
-    alt: "Students receiving certificates at a community awards event.",
+    src: "assets/debate-awards-team.jpeg",
+    alt: "Debaters and coaches celebrating an award on stage.",
   },
   investing: {
     label: "Investing",

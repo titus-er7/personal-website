@@ -35,6 +35,7 @@ button { font: inherit; }
 .room-preview span { display: block; margin: 0 0 12px 2px; font-family: Calibri, Arial, sans-serif; font-size: clamp(12px, 1.1vw, 17px); font-weight: 500; letter-spacing: .04em; text-transform: none; }
 .room-preview img { display: block; width: 100%; aspect-ratio: var(--portrait-ratio); object-fit: cover; }
 #preview-image[src*="start-here-"] { filter: grayscale(100%); }
+#preview-image[src*="debate-"] { filter: grayscale(100%); }
 .home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
 .home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
 .home-arrow { top: 52%; right: 8px; width: 34px; height: 36px; transform: none; z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s; }
@@ -107,6 +108,14 @@ button { font: inherit; }
 .music-gallery-ensemble { grid-column: 2; grid-row: 1 / span 2; object-position: center 46%; }
 .music-heading { margin-bottom: .5em !important; }
 .music-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
+.debate-heading { margin-bottom: .5em !important; }
+.debate-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
+.debate-gallery-community { grid-column: 1; grid-row: 1; object-position: center 55%; }
+.debate-gallery-school { grid-column: 1; grid-row: 2; object-position: center 50%; }
+.debate-gallery-awards { grid-column: 2; grid-row: 1 / span 2; object-position: center 54%; }
+.debate-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
+.debate-reflections li { margin: 0; }
+.debate-illustration .start-photo { border-color: #aaa; }
 .music-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
 .music-reflections li { margin: 0; }
 .music-illustration picture { display: block; width: 100%; }
