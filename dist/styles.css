@@ -42,8 +42,8 @@ button { font: inherit; }
 .home-arrow svg, .back-arrow svg { width: 34px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: square; stroke-linejoin: miter; }
 .home-arrow svg { width: 27px; height: 20px; }
 .home-arrow:hover { transform: translateX(5px); }
-.floorplan-wrap { position: relative; align-self: start; justify-self: center; width: min(68%, 910px); margin-top: 20vh; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
-.floorplan { display: block; width: 100%; height: auto; border: 0; }
+.floorplan-wrap { position: absolute; left: 50%; top: 50%; width: 0; height: 0; margin: 0; transform: translate(-50%, -50%); transform-style: preserve-3d; transition: width .35s cubic-bezier(.2,.75,.25,1), height .35s cubic-bezier(.2,.75,.25,1), filter .28s ease; }
+.floorplan { display: block; width: 100%; height: 100%; border: 0; }
 .floorplan-highlights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .room-highlight { fill: #c8c6c3; opacity: 0; transition: opacity .16s ease; }
 .floorplan-wrap[data-active="prologue"] .room-highlight[data-room="prologue"],
@@ -154,7 +154,7 @@ button { font: inherit; }
   .home-page.preview-active .home-sidebar { height: auto; padding: 154px 0 5vh; }
   .home-page:not(.preview-active) .room-preview { display: none; }
   .home-arrow:hover { transform: translateX(5px); }
-  .floorplan-wrap { width: min(104vw, 600px); margin: 8vh auto 0; }
+  .floorplan-wrap { position: relative; left: auto; top: auto; transform: none; margin: 8vh auto 0; }
   .room-page { min-height: 100svh; padding: 8vh 0 10vh; }
   .room-page h1 { width: 84vw; margin: 0 auto 5vh; font-size: 42px; }
   .start-here-page { padding-top: 5vh; padding-bottom: 11vh; }

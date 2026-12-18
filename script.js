@@ -95,6 +95,48 @@ function applyAgeLayout() {
     item.classList.toggle("is-hidden", !visibleRooms.has(room));
   });
 
+  const visibleShells = [...(svg?.querySelectorAll(".room-shell") || [])]
+    .filter((shell) => visibleRooms.has(shell.dataset.floorplanRoom));
+  if (visibleShells.length) {
+    const roomBounds = visibleShells.map((shell) => ({
+      x: Number(shell.getAttribute("x")),
+      y: Number(shell.getAttribute("y")),
+      width: Number(shell.getAttribute("width")),
+      height: Number(shell.getAttribute("height")),
+    }));
+    const padding = 6;
+    const left = Math.min(...roomBounds.map((bounds) => bounds.x)) - padding;
+    const top = Math.min(...roomBounds.map((bounds) => bounds.y)) - padding;
+    const right = Math.max(...roomBounds.map((bounds) => bounds.x + bounds.width)) + padding;
+    const bottom = Math.max(...roomBounds.map((bounds) => bounds.y + bounds.height)) + padding;
+    const width = right - left;
+    const height = bottom - top;
+    const scale = Math.max(
+      0.1,
+      Math.min(0.82, (window.innerWidth - 32) / width, (window.innerHeight - 120) / height),
+    );
+
+    svg.documentElement.setAttribute("viewBox", `${left} ${top} ${width} ${height}`);
+    floorplan.querySelector(".floorplan-highlights").setAttribute("viewBox", `${left} ${top} ${width} ${height}`);
+    floorplanGraphic.style.width = `${width * scale}px`;
+    floorplanGraphic.style.height = `${height * scale}px`;
+    floorplan.style.width = `${width * scale}px`;
+    floorplan.style.height = `${height * scale}px`;
+
+    roomLinks.forEach((button) => {
+      const shell = visibleShells.find((item) => item.dataset.floorplanRoom === button.dataset.room);
+      if (!shell) return;
+      const x = Number(shell.getAttribute("x"));
+      const y = Number(shell.getAttribute("y"));
+      const roomWidth = Number(shell.getAttribute("width"));
+      const roomHeight = Number(shell.getAttribute("height"));
+      button.style.left = `${((x - left) / width) * 100}%`;
+      button.style.top = `${((y - top) / height) * 100}%`;
+      button.style.width = `${(roomWidth / width) * 100}%`;
+      button.style.height = `${(roomHeight / height) * 100}%`;
+    });
+  }
+
   if (selectedRoom && !visibleRooms.has(selectedRoom)) {
     selectedRoom = null;
     previewPinned = false;
@@ -260,5 +302,6 @@ home.addEventListener("pointerleave", () => {
 window.addEventListener("popstate", () => showPage(location.hash.slice(1) || "home", false));
 ageSlider.addEventListener("input", applyAgeLayout);
 floorplanGraphic.addEventListener("load", applyAgeLayout);
+window.addEventListener("resize", applyAgeLayout);
 applyAgeLayout();
 showPage(location.hash.slice(1) || "home", false);
