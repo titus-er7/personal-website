@@ -134,8 +134,6 @@ button { font: inherit; }
 .swim-gallery, .debate-gallery, .investing-gallery { grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); }
 .investing-heading { margin-bottom: .5em !important; }
 .investing-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
-.investing-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
-.investing-reflections li { margin: 0; }
 .investing-quote, .room-quote { margin: 1.6em 0; padding: .2em 0 .2em 1em; border-left: 2px solid #111; font-family: "Times New Roman", Times, serif; font-size: 1.12em; font-style: italic; line-height: 1.45; }
 .investing-page .start-photo { filter: grayscale(100%); }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
