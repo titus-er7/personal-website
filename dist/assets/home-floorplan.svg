@@ -46,12 +46,12 @@
   <g transform="matrix(.6056 0 0 .6126 -4.112 -1.5764)" fill="none" stroke="#171717" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
     <g stroke-width="2.4">
       <use href="#window" x="202" y="14"/><use href="#window" x="739" y="14"/><use href="#window" x="1264" y="14"/>
-      <use href="#window" x="205" y="826"/><use href="#window" x="739" y="826"/><use href="#window" x="1264" y="826"/>
+      <use href="#window" x="739" y="826"/><use href="#window" x="1264" y="826"/>
       <path d="M542 26v390m495-390v390M30 424h252m60 0h266m61 0h507m62 0h377M30 492h490m60 0h470m60 0h505M840 500v329"/>
     </g>
 
     <!-- Start Here: a desk and typewriter, a swing-arm lamp, a globe, and a spider plant. -->
-    <g>
+    <g id="room-art-prologue" class="room-art">
       <path class="detail" d="M294 120H150v204h233v-83"/>
       <ellipse class="lamp-glow" cx="326" cy="160" rx="49" ry="33" fill="url(#lamp-light)" stroke="none"/>
       <path d="M176 177h197v65H176zM176 239h197m-184 3v22m170-22v22"/>
@@ -90,7 +90,7 @@
     </g>
 
     <!-- Swimming: starting blocks, lanes with independent ripples, ladder, and towel bench. -->
-    <g>
+    <g id="room-art-swimming" class="room-art">
       <path d="M621 105h280m49 0h21v178H657m-2-169h307v161H642m13-161v161"/>
       <path d="M678 149h283m-283 46h283m-283 46h283"/>
       <path class="paper" d="M623 136h23v24h-23zM623 182h23v24h-23zM623 229h23v24h-23z"/>
@@ -122,7 +122,7 @@
     </g>
 
     <!-- Debate: whiteboard with notes, a lectern, microphone, and eight chairs. -->
-    <g>
+    <g id="room-art-debate" class="room-art" transform="translate(-800 450)">
       <path d="M1270 196h-83V74h283v122h-82"/>
       <path class="detail" d="M1282 192h-91V78h275v114h-92m-151-92h65m-65 9h65m-65 9h40"/>
       <path class="paper" d="M1214 132h18v23h-18z"/>
@@ -144,7 +144,7 @@
     </g>
 
     <!-- Investing: a wall chart, open notebook, long desk, and plant. -->
-    <g transform="matrix(.7 0 0 1 230 0)">
+    <g id="room-art-investing" class="room-art" transform="matrix(.7 0 0 1 770 0)">
       <rect class="paper" x="358" y="522" width="500" height="139" rx="2"/>
       <path class="detail" d="M374 641V539h468v102M392 615h431M392 587h431M392 559h431" stroke-dasharray="3 7"/>
       <path class="investment-line" d="M394 628c45-28 61 9 101-26s61 28 101-5 54 24 94-14 56 18 87-12 42 14 46-3"/>
@@ -159,7 +159,7 @@
     </g>
 
     <!-- Music: a violin and bow, bench, and grand piano with a diagonal keyboard. -->
-    <g transform="translate(-243 0)">
+    <g id="room-art-music" class="room-art" transform="translate(0 -480)">
       <path class="paper" d="M1138 650c-13 4-18 12-13 23 3 7 4 13-1 18l4 5c-12 10-10 25-2 34 10 11 36 10 45-1 8-9 7-23-3-32l4-7c-6-4-6-10-4-17 4-11-3-20-16-24z"/>
       <path class="paper" d="M1142 681l-4-82q0-5 3-5t4 5l5 82z"/>
       <path class="detail" d="m1143 603 5 125m-13-128-4 1m8 5-7 3m13-8 5-2m-4 8 5-1m-16 84q-1 11-6 11m31-10q2 11 7 11m-26-5h12m-16 9q2 8-4 15m21-15q-1 7 5 14"/>
@@ -205,15 +205,17 @@
   </g>
 
   <g text-anchor="middle">
-    <text x="169" y="230" font-weight="700">start here</text>
-    <text x="481" y="235">swimming</text>
-    <text x="801" y="235">debate</text>
-    <text x="342" y="482">investing</text>
-    <text x="657" y="482">music</text>
+    <text class="room-art-label" data-floorplan-room="prologue" x="169" y="230" font-weight="700">start here</text>
+    <text class="room-art-label" data-floorplan-room="swimming" x="481" y="235">swimming</text>
+    <text class="room-art-label" data-floorplan-room="music" x="801" y="235">music</text>
+    <text class="room-art-label" data-floorplan-room="debate" x="342" y="482">debate</text>
+    <text class="room-art-label" data-floorplan-room="investing" x="657" y="482">investing</text>
   </g>
 
   <style>
     text { fill: #171717; font: 500 15px Calibri, Arial, sans-serif; letter-spacing: 1.8px; }
+    .room-art, .room-art-label { opacity: 1; visibility: visible; transition: opacity .3s ease, visibility .3s ease; }
+    .room-art.is-hidden, .room-art-label.is-hidden { opacity: 0; visibility: hidden; }
     .paper { fill: #fffdfb; }
     .detail { stroke: #555; stroke-width: 1.75; }
     .lamp-glow { transform-box: fill-box; transform-origin: center; animation: lamp-pulse 4.8s ease-in-out infinite; }

@@ -1,10 +1,14 @@
 const home = document.querySelector("#home");
 const floorplan = document.querySelector(".floorplan-wrap");
+const floorplanGraphic = document.querySelector(".floorplan");
 const roomPages = [...document.querySelectorAll(".room-page")];
 const roomLinks = [...document.querySelectorAll(".room-link")];
 const previewLabel = document.querySelector("#preview-label");
 const previewImage = document.querySelector("#preview-image");
 const previewButton = document.querySelector("[data-open-room]");
+const ageSlider = document.querySelector("#age-slider");
+const ageValue = document.querySelector("#age-value");
+const roomStartAges = { prologue: 1, swimming: 6, music: 7, debate: 12, investing: 16 };
 const photos = {
   prologue: {
     label: "Start Here",
@@ -65,6 +69,39 @@ function updateRooms() {
   }
   home.classList.toggle("preview-active", Boolean(photo));
   home.classList.toggle("room-interacting", Boolean(hoveredRoom || focusedRoom || selectedRoom));
+}
+
+function applyAgeLayout() {
+  const age = Number(ageSlider.value);
+  ageValue.value = age;
+  ageValue.textContent = age;
+  const visibleRooms = new Set(
+    Object.entries(roomStartAges)
+      .filter(([, startAge]) => age >= startAge)
+      .map(([room]) => room),
+  );
+
+  roomLinks.forEach((button) => {
+    button.hidden = !visibleRooms.has(button.dataset.room);
+  });
+
+  document.querySelectorAll(".room-highlight").forEach((highlight) => {
+    highlight.style.display = visibleRooms.has(highlight.dataset.room) ? "" : "none";
+  });
+
+  const svg = floorplanGraphic.contentDocument;
+  svg?.querySelectorAll(".room-art, .room-art-label").forEach((item) => {
+    const room = item.dataset.floorplanRoom || item.id.replace("room-art-", "");
+    item.classList.toggle("is-hidden", !visibleRooms.has(room));
+  });
+
+  if (selectedRoom && !visibleRooms.has(selectedRoom)) {
+    selectedRoom = null;
+    previewPinned = false;
+    previewRoom = null;
+    previewHoverRoom = null;
+  }
+  updateRooms();
 }
 
 function showPage(page, updateHistory = true) {
@@ -221,4 +258,7 @@ home.addEventListener("pointerleave", () => {
   updateRooms();
 });
 window.addEventListener("popstate", () => showPage(location.hash.slice(1) || "home", false));
+ageSlider.addEventListener("input", applyAgeLayout);
+floorplanGraphic.addEventListener("load", applyAgeLayout);
+applyAgeLayout();
 showPage(location.hash.slice(1) || "home", false);

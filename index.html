@@ -15,7 +15,7 @@
           <a class="wordmark" href="#home">titus</a>
           <nav class="sidebar-tools" aria-label="Age timeline">
             <div class="age-timeline">
-              <label for="age-slider">age</label>
+              <label for="age-slider"><span>age</span><output id="age-value" for="age-slider">18</output></label>
               <input id="age-slider" type="range" min="1" max="18" step="1" value="18" aria-label="Age, 1 to 18" />
               <div class="age-timeline-ends" aria-hidden="true"><span>1</span><span>18</span></div>
             </div>
@@ -29,19 +29,21 @@
           </button>
         </aside>
         <div class="floorplan-wrap">
-          <img class="floorplan" src="assets/home-floorplan.svg?v=original" alt="A monochrome floor plan with rooms for Start Here, Swimming, Debate, Investing, and Music." />
+          <object class="floorplan" data="assets/home-floorplan.svg" type="image/svg+xml" aria-label="A monochrome floor plan with rooms for Start Here, Swimming, Music, Debate, and Investing.">
+            A monochrome floor plan with rooms for Start Here, Swimming, Music, Debate, and Investing.
+          </object>
           <svg class="floorplan-highlights" viewBox="0 0 1290 700" aria-hidden="true">
             <rect class="room-highlight" data-room="prologue" x="55" y="65" width="380" height="285" />
             <rect class="room-highlight" data-room="swimming" x="435" y="65" width="350" height="285" />
-            <rect class="room-highlight" data-room="debate" x="785" y="65" width="455" height="285" />
-            <rect class="room-highlight" data-room="investing" x="230" y="375" width="390" height="240" />
-            <rect class="room-highlight" data-room="music" x="620" y="375" width="440" height="240" />
+            <rect class="room-highlight" data-room="music" x="785" y="65" width="455" height="285" />
+            <rect class="room-highlight" data-room="debate" x="230" y="375" width="390" height="240" />
+            <rect class="room-highlight" data-room="investing" x="620" y="375" width="440" height="240" />
           </svg>
           <button class="room-link room-prologue" type="button" data-room="prologue" aria-label="Select Start Here room" aria-pressed="false"></button>
           <button class="room-link room-swimming" type="button" data-room="swimming" aria-label="Select Swimming room and show preview" aria-pressed="false"></button>
+          <button class="room-link room-music" type="button" data-room="music" aria-label="Select Music room" aria-pressed="false"></button>
           <button class="room-link room-debate" type="button" data-room="debate" aria-label="Select Debate room" aria-pressed="false"></button>
           <button class="room-link room-investing" type="button" data-room="investing" aria-label="Select Investing room" aria-pressed="false"></button>
-          <button class="room-link room-music" type="button" data-room="music" aria-label="Select Music room" aria-pressed="false"></button>
         </div>
       </section>
 
