@@ -72,7 +72,6 @@ button { font: inherit; }
 .start-here-copy { max-width: 100%; margin: 6vh auto 0; font-size: 10pt; line-height: 1.55; }
 .start-here-copy h1 { width: auto; margin: 0 0 1em; font-family: inherit; font-size: 10pt; font-weight: 700 !important; line-height: 1.3; }
 .start-here-copy h1 strong { font-weight: 700 !important; -webkit-text-stroke: .2px currentColor; }
-.room-lead { font-family: "Times New Roman", Times, serif; font-size: 1.12em; font-style: italic; line-height: 1.45; }
 .start-here-copy p { margin: 0; }
 .start-here-copy p + p { margin-top: 1.5em; }
 .extras-dropdown { margin-top: 2.6em; border-top: 1px solid #bdbab3; border-bottom: 1px solid #bdbab3; }
@@ -146,7 +145,7 @@ button { font: inherit; }
 .investing-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
 .investing-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
 .investing-reflections li { margin: 0; }
-.investing-quote { margin: 1.6em 0; padding: .2em 0 .2em 1em; border-left: 2px solid #111; font-family: "Times New Roman", Times, serif; font-size: 1.12em; font-style: italic; line-height: 1.45; }
+.investing-quote, .room-quote { margin: 1.6em 0; padding: .2em 0 .2em 1em; border-left: 2px solid #111; font-family: "Times New Roman", Times, serif; font-size: 1.12em; font-style: italic; line-height: 1.45; }
 .investing-page .start-photo { filter: grayscale(100%); }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
 .back-arrow:hover { transform: translateX(-5px); }
