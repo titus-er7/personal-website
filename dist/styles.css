@@ -52,11 +52,11 @@ button { font: inherit; }
 .floorplan-wrap[data-active="debate"] .room-highlight[data-room="debate"],
 .floorplan-wrap[data-active="music"] .room-highlight[data-room="music"] { opacity: .42; }
 .room-link { position: absolute; border: 0; border-radius: 2px; padding: 0; background: transparent; cursor: pointer; z-index: 2; }
-.room-prologue { top: 3.08%; left: 1.82%; width: 30.97%; height: 46.54%; }
-.room-swimming { top: 3.08%; left: 32.79%; width: 30.36%; height: 46.54%; }
-.room-music { top: 3.08%; left: 63.16%; width: 35%; height: 46.54%; }
-.room-debate { top: 58.08%; left: 16.6%; width: 33.4%; height: 38.85%; }
-.room-investing { top: 58.08%; left: 50%; width: 35.43%; height: 38.85%; }
+.room-prologue { top: 2.17%; left: 1.42%; width: 31.78%; height: 47.83%; }
+.room-swimming { top: 2.17%; left: 33.2%; width: 30.36%; height: 47.83%; }
+.room-music { top: 2.17%; left: 63.56%; width: 35.02%; height: 47.83%; }
+.room-debate { top: 50%; left: 18.83%; width: 31.58%; height: 48%; }
+.room-investing { top: 50%; left: 50.4%; width: 32.39%; height: 48%; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
 .room-page h1 { width: min(63vw, 1060px); margin: 0 auto 8.6vh; font-size: clamp(42px, 3.6vw, 60px); font-weight: 400; line-height: 1; }
