@@ -248,6 +248,7 @@ const musicSlideshowPhotos = {
     { src: "assets/music-orchestra-2.jpeg", alt: "Orchestra friends sharing a meal around a table." },
     { src: "assets/music-orchestra-3.jpeg", alt: "Student musicians standing together backstage with their instruments." },
     { src: "assets/music-orchestra-4.jpeg", alt: "A group of student musicians celebrating with their teacher after a concert." },
+    { src: "assets/music-orchestra-5.heic", alt: "Orchestra friends sharing a moment together." },
   ],
 };
 
