@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">The long view</title>
+  <desc id="desc">A quiet study with a desk, an open notebook, a plant, and a chart whose uneven line rises over time.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f5f3ee"/><stop offset="1" stop-color="#e6e3dc"/></linearGradient>
+    <linearGradient id="chart" x2="0" y2="1"><stop stop-color="#dbe3d7"/><stop offset="1" stop-color="#dbe3d700"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#paper)"/>
+  <path d="M0 94H1200M0 620H1200" stroke="#c9c6bf" stroke-width="2"/>
+  <path d="M58 94V620M1142 94V620" stroke="#d5d2cb" stroke-width="2"/>
+  <text x="84" y="66" fill="#575c54" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">NOTES ON THE LONG VIEW</text>
+  <text x="1118" y="66" fill="#575c54" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" text-anchor="end">TIME / PATIENCE / JUDGMENT</text>
+  <!-- Wall chart: a conceptual path, with no market figures. -->
+  <rect x="205" y="151" width="790" height="312" rx="3" fill="#fbfaf6" stroke="#292d29" stroke-width="2"/>
+  <text x="247" y="198" fill="#242923" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">A LONG HORIZON</text>
+  <text x="953" y="198" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">ILLUSTRATIVE</text>
+  <path d="M256 399H945M256 250V399" fill="none" stroke="#c8c7c0" stroke-width="1.5"/>
+  <path d="M256 349H945M256 299H945" fill="none" stroke="#e3e1db" stroke-width="1" stroke-dasharray="4 8"/>
+  <path d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23" fill="none" stroke="#50694f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 387C316 366 336 380 377 345S440 352 478 320s69 37 111 2 57 24 91-17 60 34 100-15 68 0 91-30 43 10 74-23V399H256Z" fill="url(#chart)"/>
+  <circle cx="944" cy="267" r="7" fill="#50694f"/>
+  <text x="256" y="431" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">START</text>
+  <text x="945" y="431" fill="#697065" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">TIME</text>
+  <!-- Broad writing desk -->
+  <ellipse cx="600" cy="705" rx="433" ry="39" fill="#454740" opacity=".15" filter="url(#shadow)"/>
+  <path d="M142 550H1058L1019 662H181Z" fill="#d0c9bb" stroke="#292d29" stroke-width="2.5"/>
+  <path d="M181 662H1019L1007 690H193Z" fill="#b6ad9e" stroke="#292d29" stroke-width="2.5"/>
+  <path d="M224 690v77m752-77v77" stroke="#292d29" stroke-width="10"/>
+  <path d="M226 754h-43m43 0h26m724 0h43m-43 0h-26" stroke="#292d29" stroke-width="5"/>
+  <!-- Open notebook -->
+  <path d="M443 565l150 17v86l-150-19z" fill="#fbfaf6" stroke="#292d29" stroke-width="2"/>
+  <path d="M593 582l153-17v84l-153 19z" fill="#f8f6f0" stroke="#292d29" stroke-width="2"/>
+  <path d="M594 582v86" stroke="#aaa59a" stroke-width="2"/>
+  <path d="M467 592l104 12m-104 10 104 12m-104 10 86 10m65-53 116-12m-116 24 101-11m-101 24 82-9" stroke="#aaa69d" stroke-width="2" stroke-linecap="round"/>
+  <text x="480" y="641" fill="#50694f" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">THINK IN YEARS</text>
+  <!-- Pencil -->
+  <path d="M797 565l15-6 48 79-14 8z" fill="#d9c49a" stroke="#292d29" stroke-width="2"/>
+  <path d="m797 565-7-15 21 9" fill="#e7e1d3" stroke="#292d29" stroke-width="2"/>
+  <!-- Small plant -->
+  <path d="M948 551v-72m0 47q-43-26-52-64 38 5 52 43m0-22q23-44 62-52-8 40-62 65m-1 7q-30-9-48-34 32-1 48 18m1-21q17-31 43-36-5 27-43 49" fill="#bdc6b4" stroke="#50694f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M921 552h54l-8 47q-19 12-38 0z" fill="#ede9df" stroke="#292d29" stroke-width="2"/>
+  <path d="M913 550h70v9h-70z" fill="#d4cec2" stroke="#292d29" stroke-width="2"/>
+  <text x="84" y="785" fill="#575c54" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">NO STRAIGHT LINES. KEEP THE PLAN.</text>
+  <text x="1118" y="785" fill="#575c54" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" text-anchor="end">FIG. 01</text>
+</svg>

@@ -49,15 +49,13 @@ button { font: inherit; }
 .floorplan-wrap[data-active="prologue"] .room-highlight[data-room="prologue"],
 .floorplan-wrap[data-active="swimming"] .room-highlight[data-room="swimming"],
 .floorplan-wrap[data-active="debate"] .room-highlight[data-room="debate"],
-.floorplan-wrap[data-active="family"] .room-highlight[data-room="family"],
-.floorplan-wrap[data-active="friends"] .room-highlight[data-room="friends"],
+.floorplan-wrap[data-active="investing"] .room-highlight[data-room="investing"],
 .floorplan-wrap[data-active="music"] .room-highlight[data-room="music"] { opacity: .42; }
 .room-link { position: absolute; border: 0; border-radius: 2px; padding: 0; background: transparent; cursor: pointer; z-index: 2; }
 .room-prologue { top: 3.08%; left: 1.82%; width: 30.97%; height: 46.54%; }
 .room-swimming { top: 3.08%; left: 32.79%; width: 30.36%; height: 46.54%; }
 .room-debate { top: 3.08%; left: 63.16%; width: 35%; height: 46.54%; }
-.room-family { top: 58.08%; left: 1.82%; width: 27.53%; height: 38.85%; }
-.room-friends { top: 58.08%; left: 29.35%; width: 33.4%; height: 38.85%; }
+.room-investing { top: 58.08%; left: 1.82%; width: 60.93%; height: 38.85%; }
 .room-music { top: 58.08%; left: 62.75%; width: 35.43%; height: 38.85%; }
 .room-link:focus-visible { outline: 2px solid #151515; outline-offset: 3px; }
 .room-page { position: relative; min-height: 100svh; padding: 10.5vh 0 7vh; }
@@ -116,6 +114,22 @@ button { font: inherit; }
 .music-video video { filter: grayscale(100%); }
 .music-friends-slideshow { position: relative; overflow: hidden; }
 .music-friends-slideshow .start-photo { aspect-ratio: 1.5; border: 8pt solid #aaa; border-radius: 10px; }
+.investing-page { padding-top: 8vh; padding-bottom: 12vh; font-family: Calibri, Arial, sans-serif; }
+.investing-layout { display: grid; width: min(69.6vw, 1032px); max-width: calc(100vw - 32px); margin: 0 auto; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); column-gap: clamp(36px, 6vw, 88px); align-items: center; }
+.investing-intro { grid-column: 1; grid-row: 1; align-self: end; padding-bottom: 2.8vh; }
+.investing-eyebrow { margin: 0 0 1.6em; color: #50694f; font-size: 9pt; letter-spacing: .18em; }
+.investing-intro h1 { width: auto; margin: 0 0 .25em; font-family: "Times New Roman", Times, serif; font-size: clamp(42px, 4.2vw, 68px); font-weight: 400; line-height: 1; }
+.investing-dek { max-width: 34em; margin: 0; font-size: 12pt; line-height: 1.55; }
+.investing-art { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+.investing-art img { display: block; width: 100%; border: 1px solid #c9c6bf; }
+.investing-art figcaption { margin-top: .65em; color: #575c54; font-size: 9pt; text-align: right; }
+.investing-copy { grid-column: 1; grid-row: 2; align-self: start; max-width: 34em; padding-top: 1.5vh; }
+.investing-copy h2 { margin: 0 0 1em; color: #50694f; font-size: 10pt; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+.investing-principles { margin: 0; padding: 0; list-style: none; }
+.investing-principles li { display: grid; grid-template-columns: 2.2em 1fr; gap: .8em; padding: .9em 0; border-top: 1px solid #d1cec6; }
+.investing-principles li > span { color: #50694f; font-size: 9pt; letter-spacing: .08em; }
+.investing-principles p { margin: 0; font-size: 10pt; line-height: 1.5; }
+.investing-note { margin: 1.8em 0 0; padding-left: 1em; border-left: 2px solid #9bab96; color: #4d504a; font-size: 10pt; line-height: 1.55; }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
 .back-arrow:hover { transform: translateX(-5px); }
 
@@ -146,6 +160,14 @@ button { font: inherit; }
   .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
   .story-copy p { margin-bottom: 2.2vh; }
   .swimming-page { padding-top: 5vh; padding-bottom: 11vh; }
+  .investing-page { padding-top: 6vh; padding-bottom: 11vh; }
+  .investing-layout { width: 86vw; grid-template-columns: 1fr; row-gap: 3vh; }
+  .investing-intro, .investing-art, .investing-copy { grid-column: 1; }
+  .investing-intro { grid-row: 1; padding-bottom: 0; }
+  .investing-intro h1 { font-size: 42px; }
+  .investing-dek { max-width: 30em; font-size: 11pt; }
+  .investing-art { grid-row: 2; }
+  .investing-copy { grid-row: 3; padding-top: 0; }
   .swim-gallery { width: 93.6vw; max-width: calc(100vw - 24px); aspect-ratio: 1.77; gap: 5px; }
   .swim-video { margin: 1.8em 0; }
   .swim-slide-next { width: 24px; height: 24px; }

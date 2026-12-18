@@ -29,20 +29,18 @@
           </button>
         </aside>
         <div class="floorplan-wrap">
-          <img class="floorplan" src="assets/home-floorplan.svg?v=original" alt="A monochrome perspective floor plan with labels for six rooms." />
+          <img class="floorplan" src="assets/home-floorplan.svg?v=original" alt="A monochrome floor plan with rooms for Start Here, Swimming, Debate, Investing, and Music." />
           <svg class="floorplan-highlights" viewBox="0 0 1290 700" aria-hidden="true">
             <rect class="room-highlight" data-room="prologue" x="55" y="65" width="380" height="285" />
             <rect class="room-highlight" data-room="swimming" x="435" y="65" width="350" height="285" />
             <rect class="room-highlight" data-room="debate" x="785" y="65" width="455" height="285" />
-            <rect class="room-highlight" data-room="family" x="35" y="375" width="380" height="240" />
-            <rect class="room-highlight" data-room="friends" x="415" y="375" width="390" height="240" />
+            <rect class="room-highlight" data-room="investing" x="35" y="375" width="770" height="240" />
             <rect class="room-highlight" data-room="music" x="805" y="375" width="440" height="240" />
           </svg>
           <button class="room-link room-prologue" type="button" data-room="prologue" aria-label="Select Start Here room" aria-pressed="false"></button>
           <button class="room-link room-swimming" type="button" data-room="swimming" aria-label="Select Swimming room and show preview" aria-pressed="false"></button>
           <button class="room-link room-debate" type="button" data-room="debate" aria-label="Select Debate room" aria-pressed="false"></button>
-          <button class="room-link room-family" type="button" data-room="family" aria-label="Select Family room" aria-pressed="false"></button>
-          <button class="room-link room-friends" type="button" data-room="friends" aria-label="Select Friends room" aria-pressed="false"></button>
+          <button class="room-link room-investing" type="button" data-room="investing" aria-label="Select Investing room" aria-pressed="false"></button>
           <button class="room-link room-music" type="button" data-room="music" aria-label="Select Music room" aria-pressed="false"></button>
         </div>
       </section>
@@ -165,21 +163,27 @@
         </button>
       </section>
 
-      <section class="room-page photo-only" id="friends" aria-label="Friends" hidden>
-        <h1>Friends</h1>
-        <figure class="pool-frame">
-          <img src="assets/friends-photo.jpeg" alt="Friends posing together outdoors." loading="lazy" decoding="async" />
-        </figure>
-        <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
-          <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
-        </button>
-      </section>
-
-      <section class="room-page photo-only" id="family" aria-label="Family" hidden>
-        <h1>Family</h1>
-        <figure class="pool-frame">
-          <img src="assets/family-photo.jpeg" alt="A family gathered together on a couch." loading="lazy" decoding="async" />
-        </figure>
+      <section class="room-page investing-page" id="investing" aria-label="Investing" hidden>
+        <div class="investing-layout">
+          <header class="investing-intro">
+            <p class="investing-eyebrow">A ROOM FOR THE LONG VIEW</p>
+            <h1>Investing</h1>
+            <p class="investing-dek">A practice in patience, curiosity, and making thoughtful choices while the future is still uncertain.</p>
+          </header>
+          <figure class="investing-art">
+            <img src="assets/investing-room.svg" alt="An illustrated desk with a long-term growth chart, an open notebook, and a small plant." loading="lazy" decoding="async" />
+            <figcaption>Progress rarely arrives in a straight line.</figcaption>
+          </figure>
+          <article class="investing-copy">
+            <h2>Reflections</h2>
+            <ol class="investing-principles">
+              <li><span>01</span><p>Time can do quiet work. Consistency matters more than trying to predict every turn.</p></li>
+              <li><span>02</span><p>Uncertainty is part of the decision. Diversification leaves room for being wrong.</p></li>
+              <li><span>03</span><p>Understand what you own, and revisit the reasons as the world changes.</p></li>
+            </ol>
+            <p class="investing-note">This room is a reminder to stay curious, think in years, and let a plan guide the moments when the headlines get loud.</p>
+          </article>
+        </div>
         <button class="back-arrow" type="button" aria-label="Return to home" data-open-home>
           <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M34 12H5M15 2 5 12l10 10" /></svg>
         </button>

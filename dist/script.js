@@ -21,15 +21,10 @@ const photos = {
     src: "assets/debate-photo.jpeg",
     alt: "Students receiving certificates at a community awards event.",
   },
-  friends: {
-    label: "Friends",
-    src: "assets/friends-photo.jpeg",
-    alt: "Friends posing together outdoors.",
-  },
-  family: {
-    label: "Family",
-    src: "assets/family-photo.jpeg",
-    alt: "A family gathered together on a couch.",
+  investing: {
+    label: "Investing",
+    src: "assets/investing-room.svg",
+    alt: "An illustrated desk with a long-term growth chart, notebook, and plant.",
   },
   music: {
     label: "Music",
