@@ -35,6 +35,7 @@ button { font: inherit; }
 .room-preview img { display: block; width: 100%; aspect-ratio: var(--portrait-ratio); object-fit: cover; }
 #preview-image[src*="start-here-"] { filter: grayscale(100%); }
 #preview-image[src*="debate-"] { filter: grayscale(100%); }
+#preview-image[src*="investing-"] { filter: grayscale(100%); }
 .home-page.preview-active .room-preview { opacity: 1; visibility: visible; transform: translateY(0); }
 .home-arrow, .back-arrow { position: absolute; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
 .home-arrow { top: 70%; right: 8px; width: 34px; height: 36px; transform: none; z-index: 2; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s; }
@@ -135,30 +136,17 @@ button { font: inherit; }
 .music-video video { filter: grayscale(100%); }
 .music-friends-slideshow { position: relative; overflow: hidden; }
 .music-friends-slideshow .start-photo { aspect-ratio: 1.5; border: 8pt solid #aaa; border-radius: 10px; }
-.investing-page { padding-top: 8vh; padding-bottom: 12vh; font-family: Calibri, Arial, sans-serif; }
-.investing-layout { display: grid; width: min(69.6vw, 1032px); max-width: calc(100vw - 32px); margin: 0 auto; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: clamp(36px, 6vw, 88px); row-gap: 6vh; align-items: center; }
-.investing-intro { grid-column: 1; grid-row: 1; align-self: end; padding-bottom: 2.8vh; }
-.investing-eyebrow { margin: 0 0 1.6em; color: #50694f; font-size: 9pt; letter-spacing: .18em; }
-.investing-intro h1 { width: auto; margin: 0 0 .25em; font-family: "Times New Roman", Times, serif; font-size: clamp(42px, 4.2vw, 68px); font-weight: 400; line-height: 1; }
-.investing-dek { max-width: 34em; margin: 0; font-size: 12pt; line-height: 1.55; }
-.investing-art { grid-column: 2; grid-row: 1; margin: 0; align-self: center; }
-.investing-art img { display: block; width: 100%; border: 1px solid #c9c6bf; }
-.investing-art figcaption { margin-top: .65em; color: #575c54; font-size: 9pt; text-align: right; }
-.investing-copy { grid-column: 1 / -1; grid-row: 2; align-self: start; width: min(100%, 850px); justify-self: center; padding-top: 1.5vh; font-size: clamp(17px, 1.28vw, 20px); line-height: 1.58; }
-.investing-copy > p { margin: 0 0 1.35em; }
-.investing-copy h2 { margin: 2em 0 .7em; color: #50694f; font-size: 10pt; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
-.investing-section-label { margin: 0 0 .8em !important; color: #50694f; font-size: 10pt; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
-.investing-gallery { display: grid; grid-template-columns: .82fr 1.18fr; grid-template-rows: minmax(250px, clamp(320px, 32vw, 430px)) auto; gap: 10px 14px; margin: 2.3em 0; }
-.investing-gallery img { display: block; width: 100%; height: 100%; min-height: 0; border: 1px solid #c9c6bf; object-fit: cover; }
-.investing-photo-portrait { grid-column: 1; grid-row: 1; object-position: center 24%; }
-.investing-photo-community { grid-column: 2; grid-row: 1; object-position: center 52%; }
-.investing-gallery figcaption { grid-column: 1 / -1; color: #575c54; font-size: 9pt; text-align: right; }
-.investing-principles { margin: 0; padding: 0; list-style: none; }
-.investing-principles li { display: grid; grid-template-columns: 2.2em 1fr; gap: .8em; padding: .9em 0; border-top: 1px solid #d1cec6; }
-.investing-principles li > span { color: #50694f; font-size: 9pt; letter-spacing: .08em; }
-.investing-principles p { margin: 0; font-size: inherit; line-height: inherit; }
-.investing-principles strong { font-weight: 600; }
-.investing-note { margin: 1.8em 0 0 !important; padding-left: 1em; border-left: 2px solid #9bab96; color: #4d504a; font-size: .9em; line-height: 1.55; }
+.investing-page { padding-top: 8vh; padding-bottom: 12vh; }
+.investing-gallery { grid-template-columns: .62fr 1.6fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr) auto; aspect-ratio: 2.45; }
+.investing-gallery .start-here-caption { grid-column: 1 / -1; text-align: right; }
+.investing-photo-portrait { grid-column: 1; grid-row: 1 / span 2; object-position: center 28%; }
+.investing-photo-community { grid-column: 2; grid-row: 1 / span 2; object-position: center 52%; }
+.investing-heading { margin-bottom: .5em !important; }
+.investing-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
+.investing-reflections { margin: 0 0 1.25em; padding-left: 1.2em; }
+.investing-reflections li { margin: 0; }
+.investing-quote { margin: 1.6em 0; padding: .2em 0 .2em 1em; border-left: 2px solid #111; font-family: "Times New Roman", Times, serif; font-size: 1.12em; font-style: italic; line-height: 1.45; }
+.investing-page .start-photo { filter: grayscale(100%); }
 .back-arrow { position: fixed; top: 49%; right: 1.6vw; width: 46px; height: 46px; }
 .back-arrow:hover { transform: translateX(-5px); }
 
@@ -189,19 +177,13 @@ button { font: inherit; }
   .story-copy { width: 82vw; margin-top: 4vh; font-size: 18px; line-height: 1.48; }
   .story-copy p { margin-bottom: 2.2vh; }
   .swimming-page { padding-top: 5vh; padding-bottom: 11vh; }
-  .investing-page { padding-top: 6vh; padding-bottom: 11vh; }
-  .investing-layout { width: 86vw; grid-template-columns: 1fr; row-gap: 4vh; }
-  .investing-intro, .investing-art, .investing-copy { grid-column: 1; }
-  .investing-intro { grid-row: 1; padding-bottom: 0; }
-  .investing-intro h1 { font-size: 42px; }
-  .investing-dek { max-width: 30em; font-size: 11pt; }
-  .investing-art { grid-row: 2; }
-  .investing-copy { grid-row: 3; padding-top: 0; font-size: 11.5pt; }
-  .investing-gallery { grid-template-columns: 1fr; grid-template-rows: minmax(290px, 82vw) minmax(210px, 55vw) auto; gap: 9px; margin: 1.8em 0; }
+  .investing-page { padding-top: 5vh; padding-bottom: 11vh; }
+  .investing-gallery { width: 93.6vw; max-width: calc(100vw - 24px); grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 5px; aspect-ratio: auto; }
+  .investing-gallery img { height: auto; }
   .investing-photo-portrait, .investing-photo-community { grid-column: 1; }
-  .investing-photo-portrait { grid-row: 1; object-position: center 25%; }
-  .investing-photo-community { grid-row: 2; }
-  .investing-gallery figcaption { grid-row: 3; }
+  .investing-photo-portrait { grid-row: 1; aspect-ratio: 1.15; object-position: center 25%; }
+  .investing-photo-community { grid-row: 2; aspect-ratio: 1.8; }
+  .investing-gallery .start-here-caption { grid-row: 3; }
   .swim-gallery { width: 93.6vw; max-width: calc(100vw - 24px); aspect-ratio: 1.77; gap: 5px; }
   .swim-video { margin: 1.8em 0; }
   .swim-slide-next { width: 24px; height: 24px; }

@@ -27,8 +27,8 @@ const photos = {
   },
   investing: {
     label: "Investing",
-    src: "assets/investing-room.svg",
-    alt: "An illustrated desk with a long-term growth chart, notebook, and plant.",
+    src: "assets/investing-event-conversation.jpeg",
+    alt: "Titus and his mentor at an investing convention.",
   },
   music: {
     label: "Music",
