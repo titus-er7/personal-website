@@ -117,6 +117,12 @@ button { font: inherit; }
 .swim-slide-next:focus-visible { outline: 2px solid #171717; outline-offset: 1px; }
 .music-heading { margin-bottom: .5em !important; }
 .music-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
+.music-gallery { grid-template-columns: 1fr .9fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); aspect-ratio: 2.2; }
+.music-gallery-piano-2014 { grid-column: 1; grid-row: 1 / span 2; }
+.music-gallery-lesson { grid-column: 2; grid-row: 1; }
+.music-gallery-orchestra { grid-column: 2; grid-row: 2; }
+.music-gallery-piano-2016 { grid-column: 3; grid-row: 1 / span 2; }
+.music-gallery .start-photo, .music-illustration .start-photo { filter: none; }
 .debate-heading { margin-bottom: .5em !important; }
 .debate-heading strong { display: flex; flex-direction: column; gap: 1em; line-height: 1; }
 .debate-gallery-community { grid-column: 1; grid-row: 1; object-position: center 55%; }
@@ -172,6 +178,7 @@ button { font: inherit; }
   .investing-photo-portrait, .investing-photo-community { grid-column: 1; }
   .investing-photo-portrait { grid-row: 1; aspect-ratio: 1.15; object-position: center 25%; }
   .investing-photo-community { grid-row: 2; aspect-ratio: 1.8; }
+  .music-gallery { width: 93.6vw; grid-template-columns: 1fr .9fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 5px; aspect-ratio: 2.2; }
   .swim-gallery { width: 93.6vw; max-width: calc(100vw - 24px); aspect-ratio: 1.77; gap: 5px; }
   .swim-video { margin: 1.8em 0; }
   .swim-slide-next { width: 24px; height: 24px; }
